@@ -624,6 +624,8 @@
   "RocketChat/Rocket.Chat#44387",
   "RocketChat/Rocket.Chat#44389",
   "RocketChat/Rocket.Chat#44392",
+  "RocketChat/Rocket.Chat#44394",
+  "RocketChat/Rocket.Chat#44395",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -1695,7 +1697,7 @@
   "OWASP/cve-lite-cli#2098": "bug",
   "OWASP/cve-lite-cli#2099": "documentation",
   "OWASP/Nest#6103": "bug",
-  "OWASP/cve-lite-cli#2100": "bug,needs triage",
+  "OWASP/cve-lite-cli#2100": "bug,in-house",
   "OWASP/wstg#1832": "enhancement",
   "OWASP/mas-website#122": "",
   "OWASP/mastg#4057": "",
@@ -1716,12 +1718,15 @@
   "OWASP/CTEM-Blueprint#4": "",
   "OWASP/CTEM-Blueprint#3": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/Rocket.Chat#44394",
+  "RocketChat/Rocket.Chat#44395"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T17:01:17.737940+00:00",
- "updated": "2026-12-13T17:01:17.737940+00:00"
+ "last_scan": "2026-12-13T17:15:39.208278+00:00",
+ "updated": "2026-12-13T17:15:39.208278+00:00"
 }
