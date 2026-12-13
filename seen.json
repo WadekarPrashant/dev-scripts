@@ -239,6 +239,10 @@
   "ML4SCI/DeepLense-AI-Scientist#273",
   "ML4SCI/DeepLense-AI-Scientist#274",
   "ML4SCI/DeepLense-AI-Scientist#275",
+  "ML4SCI/DeepLense-AI-Scientist#296",
+  "ML4SCI/DeepLense-AI-Scientist#297",
+  "ML4SCI/DeepLense-AI-Scientist#298",
+  "ML4SCI/DeepLense-AI-Scientist#299",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -979,6 +983,7 @@
   "meshery/meshery#25280",
   "meshery/meshery#25291",
   "meshery/meshery#25497",
+  "meshery/meshery#25577",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -1696,14 +1701,18 @@
   "OWASP/wstg#1833": "new",
   "OWASP/cve-lite-cli#2101": "bug,needs triage",
   "OWASP/cornucopia#3778": "",
-  "OWASP/cornucopia#3810": "cornucopia.owasp.org,help wanted,javascript"
+  "OWASP/cornucopia#3810": "cornucopia.owasp.org,help wanted,javascript",
+  "OWASP/wstg#1851": "revise",
+  "OWASP/cve-lite-cli#2102": "bug,in-house,parser"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#296"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T15:30:54.079071+00:00",
- "updated": "2026-12-13T15:30:54.079071+00:00"
+ "last_scan": "2026-12-13T15:45:34.836162+00:00",
+ "updated": "2026-12-13T15:45:34.836162+00:00"
 }
