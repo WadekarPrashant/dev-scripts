@@ -1725,7 +1725,9 @@
   "OWASP/Nest#6105": "",
   "OWASP/Nest#6106": "",
   "OWASP/cornucopia#3815": "",
-  "OWASP/cornucopia#3813": ""
+  "OWASP/cornucopia#3813": "",
+  "OWASP/cve-lite-cli#2108": "bug,in-house",
+  "OWASP/quantum-security-project#46": "enhancement"
  },
  "free": [],
  "claimable_seen": [
@@ -1733,6 +1735,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T18:01:10.003552+00:00",
- "updated": "2026-12-13T18:01:10.003552+00:00"
+ "last_scan": "2026-12-13T18:15:40.057581+00:00",
+ "updated": "2026-12-13T18:15:40.057581+00:00"
 }
