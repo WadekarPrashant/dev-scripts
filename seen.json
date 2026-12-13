@@ -1647,7 +1647,8 @@
   "OWASP/AISVS#1268": "",
   "OWASP/Agent-Security-Regression-Harness#218": "adapter,enhancement,mcp",
   "OWASP/Agent-Security-Regression-Harness#217": "adapter,enhancement,mcp",
-  "OWASP/Agent-Security-Regression-Harness#166": "assertion"
+  "OWASP/Agent-Security-Regression-Harness#166": "assertion",
+  "OWASP/Nest#6100": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -1655,6 +1656,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T04:31:02.355066+00:00",
- "updated": "2026-12-13T04:31:02.355066+00:00"
+ "last_scan": "2026-12-13T04:45:37.418015+00:00",
+ "updated": "2026-12-13T04:45:37.418015+00:00"
 }
