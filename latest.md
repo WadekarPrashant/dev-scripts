@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-13 19:15 UTC  
+Last run: 2026-12-13 19:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-13T19:01:10Z: **13** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-13T19:15:36Z: **12** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip-terminal#1708](https://github.com/zulip/zulip-terminal/issues/1708) Add official support for Python 3.14
