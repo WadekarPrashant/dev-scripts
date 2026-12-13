@@ -1654,16 +1654,16 @@
   "OWASP/DecodeBox#108": "",
   "OWASP/DecodeBox#107": "",
   "OWASP/Nest#6101": "",
-  "OWASP/AISVS#1269": ""
+  "OWASP/AISVS#1269": "",
+  "OWASP/Nettacker#1993": "",
+  "OWASP/cve-lite-cli#2098": "bug,needs triage"
  },
- "free": [
-  "oppia/oppia#28550"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T06:30:55.560563+00:00",
- "updated": "2026-12-13T06:30:55.560563+00:00"
+ "last_scan": "2026-12-13T06:45:35.071713+00:00",
+ "updated": "2026-12-13T06:45:35.071713+00:00"
 }
