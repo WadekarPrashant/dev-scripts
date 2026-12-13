@@ -227,6 +227,10 @@
   "ML4SCI/DeepLense-AI-Scientist#249",
   "ML4SCI/DeepLense-AI-Scientist#250",
   "ML4SCI/DeepLense-AI-Scientist#251",
+  "ML4SCI/DeepLense-AI-Scientist#272",
+  "ML4SCI/DeepLense-AI-Scientist#273",
+  "ML4SCI/DeepLense-AI-Scientist#274",
+  "ML4SCI/DeepLense-AI-Scientist#275",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1656,14 +1660,20 @@
   "OWASP/Nest#6101": "",
   "OWASP/AISVS#1269": "",
   "OWASP/Nettacker#1993": "",
-  "OWASP/cve-lite-cli#2098": "bug,needs triage"
+  "OWASP/cve-lite-cli#2098": "bug,needs triage",
+  "OWASP/cve-lite-cli#2099": "documentation,needs triage"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#272",
+  "ML4SCI/DeepLense-AI-Scientist#273",
+  "ML4SCI/DeepLense-AI-Scientist#274",
+  "ML4SCI/DeepLense-AI-Scientist#275"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T06:45:35.071713+00:00",
- "updated": "2026-12-13T06:45:35.071713+00:00"
+ "last_scan": "2026-12-13T07:01:15.846544+00:00",
+ "updated": "2026-12-13T07:01:15.846544+00:00"
 }
