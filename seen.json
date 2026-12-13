@@ -1663,17 +1663,12 @@
   "OWASP/cve-lite-cli#2098": "bug,needs triage",
   "OWASP/cve-lite-cli#2099": "documentation,needs triage"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#272",
-  "ML4SCI/DeepLense-AI-Scientist#273",
-  "ML4SCI/DeepLense-AI-Scientist#274",
-  "ML4SCI/DeepLense-AI-Scientist#275"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T07:01:15.846544+00:00",
- "updated": "2026-12-13T07:01:15.846544+00:00"
+ "last_scan": "2026-12-13T07:15:35.179214+00:00",
+ "updated": "2026-12-13T07:15:35.179214+00:00"
 }
