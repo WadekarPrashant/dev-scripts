@@ -1200,6 +1200,7 @@
   "oppia/oppia#28539",
   "oppia/oppia#28541",
   "oppia/oppia#28550",
+  "oppia/oppia#28551",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -1669,14 +1670,12 @@
   "OWASP/cve-lite-cli#2099": "documentation,needs triage",
   "OWASP/Nest#6103": "bug"
  },
- "free": [
-  "apache/camel-k#7037"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T08:45:35.301324+00:00",
- "updated": "2026-12-13T08:45:35.301324+00:00"
+ "last_scan": "2026-12-13T09:01:10.496916+00:00",
+ "updated": "2026-12-13T09:01:10.496916+00:00"
 }
