@@ -1734,7 +1734,8 @@
   "OWASP/cve-lite-cli#2108": "bug,in-house",
   "OWASP/quantum-security-project#46": "enhancement",
   "OWASP/CheatSheetSeries#3212": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/cve-lite-cli#2110": "bug,in-house"
+  "OWASP/cve-lite-cli#2110": "bug,in-house",
+  "OWASP/quantum-security-project#73": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1742,6 +1743,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T19:30:56.269910+00:00",
- "updated": "2026-12-13T19:30:56.269910+00:00"
+ "last_scan": "2026-12-13T19:45:36.059611+00:00",
+ "updated": "2026-12-13T19:45:36.059611+00:00"
 }
