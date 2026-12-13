@@ -136,6 +136,7 @@
   "AOSSIE-Org/PictoPy#1862",
   "AOSSIE-Org/PictoPy#1863",
   "AOSSIE-Org/PictoPy#1864",
+  "AOSSIE-Org/PictoPy#1866",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -200,6 +201,7 @@
   "CCExtractor/sample-platform#1310",
   "CCExtractor/sample-platform#1312",
   "CCExtractor/sample-platform#1314",
+  "CCExtractor/sample-platform#1321",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
@@ -1676,6 +1678,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T09:01:10.496916+00:00",
- "updated": "2026-12-13T09:01:10.496916+00:00"
+ "last_scan": "2026-12-13T09:15:35.391441+00:00",
+ "updated": "2026-12-13T09:15:35.391441+00:00"
 }
