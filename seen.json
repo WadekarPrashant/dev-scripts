@@ -1697,14 +1697,12 @@
   "OWASP/cornucopia#3778": "",
   "OWASP/cornucopia#3810": "cornucopia.owasp.org,help wanted,javascript"
  },
- "free": [
-  "openfoodfacts/smooth-app#8177"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T14:15:36.366996+00:00",
- "updated": "2026-12-13T14:15:36.366996+00:00"
+ "last_scan": "2026-12-13T14:30:55.703130+00:00",
+ "updated": "2026-12-13T14:30:55.703130+00:00"
 }
