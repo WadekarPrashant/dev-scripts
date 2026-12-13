@@ -1190,6 +1190,7 @@
   "oppia/oppia#28506",
   "oppia/oppia#28539",
   "oppia/oppia#28541",
+  "oppia/oppia#28550",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -1651,14 +1652,18 @@
   "OWASP/Agent-Security-Regression-Harness#166": "assertion",
   "OWASP/Nest#6100": "bug",
   "OWASP/DecodeBox#108": "",
-  "OWASP/DecodeBox#107": ""
+  "OWASP/DecodeBox#107": "",
+  "OWASP/Nest#6101": "",
+  "OWASP/AISVS#1269": ""
  },
- "free": [],
+ "free": [
+  "oppia/oppia#28550"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T06:15:35.875069+00:00",
- "updated": "2026-12-13T06:15:35.875069+00:00"
+ "last_scan": "2026-12-13T06:30:55.560563+00:00",
+ "updated": "2026-12-13T06:30:55.560563+00:00"
 }
