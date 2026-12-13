@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-13 13:45 UTC  
+Last run: 2026-12-13 14:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-13T13:30:54Z: **29** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-13T13:45:35Z: **18** new, **2** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [openfoodfacts/openfoodfacts-explorer#2371](https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2371) Search pagination offers page 417, which returns Error 500
