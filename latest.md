@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-13 11:30 UTC  
+Last run: 2026-12-13 11:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-13T11:15:47Z: **13** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-13T11:30:58Z: **17** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-server#15858](https://github.com/openfoodfacts/openfoodfacts-server/issues/15858) The ingredient "pea protein" in Swedish is `ärtprotein` but it's being parsed as `rtprotein`.
-- [AOSSIE-Org/PictoPy#1868](https://github.com/AOSSIE-Org/PictoPy/issues/1868) BUG: An interrupted folder import never resumes and the app gives no way to finish it
+- [AOSSIE-Org/Rein#623](https://github.com/AOSSIE-Org/Rein/issues/623) [Bug]: POST /api/config does not validate framerate, breaking GStreamer with fractional or invalid values
