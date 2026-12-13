@@ -1203,6 +1203,7 @@
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
   "plone/aurora#508",
+  "rizinorg/rizin#7395",
   "rust-lang/rust#167304",
   "rust-lang/rust#167329",
   "rust-lang/rust-analyzer#23794",
@@ -1637,12 +1638,14 @@
   "OWASP/DecodeBox#104": "bug",
   "OWASP/AISVS#1264": ""
  },
- "free": [],
+ "free": [
+  "rizinorg/rizin#7395"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T02:15:34.400508+00:00",
- "updated": "2026-12-13T02:15:34.400508+00:00"
+ "last_scan": "2026-12-13T02:30:59.571650+00:00",
+ "updated": "2026-12-13T02:30:59.571650+00:00"
 }
