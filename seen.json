@@ -183,6 +183,8 @@
   "AOSSIE-Org/Rein#623",
   "AOSSIE-Org/Rein#626",
   "AOSSIE-Org/Rein#628",
+  "AOSSIE-Org/Rein#629",
+  "AOSSIE-Org/Rein#630",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate-Backend#195",
@@ -1731,14 +1733,12 @@
   "OWASP/quantum-security-project#46": "enhancement",
   "OWASP/CheatSheetSeries#3212": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
- "free": [
-  "AOSSIE-Org/Rein#628"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-13T18:45:41.442611+00:00",
- "updated": "2026-12-13T18:45:41.442611+00:00"
+ "last_scan": "2026-12-13T19:01:10.533109+00:00",
+ "updated": "2026-12-13T19:01:10.533109+00:00"
 }
