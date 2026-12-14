@@ -239,6 +239,7 @@
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
   "CircuitVerse/cv-frontend-vue#1676",
+  "CircuitVerse/cv-frontend-vue#1680",
   "JabRef/jabref#18086",
   "ML4SCI/DeepLense#292",
   "ML4SCI/DeepLense#293",
@@ -290,6 +291,7 @@
   "ML4SCI/DeepLense-AI-Scientist#370",
   "ML4SCI/DeepLense-AI-Scientist#372",
   "ML4SCI/DeepLense-AI-Scientist#375",
+  "ML4SCI/DeepLense-AI-Scientist#376",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1909,6 +1911,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T23:30:56.364671+00:00",
- "updated": "2026-12-14T23:30:56.364671+00:00"
+ "last_scan": "2026-12-14T23:45:36.448542+00:00",
+ "updated": "2026-12-14T23:45:36.448542+00:00"
 }
