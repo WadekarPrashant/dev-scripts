@@ -4,6 +4,7 @@
   "AOSSIE-Org/BabyNest#316",
   "AOSSIE-Org/BringYourOwnKey#5",
   "AOSSIE-Org/CarbonTracker#51",
+  "AOSSIE-Org/CarbonTracker#53",
   "AOSSIE-Org/DebateAI#817",
   "AOSSIE-Org/DebateAI#820",
   "AOSSIE-Org/DebateAI#823",
@@ -1889,7 +1890,8 @@
   "OWASP/cve-lite-cli#2136": "bug,help wanted",
   "OWASP/Nest#6123": "",
   "OWASP/Nest#6124": "bug",
-  "OWASP/Agent-Skills-Security-Standard#1": ""
+  "OWASP/Agent-Skills-Security-Standard#1": "",
+  "OWASP/Nest#6125": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1903,6 +1905,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T21:45:40.311829+00:00",
- "updated": "2026-12-14T21:45:40.311829+00:00"
+ "last_scan": "2026-12-14T22:01:07.544909+00:00",
+ "updated": "2026-12-14T22:01:07.544909+00:00"
 }
