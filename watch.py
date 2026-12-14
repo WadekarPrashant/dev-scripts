@@ -64,8 +64,11 @@ NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
 # godotengine REMOVED 2026-12-03: not a GSoC org since 2022 (3/7: 2020-22,
 # confirmed absent from the official 2023/24/25/26 org lists), and its raw
 # issue firehose was ~60% of every sweep.
+# oppia REMOVED 2026-12-15: its dev setup needs Linux/macOS or WSL, so its
+# issues can't be worked on this machine. Replaced by CircuitVerse (27 free
+# issues/week; cv-frontend-vue runs on plain Node, the Rails app via Codespaces).
 FOCUS = {
-    "zulip", "matplotlib", "learningequality", "oppia",
+    "zulip", "matplotlib", "learningequality", "CircuitVerse",
     "RocketChat", "numpy", "scikit-learn", "pandas-dev", "OWASP",
     "openfoodfacts", "AOSSIE-Org", "CCExtractor", "python-gsoc",
     # Added 2026-12-15. Measured 7-day volume (open, unassigned, no linked
