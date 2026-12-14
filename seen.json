@@ -668,6 +668,7 @@
   "apache/camel-k#7031",
   "apache/camel-k#7034",
   "apache/camel-k#7037",
+  "apache/camel-k#7043",
   "apache/datafusion-comet#7789",
   "apache/datafusion-comet#7790",
   "apache/datafusion-comet#7791",
@@ -1769,15 +1770,13 @@
   "OWASP/Nest#6111": "bug"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1872",
-  "AOSSIE-Org/PictoPy#1873",
-  "jenkinsci/p4-plugin#1614"
+  "apache/camel-k#7043"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T07:45:39.354034+00:00",
- "updated": "2026-12-14T07:45:39.354034+00:00"
+ "last_scan": "2026-12-14T08:01:20.986105+00:00",
+ "updated": "2026-12-14T08:01:20.986105+00:00"
 }
