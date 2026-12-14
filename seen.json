@@ -1848,12 +1848,11 @@
   "OWASP/API-Security#179": "",
   "OWASP/cornucopia#3834": "",
   "OWASP/cornucopia#3833": "",
-  "OWASP/Nest#6119": "bug"
+  "OWASP/Nest#6119": "bug",
+  "OWASP/Nest#6121": "bug",
+  "OWASP/Nest#6120": "bug"
  },
- "free": [
-  "CCExtractor/ccextractor#2541",
-  "CCExtractor/sample-platform#1323"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1865,6 +1864,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T16:15:41.011293+00:00",
- "updated": "2026-12-14T16:15:41.011293+00:00"
+ "last_scan": "2026-12-14T16:31:00.191985+00:00",
+ "updated": "2026-12-14T16:31:00.191985+00:00"
 }
