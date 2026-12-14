@@ -146,6 +146,7 @@
   "AOSSIE-Org/PictoPy#1872",
   "AOSSIE-Org/PictoPy#1873",
   "AOSSIE-Org/PictoPy#1874",
+  "AOSSIE-Org/PictoPy#1875",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -221,6 +222,7 @@
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
+  "CircuitVerse/cv-frontend-vue#1670",
   "JabRef/jabref#18086",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
@@ -1778,15 +1780,13 @@
   "OWASP/cornucopia#3830": ""
  },
  "free": [
-  "openfoodfacts/openfoodfacts-web#1182",
-  "openfoodfacts/smooth-app#8179",
-  "openfoodfacts/smooth-app#8180"
+  "CircuitVerse/cv-frontend-vue#1670"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T09:01:21.964083+00:00",
- "updated": "2026-12-14T09:01:21.964083+00:00"
+ "last_scan": "2026-12-14T09:15:37.040500+00:00",
+ "updated": "2026-12-14T09:15:37.040500+00:00"
 }
