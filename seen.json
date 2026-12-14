@@ -872,6 +872,7 @@
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
   "jenkinsci/label-linked-jobs-plugin#48",
+  "jenkinsci/lockable-resources-plugin#1182",
   "jenkinsci/opentelemetry-agent-metrics-plugin#176",
   "jenkinsci/p4-plugin#1614",
   "jenkinsci/pipeline-graph-view-plugin#1622",
@@ -1363,6 +1364,7 @@
   "sugarlabs/musicblocks#11112",
   "sugarlabs/musicblocks#11114",
   "sugarlabs/musicblocks#11119",
+  "sugarlabs/musicblocks#11122",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -1876,7 +1878,10 @@
   "OWASP/cve-lite-cli#2135": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2136": "bug,help wanted"
  },
- "free": [],
+ "free": [
+  "jenkinsci/lockable-resources-plugin#1182",
+  "sugarlabs/musicblocks#11122"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1888,6 +1893,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T19:45:41.421110+00:00",
- "updated": "2026-12-14T19:45:41.421110+00:00"
+ "last_scan": "2026-12-14T20:01:10.020904+00:00",
+ "updated": "2026-12-14T20:01:10.020904+00:00"
 }
