@@ -145,6 +145,7 @@
   "AOSSIE-Org/PictoPy#1871",
   "AOSSIE-Org/PictoPy#1872",
   "AOSSIE-Org/PictoPy#1873",
+  "AOSSIE-Org/PictoPy#1874",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1770,13 +1771,13 @@
   "OWASP/Nest#6111": "bug"
  },
  "free": [
-  "apache/camel-k#7043"
+  "AOSSIE-Org/PictoPy#1874"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T08:01:20.986105+00:00",
- "updated": "2026-12-14T08:01:20.986105+00:00"
+ "last_scan": "2026-12-14T08:15:44.574073+00:00",
+ "updated": "2026-12-14T08:15:44.574073+00:00"
 }
