@@ -591,6 +591,7 @@
   "OneBusAway/maglev#2438",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
+  "OneBusAway/watchdog#670",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "OpenMS/pyopenms_viz#217",
@@ -1879,10 +1880,11 @@
   "OWASP/legacy2mcp#230": "",
   "OWASP/cve-lite-cli#2135": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2136": "bug,help wanted",
-  "OWASP/Nest#6123": ""
+  "OWASP/Nest#6123": "",
+  "OWASP/Nest#6124": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#375"
+  "OneBusAway/watchdog#670"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1895,6 +1897,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T20:30:57.161962+00:00",
- "updated": "2026-12-14T20:30:57.161962+00:00"
+ "last_scan": "2026-12-14T20:45:37.350930+00:00",
+ "updated": "2026-12-14T20:45:37.350930+00:00"
 }
