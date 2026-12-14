@@ -1019,6 +1019,7 @@
   "meshery/meshery#25577",
   "meshery/meshery#25578",
   "meshery/meshery#25602",
+  "meshery/meshery#25618",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -1774,7 +1775,7 @@
   "OWASP/CheatSheetSeries#3213": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cornucopia#3817": "",
   "OWASP/cve-lite-cli#2114": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2113": "bug,needs triage",
+  "OWASP/cve-lite-cli#2113": "bug,in-house",
   "OWASP/cve-lite-cli#2112": "bug,needs triage,parser",
   "OWASP/Nettacker#1994": "",
   "OWASP/ASVS#3479": "V14 (prev V8)",
@@ -1787,7 +1788,9 @@
   "OWASP/legacy2mcp#65": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/legacy2mcp#63": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/cornucopia#3405": "documentation,help wanted",
-  "OWASP/mastg#1492": "MASVS-NETWORK,TEMPORARILY-BLOCKED-FROM-ASSIGNMENT"
+  "OWASP/mastg#1492": "MASVS-NETWORK,TEMPORARILY-BLOCKED-FROM-ASSIGNMENT",
+  "OWASP/Nest#6113": "bug",
+  "OWASP/cornucopia#3527": ""
  },
  "free": [],
  "claimable_seen": [
@@ -1795,6 +1798,6 @@
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T10:31:06.491665+00:00",
- "updated": "2026-12-14T10:31:06.491665+00:00"
+ "last_scan": "2026-12-14T10:45:37.161251+00:00",
+ "updated": "2026-12-14T10:45:37.161251+00:00"
 }
