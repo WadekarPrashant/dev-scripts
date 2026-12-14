@@ -847,6 +847,7 @@
   "intel/SVS-Extension-for-PostgreSQL#116",
   "internetarchive/openlibrary#14910",
   "jenkinsci/gitea-checks-plugin#382",
+  "jenkinsci/gitlab-plugin#2096",
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
@@ -1819,16 +1820,24 @@
   "OWASP/cornucopia#3527": "",
   "OWASP/cornucopia#3832": "",
   "OWASP/legacy2mcp#90": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
-  "OWASP/Top10#996": ""
+  "OWASP/Top10#996": "",
+  "OWASP/cve-lite-cli#2122": "bug,needs triage",
+  "OWASP/cve-lite-cli#2121": "bug,needs triage"
  },
  "free": [
-  "ML4SCI/DeepLense#294"
+  "jenkinsci/gitlab-plugin#2096"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T13:01:24.820225+00:00",
- "updated": "2026-12-14T13:01:24.820225+00:00"
+ "claimable_seeded": [
+  "CircuitVerse/CircuitVerse",
+  "CircuitVerse/cv-frontend-vue",
+  "OWASP/cve-lite-cli",
+  "OWASP/owasp-ctf-in-a-box"
+ ],
+ "last_scan": "2026-12-14T13:15:39.196843+00:00",
+ "updated": "2026-12-14T13:15:39.196843+00:00"
 }
