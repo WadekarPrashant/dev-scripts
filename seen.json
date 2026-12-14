@@ -1770,14 +1770,12 @@
   "OWASP/cve-lite-cli#1905": "bug,help wanted",
   "OWASP/Nest#6111": "bug"
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1874"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T08:15:44.574073+00:00",
- "updated": "2026-12-14T08:15:44.574073+00:00"
+ "last_scan": "2026-12-14T08:30:56.589964+00:00",
+ "updated": "2026-12-14T08:30:56.589964+00:00"
 }
