@@ -225,6 +225,7 @@
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
   "CircuitVerse/cv-frontend-vue#1670",
+  "CircuitVerse/cv-frontend-vue#1672",
   "JabRef/jabref#18086",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
@@ -262,6 +263,7 @@
   "ML4SCI/DeepLense-AI-Scientist#321",
   "ML4SCI/DeepLense-AI-Scientist#322",
   "ML4SCI/DeepLense-AI-Scientist#356",
+  "ML4SCI/DeepLense-AI-Scientist#358",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1155,6 +1157,7 @@
   "openfoodfacts/openfoodfacts-server#15835",
   "openfoodfacts/openfoodfacts-server#15847",
   "openfoodfacts/openfoodfacts-server#15858",
+  "openfoodfacts/openfoodfacts-server#15873",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -1797,14 +1800,15 @@
   "OWASP/cornucopia#3527": ""
  },
  "free": [
-  "jenkinsci/user-guide-ai-chatbot-plugin#166",
-  "openfoodfacts/openfoodfacts-web#1183"
+  "CircuitVerse/cv-frontend-vue#1672",
+  "ML4SCI/DeepLense-AI-Scientist#358",
+  "openfoodfacts/openfoodfacts-server#15873"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T11:01:14.295796+00:00",
- "updated": "2026-12-14T11:01:14.295796+00:00"
+ "last_scan": "2026-12-14T11:15:36.666068+00:00",
+ "updated": "2026-12-14T11:15:36.666068+00:00"
 }

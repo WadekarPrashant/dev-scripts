@@ -1,11 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-14 11:01 UTC  
+Last run: 2026-12-14 11:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-14T10:45:37Z: **17** new, **4** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-14T11:01:14Z: **13** new, **3** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-web#1183](https://github.com/openfoodfacts/openfoodfacts-web/issues/1183) [Reuse]: Vegly
-- [jenkinsci/user-guide-ai-chatbot-plugin#166](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues/166) Docs pages barely link to each other
+- [ML4SCI/DeepLense-AI-Scientist#358](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/358) Enhancement: Improve classification evaluation metrics with PR-AUC and edge-case tests
+- [CircuitVerse/cv-frontend-vue#1672](https://github.com/CircuitVerse/cv-frontend-vue/issues/1672) Bug: Running the testbench turns the clock back on even when Clock Enabled is off
+- [openfoodfacts/openfoodfacts-server#15873](https://github.com/openfoodfacts/openfoodfacts-server/issues/15873) We do not have a petfood brands.txt taxonomy
