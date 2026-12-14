@@ -261,6 +261,7 @@
   "ML4SCI/DeepLense-AI-Scientist#320",
   "ML4SCI/DeepLense-AI-Scientist#321",
   "ML4SCI/DeepLense-AI-Scientist#322",
+  "ML4SCI/DeepLense-AI-Scientist#356",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1784,16 +1785,15 @@
   "OWASP/cornucopia#3830": "",
   "OWASP/legacy2mcp#65": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/legacy2mcp#63": "analyzer,enhancement,help wanted,legacy-tech",
-  "OWASP/cornucopia#3405": "documentation,help wanted"
+  "OWASP/cornucopia#3405": "documentation,help wanted",
+  "OWASP/mastg#1492": "MASVS-NETWORK,TEMPORARILY-BLOCKED-FROM-ASSIGNMENT"
  },
- "free": [
-  "AOSSIE-Org/Rein#636"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T10:01:16.141279+00:00",
- "updated": "2026-12-14T10:01:16.141279+00:00"
+ "last_scan": "2026-12-14T10:15:45.667499+00:00",
+ "updated": "2026-12-14T10:15:45.667499+00:00"
 }
