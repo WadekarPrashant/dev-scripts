@@ -1864,9 +1864,7 @@
   "OWASP/Nest#6122": "bug",
   "OWASP/cve-lite-cli#2132": "bug,needs triage"
  },
- "free": [
-  "ohcnetwork/care_fe#17627"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1878,6 +1876,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T17:31:06.200172+00:00",
- "updated": "2026-12-14T17:31:06.200172+00:00"
+ "last_scan": "2026-12-14T17:45:46.345187+00:00",
+ "updated": "2026-12-14T17:45:46.345187+00:00"
 }
