@@ -231,6 +231,7 @@
   "CCExtractor/ultimate_alarm_clock#965",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
+  "CircuitVerse/cv-frontend-vue#1674",
   "JabRef/jabref#18086",
   "ML4SCI/DeepLense#292",
   "ML4SCI/DeepLense#293",
@@ -1351,6 +1352,7 @@
   "sugarlabs/musicblocks#11103",
   "sugarlabs/musicblocks#11104",
   "sugarlabs/musicblocks#11112",
+  "sugarlabs/musicblocks#11114",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -1854,10 +1856,11 @@
   "OWASP/cornucopia#3833": "",
   "OWASP/Nest#6119": "bug",
   "OWASP/Nest#6121": "bug",
-  "OWASP/Nest#6120": "bug"
+  "OWASP/Nest#6120": "bug",
+  "OWASP/cve-lite-cli#1462": "help wanted,research"
  },
  "free": [
-  "CCExtractor/sample-platform#1324"
+  "sugarlabs/musicblocks#11114"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1870,6 +1873,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T16:45:38.797114+00:00",
- "updated": "2026-12-14T16:45:38.797114+00:00"
+ "last_scan": "2026-12-14T17:01:18.546015+00:00",
+ "updated": "2026-12-14T17:01:18.546015+00:00"
 }
