@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-14 23:01 UTC  
+Last run: 2026-12-14 23:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-14T22:45:38Z: **23** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-14T23:01:12Z: **8** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip#41015](https://github.com/zulip/zulip/issues/41015) oidc: Support public OIDC clients without a client secret when PKCE is enabled
