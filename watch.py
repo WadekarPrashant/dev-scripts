@@ -85,6 +85,11 @@ FOCUS_LC = {o.lower() for o in FOCUS}
 FOCUS_REPOS = {
     "apache/camel-k",
     "apache/fineract-backoffice-ui",
+    # CNCF is in GSoC every year (2017-2026). Headlamp itself had no GSoC
+    # project 2023-2025; in 2026 one came via Inspektor Gadget's Headlamp
+    # plugin (security UX), so both repos are watched.
+    "kubernetes-sigs/headlamp",
+    "inspektor-gadget/headlamp-plugin",
 }
 FOCUS_REPOS_LC = {r.lower() for r in FOCUS_REPOS}
 
