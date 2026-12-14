@@ -1253,6 +1253,7 @@
   "oppia/oppia#28541",
   "oppia/oppia#28550",
   "oppia/oppia#28551",
+  "oppia/oppia#28561",
   "oppia/oppia-android#6585",
   "oppia/oppia-android#6590",
   "oppia/oppia-android#6591",
@@ -1287,6 +1288,7 @@
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
+  "sugarlabs/musicblocks#11091",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -1770,12 +1772,15 @@
   "OWASP/cve-lite-cli#1905": "bug,help wanted",
   "OWASP/Nest#6111": "bug"
  },
- "free": [],
+ "free": [
+  "oppia/oppia#28561",
+  "sugarlabs/musicblocks#11091"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T08:30:56.589964+00:00",
- "updated": "2026-12-14T08:30:56.589964+00:00"
+ "last_scan": "2026-12-14T08:45:38.990792+00:00",
+ "updated": "2026-12-14T08:45:38.990792+00:00"
 }
