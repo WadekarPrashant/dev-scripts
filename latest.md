@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-14 12:45 UTC  
+Last run: 2026-12-14 13:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-14T12:30:59Z: **18** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-14T12:45:39Z: **18** new, **4** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/workflow-basic-steps-plugin#571](https://github.com/jenkinsci/workflow-basic-steps-plugin/issues/571) withEnv does not unset system environment variable for external command
+- [ML4SCI/DeepLense#294](https://github.com/ML4SCI/DeepLense/issues/294) Physics-Informed SSL: zero-weight pretraining losses can propagate NaNs and cause unnecessary backward computation
