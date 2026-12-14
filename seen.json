@@ -1278,6 +1278,7 @@
   "stdlib-js/stdlib#17167",
   "stdlib-js/stdlib#17222",
   "stjude-rust-labs/sprocket#1474",
+  "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -1761,13 +1762,13 @@
   "OWASP/cve-lite-cli#1905": "bug,help wanted"
  },
  "free": [
-  "meshery/meshery#25602"
+  "sugarlabs/musicblocks#11088"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
  ],
- "last_scan": "2026-12-14T06:45:36.183462+00:00",
- "updated": "2026-12-14T06:45:36.183462+00:00"
+ "last_scan": "2026-12-14T07:01:17.760033+00:00",
+ "updated": "2026-12-14T07:01:17.760033+00:00"
 }
