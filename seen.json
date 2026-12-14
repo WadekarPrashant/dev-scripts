@@ -212,6 +212,7 @@
   "CCExtractor/ccextractor#2531",
   "CCExtractor/ccextractor#2538",
   "CCExtractor/ccextractor#2541",
+  "CCExtractor/ccextractor#2542",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -1883,9 +1884,7 @@
   "OWASP/Nest#6123": "",
   "OWASP/Nest#6124": "bug"
  },
- "free": [
-  "OneBusAway/watchdog#670"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1897,6 +1896,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-14T20:45:37.350930+00:00",
- "updated": "2026-12-14T20:45:37.350930+00:00"
+ "last_scan": "2026-12-14T21:01:13.234119+00:00",
+ "updated": "2026-12-14T21:01:13.234119+00:00"
 }
