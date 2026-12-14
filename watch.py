@@ -110,7 +110,22 @@ WATCH_REPOS = {
         'label:"help wanted","good first issue","first-timers-only"',
     "OWASP/owasp-ctf-in-a-box":
         "comments:0 -linked:pr",
+    # CircuitVerse opens every templated issue with `pending triage` and only
+    # takes contributors once a maintainer removes it. A templated issue still
+    # carries its type label, which is what tells "triaged" apart from the many
+    # Rails-repo issues that never had any label at all. Filers who answered
+    # "Are you working on this issue? Yes" keep theirs; is_free() reads that.
+    # {since} keeps the Rails backlog (100+ old triaged issues) out of the
+    # one-page search, so nothing old resurfaces as new.
+    "CircuitVerse/cv-frontend-vue":
+        '-label:"pending triage" -linked:pr label:"🐞 bug","🌟 feature" '
+        "created:>={since}",
+    "CircuitVerse/CircuitVerse":
+        '-label:"pending triage" -linked:pr label:"🐞 bug","🌟 feature" '
+        "created:>={since}",
 }
+# How far back the {since} placeholder in WATCH_REPOS reaches.
+CLAIMABLE_SINCE_DAYS = 90
 
 # How many issues a single Telegram message will list before summarising.
 MAX_PUSH = 12
@@ -244,6 +259,10 @@ CLAIM = re.compile(
 ABANDON = re.compile(
     r"(abandon|unassigned from this issue|no longer (working|active)|"
     r"not working on (this|it)|dropping this|free to (take|claim))", re.I)
+# Issue-form answer used by CircuitVerse (and Nest): the filer keeps it.
+WORKING_YES = re.compile(
+    r"are you working on (this|the) issue\??\s*(#+\s*)?\n\s*\**yes\b", re.I)
+
 SELF_PR = re.compile(
     r"((i|we)\s*(can|will|'ll|would be happy to|am happy to|intend to|plan to|"
     r"would like to|plan on)\s*(open|submit|send|file|put up|raise|make|"
@@ -327,6 +346,8 @@ def is_free(repo, num, body="", author=""):
     """Returns True/False, or None if the API calls failed. None matters: a
     failed call must NOT be read as "free", and the issue must stay unseen
     so the next run re-checks it."""
+    if WORKING_YES.search(body or ""):
+        return False
     if (SELF_PR.search(body or "") or BODY_CLAIM.search(body or "")
             or ELIDED_CLAIM.search(body or "") or ASSIGN_ME.search(body or "")
             or NOT_OPEN.search(body or "")):
@@ -512,21 +533,38 @@ def owasp_sweep(prev, stamp):
 
 
 
-def newly_claimable(already):
+def newly_claimable(already, seeded):
     """Issues in WATCH_REPOS that have just become takeable.
 
     Independent of the new-issue sweep: its own state key, its own query, and
     it never touches `seen`. One search call per repo. An issue only appears
     here once -- after that its key lives in `claimable_seen`.
+
+    A repo added to WATCH_REPOS is seeded on its first successful run: what
+    is already claimable is remembered, not announced. `seeded` holds the
+    repos done so; the caller stores the returned set.
     """
-    out, keys = [], set()
+    out, keys, done = [], set(), set(seeded)
+    since = (datetime.now(timezone.utc)
+             - timedelta(days=CLAIMABLE_SINCE_DAYS)).strftime("%Y-%m-%d")
     for repo, extra in WATCH_REPOS.items():
-        q = f"repo:{repo} is:issue is:open no:assignee {extra}"
-        for it in search(q, pages=1):
+        q = f"repo:{repo} is:issue is:open no:assignee {extra.format(since=since)}"
+        r = api("/search/issues?per_page=100&q=%s" % urllib.parse.quote(q))
+        time.sleep(2.2)
+        if r is None:
+            # Failed search: neither seed nor alert, and keep what we knew,
+            # or the caller's intersection would forget it and re-announce.
+            keys |= {k for k in already if k.startswith(repo + "#")}
+            continue
+        first = repo not in done
+        done.add(repo)
+        for it in r.get("items", []):
             key = f"{repo}#{it['number']}"
             keys.add(key)
             if key in already:
                 continue
+            if first:
+                continue  # the seed run: remember, never announce
             # The query only proves nobody is assigned. It cannot see a fix
             # that already merged without closing the issue, or a cross-
             # referenced open PR. cve-lite-cli#1590 passed every filter here
@@ -541,7 +579,7 @@ def newly_claimable(already):
             out.append({"repo": repo, "num": it["number"],
                         "title": it["title"], "url": it["html_url"],
                         "beginner": True, "claimable": True})
-    return out, keys
+    return out, keys, done
 
 
 def main():
@@ -641,8 +679,13 @@ def main():
                   f"{c['title'][:60]}", flush=True)
 
     claim_seen = set(state.get("claimable_seen", []))
+    # Repos already watched before seeding existed have a history in
+    # claimable_seen and must not be treated as new.
+    seeded = set(state.get("claimable_seeded",
+                           [r for r in WATCH_REPOS
+                            if any(k.startswith(r + "#") for k in claim_seen)]))
     try:
-        just_claimable, still_claimable = newly_claimable(claim_seen)
+        just_claimable, still_claimable, seeded = newly_claimable(claim_seen, seeded)
     except Exception as exc:  # noqa: BLE001
         print(f"  ! claimable pass failed: {exc}", flush=True)
         just_claimable, still_claimable = [], claim_seen
@@ -663,6 +706,7 @@ def main():
                "owasp": owasp_state,
                "free": sorted(f"{c['repo']}#{c['num']}" for c in free),
                "claimable_seen": sorted(claim_seen),
+               "claimable_seeded": sorted(seeded),
                "last_scan": now.isoformat(),
                "updated": now.isoformat()},
               open(STATE, "w", encoding="utf-8"), indent=1)
