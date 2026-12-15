@@ -314,6 +314,8 @@
   "ML4SCI/DeepLense-AI-Scientist#400",
   "ML4SCI/DeepLense-AI-Scientist#401",
   "ML4SCI/DeepLense-AI-Scientist#402",
+  "ML4SCI/DeepLense-AI-Scientist#405",
+  "ML4SCI/DeepLense-AI-Scientist#406",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -663,6 +665,7 @@
   "RocketChat/EmbeddedChat#1493",
   "RocketChat/EmbeddedChat#1495",
   "RocketChat/EmbeddedChat#1498",
+  "RocketChat/EmbeddedChat#1501",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1056,6 +1059,7 @@
   "learningequality/kolibri#16316",
   "learningequality/kolibri#16322",
   "learningequality/kolibri#16323",
+  "learningequality/kolibri#16324",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2075,7 +2079,8 @@
   "OWASP/Nest#6139": "bug",
   "OWASP/DecodeBox#113": "enhancement",
   "OWASP/Nest#6140": "",
-  "OWASP/Nest#6141": "enhancement"
+  "OWASP/Nest#6141": "enhancement",
+  "OWASP/www-project-top-10-for-large-language-model-applications#877": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2089,6 +2094,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T15:45:26.981490+00:00",
- "updated": "2026-12-15T15:45:26.981490+00:00"
+ "last_scan": "2026-12-15T16:00:52.377727+00:00",
+ "updated": "2026-12-15T16:00:52.377727+00:00"
 }
