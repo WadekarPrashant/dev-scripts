@@ -352,6 +352,7 @@
   "ML4SCI/DeepLense-AI-Scientist#426",
   "ML4SCI/DeepLense-AI-Scientist#427",
   "ML4SCI/DeepLense-AI-Scientist#429",
+  "ML4SCI/DeepLense-AI-Scientist#430",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2190,6 +2191,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T23:00:49.792970+00:00",
- "updated": "2026-12-15T23:00:49.792970+00:00"
+ "last_scan": "2026-12-15T23:15:27.420515+00:00",
+ "updated": "2026-12-15T23:15:27.420515+00:00"
 }
