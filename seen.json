@@ -294,6 +294,7 @@
   "ML4SCI/DeepLense-AI-Scientist#376",
   "ML4SCI/DeepLense-AI-Scientist#377",
   "ML4SCI/DeepLense-AI-Scientist#378",
+  "ML4SCI/DeepLense-AI-Scientist#379",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1925,11 +1926,7 @@
   "OWASP/AISVS#1270": "",
   "OWASP/cve-lite-cli#2148": "bug,needs triage,parser"
  },
- "free": [
-  "OneBusAway/maglev#2446",
-  "konflux-ci/konflux-ci#10512",
-  "openfoodfacts/openfoodfacts-python#601"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1941,6 +1938,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T05:31:02.809148+00:00",
- "updated": "2026-12-15T05:31:02.809148+00:00"
+ "last_scan": "2026-12-15T05:45:39.688981+00:00",
+ "updated": "2026-12-15T05:45:39.688981+00:00"
 }
