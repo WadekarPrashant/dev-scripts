@@ -246,6 +246,7 @@
   "CircuitVerse/cv-frontend-vue#1674",
   "CircuitVerse/cv-frontend-vue#1676",
   "CircuitVerse/cv-frontend-vue#1680",
+  "CircuitVerse/cv-frontend-vue#1683",
   "JabRef/jabref#18086",
   "ML4SCI/DeepLense#292",
   "ML4SCI/DeepLense#293",
@@ -316,6 +317,7 @@
   "ML4SCI/DeepLense-AI-Scientist#402",
   "ML4SCI/DeepLense-AI-Scientist#405",
   "ML4SCI/DeepLense-AI-Scientist#406",
+  "ML4SCI/DeepLense-AI-Scientist#407",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -627,6 +629,7 @@
   "OneBusAway/maglev#2444",
   "OneBusAway/maglev#2446",
   "OneBusAway/maglev#2447",
+  "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
@@ -1102,6 +1105,7 @@
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
+  "matrix-org/twim-config#126",
   "mautic/mautic#18440",
   "mautic/mautic#18472",
   "mautic/mautic#18485",
@@ -2082,7 +2086,10 @@
   "OWASP/Nest#6141": "enhancement",
   "OWASP/www-project-top-10-for-large-language-model-applications#877": ""
  },
- "free": [],
+ "free": [
+  "CircuitVerse/cv-frontend-vue#1683",
+  "matrix-org/twim-config#126"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2094,6 +2101,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T16:00:52.377727+00:00",
- "updated": "2026-12-15T16:00:52.377727+00:00"
+ "last_scan": "2026-12-15T16:15:29.628814+00:00",
+ "updated": "2026-12-15T16:15:29.628814+00:00"
 }
