@@ -255,6 +255,7 @@
   "ML4SCI/DeepLense#292",
   "ML4SCI/DeepLense#293",
   "ML4SCI/DeepLense#294",
+  "ML4SCI/DeepLense#297",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -1493,6 +1494,7 @@
   "sugarlabs/musicblocks#11140",
   "sugarlabs/musicblocks#11143",
   "sugarlabs/musicblocks#11145",
+  "sugarlabs/musicblocks#11148",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2128,6 +2130,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T18:15:25.969907+00:00",
- "updated": "2026-12-15T18:15:25.969907+00:00"
+ "last_scan": "2026-12-15T18:30:39.680127+00:00",
+ "updated": "2026-12-15T18:30:39.680127+00:00"
 }
