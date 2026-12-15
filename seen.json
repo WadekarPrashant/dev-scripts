@@ -600,6 +600,7 @@
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
+  "OneBusAway/vehicle-positions#1142",
   "OneBusAway/watchdog#670",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
@@ -1902,10 +1903,7 @@
   "OWASP/Nest#6125": "",
   "OWASP/Nest#6126": "bug"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44454",
-  "jenkinsci/gitlab-plugin#2102"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1917,6 +1915,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T00:01:11.782240+00:00",
- "updated": "2026-12-15T00:01:11.782240+00:00"
+ "last_scan": "2026-12-15T00:15:44.039732+00:00",
+ "updated": "2026-12-15T00:15:44.039732+00:00"
 }
