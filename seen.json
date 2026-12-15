@@ -362,6 +362,7 @@
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
+  "ML4SCI/GENIE#41",
   "OWASP/AI-Vulnerabilities-Playground#6",
   "OWASP/AI-Vulnerabilities-Playground#7",
   "OWASP/AISVS#1242",
@@ -688,6 +689,8 @@
   "OneBusAway/wayfinder#793",
   "OneBusAway/wayfinder#836",
   "OneBusAway/wayfinder#838",
+  "OneBusAway/wayfinder#839",
+  "OneBusAway/wayfinder#840",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
   "PalisadoesFoundation/talawa#3380",
@@ -1011,6 +1014,8 @@
   "konflux-ci/multi-platform-controller#1216",
   "konflux-ci/operator-foundry#142",
   "konflux-ci/operator-foundry#152",
+  "konflux-ci/tekton-integration-catalog#371",
+  "konflux-ci/tekton-integration-catalog#372",
   "kornia/kornia-rs#1488",
   "kornia/kornia-rs#1649",
   "kornia/kornia-slam#327",
@@ -1238,6 +1243,7 @@
   "mozilla/ai-dev#7924",
   "ohcnetwork/care_fe#17554",
   "ohcnetwork/care_fe#17627",
+  "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
   "openfoodfacts/folksonomy_api#440",
@@ -2156,17 +2162,13 @@
   "OWASP/legacy2mcp#235": "",
   "OWASP/Nest#5872": "bug",
   "OWASP/legacy2mcp#237": "",
-  "OWASP/Nest#6146": "bug"
+  "OWASP/Nest#6146": "bug",
+  "OWASP/Nettacker#2004": "",
+  "OWASP/legacy2mcp#174": "enhancement,needs-design"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#421",
-  "ML4SCI/DeepLense-AI-Scientist#422",
-  "ML4SCI/DeepLense-AI-Scientist#423",
-  "ML4SCI/DeepLense-AI-Scientist#424",
-  "ML4SCI/DeepLense-AI-Scientist#425",
-  "ML4SCI/DeepLense-AI-Scientist#426",
-  "ML4SCI/DeepLense-AI-Scientist#427",
-  "jenkinsci/cloudbees-jenkins-advisor-plugin#289"
+  "ML4SCI/GENIE#41",
+  "omegaup/omegaup#10747"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2179,6 +2181,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T21:15:26.732526+00:00",
- "updated": "2026-12-15T21:15:26.732526+00:00"
+ "last_scan": "2026-12-15T21:30:47.676610+00:00",
+ "updated": "2026-12-15T21:30:47.676610+00:00"
 }
