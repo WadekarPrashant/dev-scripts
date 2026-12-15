@@ -2070,11 +2070,10 @@
   "OWASP/AISVS#1276": "",
   "OWASP/Nest#6139": "bug",
   "OWASP/DecodeBox#113": "enhancement",
-  "OWASP/Nest#6140": ""
+  "OWASP/Nest#6140": "",
+  "OWASP/Nest#6141": "enhancement"
  },
- "free": [
-  "jenkinsci/pipeline-graph-view-plugin#1625"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2086,6 +2085,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T15:00:48.958005+00:00",
- "updated": "2026-12-15T15:00:48.958005+00:00"
+ "last_scan": "2026-12-15T15:15:28.815428+00:00",
+ "updated": "2026-12-15T15:15:28.815428+00:00"
 }
