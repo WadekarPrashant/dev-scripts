@@ -620,6 +620,7 @@
   "OneBusAway/vehicle-positions#1144",
   "OneBusAway/vehicle-positions#1147",
   "OneBusAway/watchdog#670",
+  "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "OpenMS/pyopenms_viz#217",
@@ -737,6 +738,7 @@
   "apache/camel-k#7034",
   "apache/camel-k#7037",
   "apache/camel-k#7043",
+  "apache/camel-k#7048",
   "apache/datafusion-comet#7789",
   "apache/datafusion-comet#7790",
   "apache/datafusion-comet#7791",
@@ -1326,6 +1328,7 @@
   "openfoodfacts/smooth-app#8182",
   "openfoodfacts/smooth-app#8183",
   "openfoodfacts/smooth-app#8184",
+  "openfoodfacts/smooth-app#8198",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -1947,10 +1950,11 @@
   "OWASP/cve-lite-cli#2152": "bug,needs triage",
   "OWASP/cve-lite-cli#2151": "bug,needs triage",
   "OWASP/cve-lite-cli#2150": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2149": "bug,needs triage"
+  "OWASP/cve-lite-cli#2149": "bug,needs triage",
+  "OWASP/mastg#4059": ""
  },
  "free": [
-  "OneBusAway/vehicle-positions#1147"
+  "openfoodfacts/smooth-app#8198"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1963,6 +1967,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T08:15:37.558110+00:00",
- "updated": "2026-12-15T08:15:37.558110+00:00"
+ "last_scan": "2026-12-15T08:30:59.309757+00:00",
+ "updated": "2026-12-15T08:30:59.309757+00:00"
 }
