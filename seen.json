@@ -351,6 +351,7 @@
   "ML4SCI/DeepLense-AI-Scientist#425",
   "ML4SCI/DeepLense-AI-Scientist#426",
   "ML4SCI/DeepLense-AI-Scientist#427",
+  "ML4SCI/DeepLense-AI-Scientist#429",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2177,9 +2178,7 @@
   "OWASP/wstg#1865": "new",
   "OWASP/cve-lite-cli#2139": "bug,help wanted"
  },
- "free": [
-  "OSGeo/grass#8439"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2191,6 +2190,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T22:45:24.491850+00:00",
- "updated": "2026-12-15T22:45:24.491850+00:00"
+ "last_scan": "2026-12-15T23:00:49.792970+00:00",
+ "updated": "2026-12-15T23:00:49.792970+00:00"
 }
