@@ -313,6 +313,7 @@
   "ML4SCI/DeepLense-AI-Scientist#398",
   "ML4SCI/DeepLense-AI-Scientist#400",
   "ML4SCI/DeepLense-AI-Scientist#401",
+  "ML4SCI/DeepLense-AI-Scientist#402",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1053,6 +1054,8 @@
   "learningequality/kolibri#16307",
   "learningequality/kolibri#16312",
   "learningequality/kolibri#16316",
+  "learningequality/kolibri#16322",
+  "learningequality/kolibri#16323",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2085,6 +2088,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T15:15:28.815428+00:00",
- "updated": "2026-12-15T15:15:28.815428+00:00"
+ "last_scan": "2026-12-15T15:30:45.917920+00:00",
+ "updated": "2026-12-15T15:30:45.917920+00:00"
 }
