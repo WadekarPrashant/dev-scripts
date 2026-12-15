@@ -600,6 +600,7 @@
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
   "OneBusAway/maglev#2442",
+  "OneBusAway/maglev#2444",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1018,6 +1019,8 @@
   "learningequality/kolibri-design-system#1447",
   "learningequality/kolibri-design-system#1450",
   "learningequality/kolibri-design-system#1451",
+  "learningequality/kolibri-design-system#1457",
+  "learningequality/le-utils#267",
   "learningequality/morango#432",
   "learningequality/morango#433",
   "learningequality/ricecooker#898",
@@ -1913,7 +1916,9 @@
   "OWASP/Nest#6128": "enhancement",
   "OWASP/AISVS#1270": ""
  },
- "free": [],
+ "free": [
+  "learningequality/le-utils#267"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1925,6 +1930,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T04:45:34.160013+00:00",
- "updated": "2026-12-15T04:45:34.160013+00:00"
+ "last_scan": "2026-12-15T05:01:12.951524+00:00",
+ "updated": "2026-12-15T05:01:12.951524+00:00"
 }
