@@ -954,6 +954,7 @@
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
+  "jenkinsci/jenkins#28111",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/kubernetes-plugin#2905",
   "jenkinsci/label-linked-jobs-plugin#48",
@@ -1127,6 +1128,7 @@
   "llvm/llvm-project#250584",
   "llvm/llvm-project#251048",
   "llvm/llvm-project#252873",
+  "llvm/llvm-project#252896",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -2118,7 +2120,9 @@
   "OWASP/legacy2mcp#235": "",
   "OWASP/Nest#5872": "bug"
  },
- "free": [],
+ "free": [
+  "llvm/llvm-project#252896"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2130,6 +2134,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T18:30:39.680127+00:00",
- "updated": "2026-12-15T18:30:39.680127+00:00"
+ "last_scan": "2026-12-15T18:45:26.242651+00:00",
+ "updated": "2026-12-15T18:45:26.242651+00:00"
 }
