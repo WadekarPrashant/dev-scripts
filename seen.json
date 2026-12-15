@@ -324,6 +324,7 @@
   "ML4SCI/DeepLense-AI-Scientist#409",
   "ML4SCI/DeepLense-AI-Scientist#410",
   "ML4SCI/DeepLense-AI-Scientist#411",
+  "ML4SCI/DeepLense-AI-Scientist#413",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -637,6 +638,11 @@
   "OneBusAway/maglev#2447",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
+  "OneBusAway/onebusaway-ios#2520",
+  "OneBusAway/onebusaway-ios#2522",
+  "OneBusAway/onebusaway-ios#2524",
+  "OneBusAway/onebusaway-ios#2526",
+  "OneBusAway/onebusaway-ios#2528",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -2116,6 +2122,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T17:15:28.054829+00:00",
- "updated": "2026-12-15T17:15:28.054829+00:00"
+ "last_scan": "2026-12-15T17:30:40.384434+00:00",
+ "updated": "2026-12-15T17:30:40.384434+00:00"
 }
