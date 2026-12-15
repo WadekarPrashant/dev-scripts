@@ -2171,7 +2171,8 @@
   "OWASP/Nest#6146": "bug",
   "OWASP/Nettacker#2004": "",
   "OWASP/legacy2mcp#174": "enhancement,needs-design",
-  "OWASP/www-project-mcp-top-10#83": ""
+  "OWASP/www-project-mcp-top-10#83": "",
+  "OWASP/wstg#1865": "new"
  },
  "free": [],
  "claimable_seen": [
@@ -2185,6 +2186,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T22:00:47.341428+00:00",
- "updated": "2026-12-15T22:00:47.341428+00:00"
+ "last_scan": "2026-12-15T22:15:26.053625+00:00",
+ "updated": "2026-12-15T22:15:26.053625+00:00"
 }
