@@ -1271,6 +1271,7 @@
   "openfoodfacts/openfoodfacts-explorer#2385",
   "openfoodfacts/openfoodfacts-explorer#2388",
   "openfoodfacts/openfoodfacts-explorer#2393",
+  "openfoodfacts/openfoodfacts-explorer#2394",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-infrastructure#752",
   "openfoodfacts/openfoodfacts-infrastructure#762",
@@ -2129,10 +2130,11 @@
   "OWASP/Nest#6142": "",
   "OWASP/cve-lite-cli#2160": "bug,in-house",
   "OWASP/legacy2mcp#235": "",
-  "OWASP/Nest#5872": "bug"
+  "OWASP/Nest#5872": "bug",
+  "OWASP/legacy2mcp#237": ""
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8504"
+  "openfoodfacts/openfoodfacts-explorer#2394"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2145,6 +2147,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T19:30:38.382904+00:00",
- "updated": "2026-12-15T19:30:38.382904+00:00"
+ "last_scan": "2026-12-15T19:45:29.738358+00:00",
+ "updated": "2026-12-15T19:45:29.738358+00:00"
 }
