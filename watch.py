@@ -111,7 +111,7 @@ FOCUS_REPOS_LC = {r.lower() for r in FOCUS_REPOS}
 # ctf-in-a-box from 2 to 0, every excluded one a false alarm.
 WATCH_REPOS = {
     "OWASP/cve-lite-cli":
-        '-label:"needs triage" -linked:pr '
+        '-label:"needs triage" -label:in-house -linked:pr '
         'label:"help wanted","good first issue","first-timers-only"',
     "OWASP/owasp-ctf-in-a-box":
         "comments:0 -linked:pr",
@@ -136,6 +136,7 @@ CLAIMABLE_SINCE_DAYS = 90
 MAX_PUSH = 12
 # Never look further back than this, however long the watcher was down.
 MAX_LOOKBACK_H = 72
+SEARCH_LAG = timedelta(minutes=60)
 BATCH = 20
 
 BEGINNER = re.compile(
@@ -200,6 +201,7 @@ BOT_REFUSAL = re.compile(
     r"already assigned to someone else|can't be claimed|cannot be claimed|"
     r"you're already assigned to|a maintainer needs to assign", re.I)
 TRIAGE_LABEL = re.compile(r"needs.?triage|awaiting.?triage|untriaged", re.I)
+MAINTAINER_ONLY = re.compile(r"(^|,)in-house(,|$)", re.I)
 # Learning Equality stamps a banner into the issue body itself, and a bot
 # turns away anyone who asks anyway. The issue is open, unassigned, labelled
 # "good first issue" -- and still not yours to take. Other projects word it
@@ -519,6 +521,11 @@ def owasp_sweep(prev, stamp):
         state[key] = sig
         if seeding or was == sig:
             continue
+        # `in-house` means only a maintainer can assign it: /assign-me is
+        # refused. cve-lite-cli#2149 was pushed as "JUST TRIAGED" when triage
+        # had in fact made it in-house.
+        if MAINTAINER_ONLY.search(sig):
+            continue
         if was is None:
             why = "new"
         elif TRIAGE_LABEL.search(was) and not TRIAGE_LABEL.search(sig):
@@ -613,7 +620,15 @@ def main():
     since = floor
     if state.get("last_scan"):
         try:
-            since = max(floor, datetime.fromisoformat(state["last_scan"]))
+            # Re-search a window before the last run: GitHub's search index
+            # lags, so an issue created just before a run is often not yet
+            # searchable then, and with no overlap it is never seen until
+            # someone comments on it. webshield-library#82 was created at
+            # 12:26, missed by the 12:30/12:45/13:00 runs, and surfaced only
+            # after another contributor's 13:07 claim bumped it. `seen` and
+            # the OWASP pass's label state keep the overlap from re-alerting.
+            since = max(floor, datetime.fromisoformat(state["last_scan"])
+                        - SEARCH_LAG)
         except ValueError:
             pass
     stamp = since.strftime("%Y-%m-%dT%H:%M:%SZ")
