@@ -266,9 +266,13 @@ CLAIM = re.compile(
 ABANDON = re.compile(
     r"(abandon|unassigned from this issue|no longer (working|active)|"
     r"not working on (this|it)|dropping this|free to (take|claim))", re.I)
-# Issue-form answer used by CircuitVerse (and Nest): the filer keeps it.
+# Issue-form answer: the filer keeps it. CircuitVerse asks "Are you working
+# on this issue?" with a plain "Yes"; Nest's bug form asks "**Are you going to
+# work on fixing this?**" with a checklist, ticked "- [x] Yes" (Nest#6135 and
+# #6139 were pushed as free; the filer kept both).
 WORKING_YES = re.compile(
-    r"are you working on (this|the) issue\??\s*(#+\s*)?\n\s*\**yes\b", re.I)
+    r"(are you working on (this|the) issue|are you going to work on fixing this)"
+    r"\??\**\s*(#+\s*)?\n\s*(-\s*\[x\]\s*|\**)yes\b", re.I)
 
 SELF_PR = re.compile(
     r"((i|we)\s*(can|will|'ll|would be happy to|am happy to|intend to|plan to|"
@@ -525,6 +529,11 @@ def owasp_sweep(prev, stamp):
         # refused. cve-lite-cli#2149 was pushed as "JUST TRIAGED" when triage
         # had in fact made it in-house.
         if MAINTAINER_ONLY.search(sig):
+            continue
+        # The filer said they will fix it (Nest's "[x] Yes", or "I'll open a
+        # PR" in the body): theirs, not free. Nest#6135/#6139, DecodeBox#113.
+        body = it.get("body") or ""
+        if WORKING_YES.search(body) or SELF_PR.search(body):
             continue
         if was is None:
             why = "new"
