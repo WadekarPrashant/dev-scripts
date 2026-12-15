@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-15 07:45 UTC  
+Last run: 2026-12-15 08:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-15T07:30:57Z: **19** new, **1** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-15T07:45:39Z: **17** new, **6** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [CircuitVerse/CircuitVerse#8498](https://github.com/CircuitVerse/CircuitVerse/issues/8498) Function Regression
