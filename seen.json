@@ -978,6 +978,7 @@
   "internetarchive/openlibrary#14910",
   "jenkinsci/azure-keyvault-plugin#400",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
+  "jenkinsci/electricflow-plugin#439",
   "jenkinsci/git-client-plugin#1823",
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/gitlab-plugin#2096",
@@ -1126,6 +1127,7 @@
   "learningequality/kolibri#16327",
   "learningequality/kolibri#16330",
   "learningequality/kolibri#16331",
+  "learningequality/kolibri#16333",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2168,7 +2170,8 @@
   "OWASP/legacy2mcp#237": "",
   "OWASP/Nest#6146": "bug",
   "OWASP/Nettacker#2004": "",
-  "OWASP/legacy2mcp#174": "enhancement,needs-design"
+  "OWASP/legacy2mcp#174": "enhancement,needs-design",
+  "OWASP/www-project-mcp-top-10#83": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2182,6 +2185,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T21:45:25.896081+00:00",
- "updated": "2026-12-15T21:45:25.896081+00:00"
+ "last_scan": "2026-12-15T22:00:47.341428+00:00",
+ "updated": "2026-12-15T22:00:47.341428+00:00"
 }
