@@ -292,6 +292,7 @@
   "ML4SCI/DeepLense-AI-Scientist#372",
   "ML4SCI/DeepLense-AI-Scientist#375",
   "ML4SCI/DeepLense-AI-Scientist#376",
+  "ML4SCI/DeepLense-AI-Scientist#377",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1916,9 +1917,7 @@
   "OWASP/Nest#6128": "enhancement",
   "OWASP/AISVS#1270": ""
  },
- "free": [
-  "learningequality/le-utils#267"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1930,6 +1929,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T05:01:12.951524+00:00",
- "updated": "2026-12-15T05:01:12.951524+00:00"
+ "last_scan": "2026-12-15T05:15:37.809247+00:00",
+ "updated": "2026-12-15T05:15:37.809247+00:00"
 }
