@@ -303,6 +303,7 @@
   "ML4SCI/DeepLense-AI-Scientist#383",
   "ML4SCI/DeepLense-AI-Scientist#384",
   "ML4SCI/DeepLense-AI-Scientist#385",
+  "ML4SCI/DeepLense-AI-Scientist#393",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1967,11 +1968,11 @@
   "OWASP/mastg#4061": "",
   "OWASP/AISVS#1274": "",
   "OWASP/AISVS#1273": "",
-  "OWASP/Nest#6130": ""
+  "OWASP/Nest#6130": "",
+  "OWASP/mastg#4062": "",
+  "OWASP/Nettacker#2000": ""
  },
- "free": [
-  "jenkinsci/jenkins-lint#160"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1983,6 +1984,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T10:00:51.213222+00:00",
- "updated": "2026-12-15T10:00:51.213222+00:00"
+ "last_scan": "2026-12-15T10:15:34.256507+00:00",
+ "updated": "2026-12-15T10:15:34.256507+00:00"
 }
