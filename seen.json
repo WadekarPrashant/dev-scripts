@@ -54,6 +54,7 @@
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
+  "AOSSIE-Org/IndexedDB-Import-Export#155",
   "AOSSIE-Org/LibrEd#14",
   "AOSSIE-Org/MCP-Template#40",
   "AOSSIE-Org/MCP-Template#42",
@@ -238,6 +239,7 @@
   "CCExtractor/sample-platform#1321",
   "CCExtractor/sample-platform#1323",
   "CCExtractor/sample-platform#1324",
+  "CCExtractor/sample-platform#1328",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/ultimate_alarm_clock#965",
@@ -666,6 +668,7 @@
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
+  "OneBusAway/wayfinder#836",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
   "PalisadoesFoundation/talawa#3380",
@@ -1090,6 +1093,7 @@
   "learningequality/kolibri#16324",
   "learningequality/kolibri#16326",
   "learningequality/kolibri#16327",
+  "learningequality/kolibri#16330",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1500,6 +1504,7 @@
   "sugarlabs/musicblocks#11145",
   "sugarlabs/musicblocks#11148",
   "sugarlabs/musicblocks#11150",
+  "sugarlabs/musicblocks#11152",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -1547,6 +1552,7 @@
   "zulip/zulip#41015",
   "zulip/zulip#41024",
   "zulip/zulip#41026",
+  "zulip/zulip#41032",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-terminal#1694",
@@ -2123,9 +2129,7 @@
   "OWASP/legacy2mcp#235": "",
   "OWASP/Nest#5872": "bug"
  },
- "free": [
-  "sugarlabs/musicblocks#11150"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2137,6 +2141,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T19:00:58.411061+00:00",
- "updated": "2026-12-15T19:00:58.411061+00:00"
+ "last_scan": "2026-12-15T19:15:25.657871+00:00",
+ "updated": "2026-12-15T19:15:25.657871+00:00"
 }
