@@ -244,6 +244,7 @@
   "CircuitVerse/CircuitVerse#8498",
   "CircuitVerse/CircuitVerse#8499",
   "CircuitVerse/CircuitVerse#8500",
+  "CircuitVerse/CircuitVerse#8502",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -1084,6 +1085,7 @@
   "learningequality/kolibri#16323",
   "learningequality/kolibri#16324",
   "learningequality/kolibri#16326",
+  "learningequality/kolibri#16327",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2126,6 +2128,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T18:00:46.879155+00:00",
- "updated": "2026-12-15T18:00:46.879155+00:00"
+ "last_scan": "2026-12-15T18:15:25.969907+00:00",
+ "updated": "2026-12-15T18:15:25.969907+00:00"
 }
