@@ -618,6 +618,7 @@
   "OneBusAway/vehicle-positions#1141",
   "OneBusAway/vehicle-positions#1142",
   "OneBusAway/vehicle-positions#1144",
+  "OneBusAway/vehicle-positions#1147",
   "OneBusAway/watchdog#670",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
@@ -1949,7 +1950,7 @@
   "OWASP/cve-lite-cli#2149": "bug,needs triage"
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8498"
+  "OneBusAway/vehicle-positions#1147"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -1962,6 +1963,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T08:01:12.498222+00:00",
- "updated": "2026-12-15T08:01:12.498222+00:00"
+ "last_scan": "2026-12-15T08:15:37.558110+00:00",
+ "updated": "2026-12-15T08:15:37.558110+00:00"
 }
