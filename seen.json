@@ -341,6 +341,14 @@
   "ML4SCI/DeepLense-AI-Scientist#416",
   "ML4SCI/DeepLense-AI-Scientist#418",
   "ML4SCI/DeepLense-AI-Scientist#419",
+  "ML4SCI/DeepLense-AI-Scientist#420",
+  "ML4SCI/DeepLense-AI-Scientist#421",
+  "ML4SCI/DeepLense-AI-Scientist#422",
+  "ML4SCI/DeepLense-AI-Scientist#423",
+  "ML4SCI/DeepLense-AI-Scientist#424",
+  "ML4SCI/DeepLense-AI-Scientist#425",
+  "ML4SCI/DeepLense-AI-Scientist#426",
+  "ML4SCI/DeepLense-AI-Scientist#427",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -964,6 +972,7 @@
   "intel/SVS-Extension-for-PostgreSQL#116",
   "internetarchive/openlibrary#14910",
   "jenkinsci/azure-keyvault-plugin#400",
+  "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
   "jenkinsci/git-client-plugin#1823",
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/gitlab-plugin#2096",
@@ -1109,6 +1118,7 @@
   "learningequality/kolibri#16326",
   "learningequality/kolibri#16327",
   "learningequality/kolibri#16330",
+  "learningequality/kolibri#16331",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2145,12 +2155,18 @@
   "OWASP/cve-lite-cli#2160": "bug,in-house",
   "OWASP/legacy2mcp#235": "",
   "OWASP/Nest#5872": "bug",
-  "OWASP/legacy2mcp#237": ""
+  "OWASP/legacy2mcp#237": "",
+  "OWASP/Nest#6146": "bug"
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8507",
-  "CircuitVerse/CircuitVerse#8508",
-  "chaoss/CollectOSS#629"
+  "ML4SCI/DeepLense-AI-Scientist#421",
+  "ML4SCI/DeepLense-AI-Scientist#422",
+  "ML4SCI/DeepLense-AI-Scientist#423",
+  "ML4SCI/DeepLense-AI-Scientist#424",
+  "ML4SCI/DeepLense-AI-Scientist#425",
+  "ML4SCI/DeepLense-AI-Scientist#426",
+  "ML4SCI/DeepLense-AI-Scientist#427",
+  "jenkinsci/cloudbees-jenkins-advisor-plugin#289"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2163,6 +2179,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T21:00:48.337592+00:00",
- "updated": "2026-12-15T21:00:48.337592+00:00"
+ "last_scan": "2026-12-15T21:15:26.732526+00:00",
+ "updated": "2026-12-15T21:15:26.732526+00:00"
 }
