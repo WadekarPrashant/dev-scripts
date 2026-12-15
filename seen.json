@@ -2054,11 +2054,7 @@
   "OWASP/cve-lite-cli#2154": "bug,ci,needs triage",
   "OWASP/Nest#6135": "bug"
  },
- "free": [
-  "OneBusAway/vehicle-positions#1152",
-  "OneBusAway/vehicle-positions#1153",
-  "openfoodfacts/openfoodfacts-infrastructure#762"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2070,6 +2066,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T12:00:49.556289+00:00",
- "updated": "2026-12-15T12:00:49.556289+00:00"
+ "last_scan": "2026-12-15T12:15:29.827751+00:00",
+ "updated": "2026-12-15T12:15:29.827751+00:00"
 }
