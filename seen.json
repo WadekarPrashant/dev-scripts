@@ -640,6 +640,7 @@
   "OneBusAway/maglev#2444",
   "OneBusAway/maglev#2446",
   "OneBusAway/maglev#2447",
+  "OneBusAway/maglev#2449",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -969,6 +970,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#166",
   "jenkinsci/user-guide-ai-chatbot-plugin#167",
   "jenkinsci/workflow-basic-steps-plugin#571",
+  "jenkinsci/workflow-job-plugin#822",
   "konflux-ci/build-definitions#3942",
   "konflux-ci/build-definitions#3943",
   "konflux-ci/build-definitions#3951",
@@ -1497,6 +1499,7 @@
   "sugarlabs/musicblocks#11143",
   "sugarlabs/musicblocks#11145",
   "sugarlabs/musicblocks#11148",
+  "sugarlabs/musicblocks#11150",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2121,7 +2124,7 @@
   "OWASP/Nest#5872": "bug"
  },
  "free": [
-  "llvm/llvm-project#252896"
+  "sugarlabs/musicblocks#11150"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2134,6 +2137,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T18:45:26.242651+00:00",
- "updated": "2026-12-15T18:45:26.242651+00:00"
+ "last_scan": "2026-12-15T19:00:58.411061+00:00",
+ "updated": "2026-12-15T19:00:58.411061+00:00"
 }
