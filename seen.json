@@ -595,6 +595,7 @@
   "OWASP/www-project-hactu8#72",
   "OWASP/www-project-hactu8#73",
   "OWASP/www-project-mcp-top-10#79",
+  "OneBusAway/go-gtfs#101",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -603,6 +604,7 @@
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
   "OneBusAway/vehicle-positions#1142",
+  "OneBusAway/vehicle-positions#1144",
   "OneBusAway/watchdog#670",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
@@ -1171,6 +1173,7 @@
   "openfoodfacts/openfoodfacts-explorer#2363",
   "openfoodfacts/openfoodfacts-explorer#2371",
   "openfoodfacts/openfoodfacts-explorer#2374",
+  "openfoodfacts/openfoodfacts-explorer#2385",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-infrastructure#752",
   "openfoodfacts/openfoodfacts-js#1051",
@@ -1908,7 +1911,10 @@
   "OWASP/CheatSheetSeries#3223": "",
   "OWASP/Nest#6128": "enhancement"
  },
- "free": [],
+ "free": [
+  "OneBusAway/vehicle-positions#1144",
+  "openfoodfacts/openfoodfacts-explorer#2385"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1920,6 +1926,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T02:45:37.379617+00:00",
- "updated": "2026-12-15T02:45:37.379617+00:00"
+ "last_scan": "2026-12-15T03:01:14.048121+00:00",
+ "updated": "2026-12-15T03:01:14.048121+00:00"
 }
