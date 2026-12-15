@@ -597,6 +597,7 @@
   "OWASP/www-project-mcp-top-10#79",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
+  "OneBusAway/maglev#2440",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1903,7 +1904,9 @@
   "OWASP/Nest#6125": "",
   "OWASP/Nest#6126": "bug"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2440"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -1915,6 +1918,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-15T00:15:44.039732+00:00",
- "updated": "2026-12-15T00:15:44.039732+00:00"
+ "last_scan": "2026-12-15T00:30:56.806637+00:00",
+ "updated": "2026-12-15T00:30:56.806637+00:00"
 }
