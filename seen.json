@@ -354,6 +354,7 @@
   "ML4SCI/DeepLense-AI-Scientist#427",
   "ML4SCI/DeepLense-AI-Scientist#429",
   "ML4SCI/DeepLense-AI-Scientist#430",
+  "ML4SCI/DeepLense-AI-Scientist#432",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1609,8 +1610,11 @@
   "zulip/zulip#41024",
   "zulip/zulip#41026",
   "zulip/zulip#41032",
+  "zulip/zulip#41039",
+  "zulip/zulip#41040",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
+  "zulip/zulip-flutter#2553",
   "zulip/zulip-terminal#1694",
   "zulip/zulip-terminal#1698",
   "zulip/zulip-terminal#1699",
@@ -2193,9 +2197,15 @@
   "OWASP/cve-lite-cli#2139": "bug,help wanted",
   "OWASP/cve-lite-cli#2165": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2168": "bug,needs triage",
-  "OWASP/cornucopia#3835": ""
+  "OWASP/cornucopia#3835": "",
+  "OWASP/Agentic-Evidence#59": "",
+  "OWASP/www-project-agent-memory-guard#53": "enhancement,integration"
  },
- "free": [],
+ "free": [
+  "zulip/zulip#41039",
+  "zulip/zulip#41040",
+  "zulip/zulip-flutter#2553"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2207,6 +2217,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T05:15:23.926337+00:00",
- "updated": "2026-12-16T05:15:23.926337+00:00"
+ "last_scan": "2026-12-16T05:30:35.980292+00:00",
+ "updated": "2026-12-16T05:30:35.980292+00:00"
 }
