@@ -1,10 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-16 16:45 UTC  
+Last run: 2026-12-16 17:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-16T15:30:38Z: **105** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-16T15:45:30Z: **116** new, **3** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/maglev#2473](https://github.com/OneBusAway/maglev/issues/2473) [Deferred] Static GTFS read consistency during reloads
+- [ML4SCI/DeepLense-AI-Scientist#457](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/457) Slurm job scripts: a newline or quote in a `SlurmJobConfig` field adds directives or shell lines
+- [ML4SCI/DeepLense-AI-Scientist#458](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/458) `TrainAgent` and `InferAgent` train and score whatever dataset and weights paths the model passes in its tool call
+- [sugarlabs/musicblocks#11185](https://github.com/sugarlabs/musicblocks/issues/11185) [Bug] MusicXML import error messages can't be translated

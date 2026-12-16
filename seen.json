@@ -379,6 +379,8 @@
   "ML4SCI/DeepLense-AI-Scientist#445",
   "ML4SCI/DeepLense-AI-Scientist#446",
   "ML4SCI/DeepLense-AI-Scientist#449",
+  "ML4SCI/DeepLense-AI-Scientist#457",
+  "ML4SCI/DeepLense-AI-Scientist#458",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1650,6 +1652,7 @@
   "sugarlabs/musicblocks#11176",
   "sugarlabs/musicblocks#11179",
   "sugarlabs/musicblocks#11181",
+  "sugarlabs/musicblocks#11185",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2316,10 +2319,14 @@
   "OWASP/Nest#6154": "",
   "OWASP/CheatSheetSeries#3239": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nettacker#2011": "",
-  "OWASP/Agentic-Evidence#46": ""
+  "OWASP/Agentic-Evidence#46": "",
+  "OWASP/DecodeBox#119": "bug",
+  "OWASP/DecodeBox#110": "enhancement"
  },
  "free": [
-  "OneBusAway/maglev#2473"
+  "ML4SCI/DeepLense-AI-Scientist#457",
+  "ML4SCI/DeepLense-AI-Scientist#458",
+  "sugarlabs/musicblocks#11185"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2332,6 +2339,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T16:45:30.383927+00:00",
- "updated": "2026-12-16T16:45:30.383927+00:00"
+ "last_scan": "2026-12-16T17:00:55.751104+00:00",
+ "updated": "2026-12-16T17:00:55.751104+00:00"
 }
