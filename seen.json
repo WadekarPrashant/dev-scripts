@@ -355,6 +355,7 @@
   "ML4SCI/DeepLense-AI-Scientist#429",
   "ML4SCI/DeepLense-AI-Scientist#430",
   "ML4SCI/DeepLense-AI-Scientist#432",
+  "ML4SCI/DeepLense-AI-Scientist#433",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1331,6 +1332,7 @@
   "openfoodfacts/openfoodfacts-infrastructure#752",
   "openfoodfacts/openfoodfacts-infrastructure#762",
   "openfoodfacts/openfoodfacts-js#1051",
+  "openfoodfacts/openfoodfacts-js#1056",
   "openfoodfacts/openfoodfacts-python#573",
   "openfoodfacts/openfoodfacts-python#575",
   "openfoodfacts/openfoodfacts-python#579",
@@ -2206,7 +2208,9 @@
   "OWASP/www-project-agent-memory-guard#53": "enhancement,integration",
   "OWASP/Agentic-Threat-Auditor#19": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#433"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2218,6 +2222,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T06:00:48.664296+00:00",
- "updated": "2026-12-16T06:00:48.664296+00:00"
+ "last_scan": "2026-12-16T06:15:25.855101+00:00",
+ "updated": "2026-12-16T06:15:25.855101+00:00"
 }
