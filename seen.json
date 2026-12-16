@@ -679,6 +679,8 @@
   "OneBusAway/maglev#2450",
   "OneBusAway/maglev#2451",
   "OneBusAway/maglev#2452",
+  "OneBusAway/maglev#2454",
+  "OneBusAway/maglev#2455",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -2249,7 +2251,10 @@
   "OWASP/cve-lite-cli#2174": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2173": "bug,enhancement,needs triage"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2454",
+  "OneBusAway/maglev#2455"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2261,6 +2266,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T10:15:27.887442+00:00",
- "updated": "2026-12-16T10:15:27.887442+00:00"
+ "last_scan": "2026-12-16T10:30:36.088978+00:00",
+ "updated": "2026-12-16T10:30:36.088978+00:00"
 }
