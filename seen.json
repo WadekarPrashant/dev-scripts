@@ -1573,6 +1573,7 @@
   "sugarlabs/musicblocks#11150",
   "sugarlabs/musicblocks#11152",
   "sugarlabs/musicblocks#11158",
+  "sugarlabs/musicblocks#11161",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2221,11 +2222,7 @@
   "OWASP/Agentic-Evidence#62": "",
   "OWASP/Agentic-Evidence#61": ""
  },
- "free": [
-  "OneBusAway/waystation#124",
-  "RocketChat/Rocket.Chat#44491",
-  "ohcnetwork/care_fe#17642"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2237,6 +2234,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T07:15:25.701982+00:00",
- "updated": "2026-12-16T07:15:25.701982+00:00"
+ "last_scan": "2026-12-16T07:30:41.905145+00:00",
+ "updated": "2026-12-16T07:30:41.905145+00:00"
 }
