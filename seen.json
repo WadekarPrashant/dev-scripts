@@ -735,6 +735,7 @@
   "OneBusAway/vehicle-positions#1171",
   "OneBusAway/vehicle-positions#1173",
   "OneBusAway/vehicle-positions#1174",
+  "OneBusAway/vehicle-positions#1177",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -1339,6 +1340,7 @@
   "ohcnetwork/care_fe#17627",
   "ohcnetwork/care_fe#17642",
   "ohcnetwork/care_fe#17648",
+  "ohcnetwork/care_fe#17654",
   "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -2324,9 +2326,7 @@
   "OWASP/DecodeBox#110": "enhancement"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#457",
-  "ML4SCI/DeepLense-AI-Scientist#458",
-  "sugarlabs/musicblocks#11185"
+  "ohcnetwork/care_fe#17654"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2339,6 +2339,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T17:00:55.751104+00:00",
- "updated": "2026-12-16T17:00:55.751104+00:00"
+ "last_scan": "2026-12-16T17:15:26.493576+00:00",
+ "updated": "2026-12-16T17:15:26.493576+00:00"
 }
