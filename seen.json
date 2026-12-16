@@ -868,6 +868,7 @@
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/stormcrawler#2353",
+  "apache/superset#47682",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
   "chaoss/CollectOSS#629",
@@ -2187,7 +2188,7 @@
   "OWASP/cve-lite-cli#2165": "bug,needs triage,parser"
  },
  "free": [
-  "konflux-ci/tekton-integration-catalog#376"
+  "apache/superset#47682"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2200,6 +2201,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T03:30:38.793150+00:00",
- "updated": "2026-12-16T03:30:38.793150+00:00"
+ "last_scan": "2026-12-16T03:45:26.900102+00:00",
+ "updated": "2026-12-16T03:45:26.900102+00:00"
 }
