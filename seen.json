@@ -2369,9 +2369,7 @@
   "OWASP/Agentic-Evidence#32": "",
   "OWASP/Agentic-Evidence#20": ""
  },
- "free": [
-  "zulip/zulipmcp#44"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2383,6 +2381,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T22:15:30.089770+00:00",
- "updated": "2026-12-16T22:15:30.089770+00:00"
+ "last_scan": "2026-12-16T22:30:35.358149+00:00",
+ "updated": "2026-12-16T22:30:35.358149+00:00"
 }
