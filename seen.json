@@ -746,6 +746,8 @@
   "OneBusAway/wayfinder#838",
   "OneBusAway/wayfinder#839",
   "OneBusAway/wayfinder#840",
+  "OneBusAway/wayfinder#843",
+  "OneBusAway/wayfinder#844",
   "OneBusAway/waystation#124",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
@@ -1099,6 +1101,7 @@
   "konflux-ci/tekton-integration-catalog#371",
   "konflux-ci/tekton-integration-catalog#372",
   "konflux-ci/tekton-integration-catalog#376",
+  "konflux-ci/tekton-integration-catalog#379",
   "kornia/kornia-rs#1488",
   "kornia/kornia-rs#1649",
   "kornia/kornia-rs#1798",
@@ -2331,11 +2334,7 @@
   "OWASP/Agentic-Evidence#68": "",
   "OWASP/Agentic-Evidence#67": "enhancement,help wanted"
  },
- "free": [
-  "AOSSIE-Org/Rein#647",
-  "AOSSIE-Org/SupportUsButton#51",
-  "RocketChat/Rocket.Chat.ReactNative#8051"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2347,6 +2346,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T17:30:35.545703+00:00",
- "updated": "2026-12-16T17:30:35.545703+00:00"
+ "last_scan": "2026-12-16T17:45:43.224097+00:00",
+ "updated": "2026-12-16T17:45:43.224097+00:00"
 }
