@@ -1019,6 +1019,7 @@
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/kubernetes-plugin#2905",
   "jenkinsci/kubernetes-plugin#2907",
+  "jenkinsci/kubernetes-plugin#2908",
   "jenkinsci/label-linked-jobs-plugin#48",
   "jenkinsci/lockable-resources-plugin#1182",
   "jenkinsci/okhttp-api-plugin#302",
@@ -2234,7 +2235,9 @@
   "OWASP/Nettacker#2005": "",
   "OWASP/legacy2mcp#75": "analyzer,enhancement,help wanted,legacy-tech"
  },
- "free": [],
+ "free": [
+  "jenkinsci/kubernetes-plugin#2908"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2246,6 +2249,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T09:27:49.804997+00:00",
- "updated": "2026-12-16T09:27:49.804997+00:00"
+ "last_scan": "2026-12-16T09:30:36.300777+00:00",
+ "updated": "2026-12-16T09:30:36.300777+00:00"
 }
