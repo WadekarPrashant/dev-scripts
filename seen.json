@@ -2190,7 +2190,8 @@
   "OWASP/www-project-mcp-top-10#83": "",
   "OWASP/wstg#1865": "new",
   "OWASP/cve-lite-cli#2139": "bug,help wanted",
-  "OWASP/cve-lite-cli#2165": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2165": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2168": "bug,needs triage"
  },
  "free": [],
  "claimable_seen": [
@@ -2204,6 +2205,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T04:30:39.371687+00:00",
- "updated": "2026-12-16T04:30:39.371687+00:00"
+ "last_scan": "2026-12-16T04:45:26.090184+00:00",
+ "updated": "2026-12-16T04:45:26.090184+00:00"
 }
