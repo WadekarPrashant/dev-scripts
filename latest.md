@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-16 13:15 UTC  
+Last run: 2026-12-16 13:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-16T12:00:50Z: **87** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-16T12:15:29Z: **91** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [meshery/meshery#25779](https://github.com/meshery/meshery/issues/25779) **[beginner]** [Docs] Sync Hugo Extended version (0.157.0 vs 0.158.0) across package.json, Dockerfile, and workflows
+- [mautic/mautic#18674](https://github.com/mautic/mautic/issues/18674) **[beginner]** Add variant on an Email A/B test returns a 500 error in 7.3.0
