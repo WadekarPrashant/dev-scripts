@@ -384,6 +384,7 @@
   "ML4SCI/DeepLense-AI-Scientist#457",
   "ML4SCI/DeepLense-AI-Scientist#458",
   "ML4SCI/DeepLense-AI-Scientist#464",
+  "ML4SCI/DeepLense-AI-Scientist#467",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -710,6 +711,7 @@
   "OneBusAway/maglev#2465",
   "OneBusAway/maglev#2472",
   "OneBusAway/maglev#2473",
+  "OneBusAway/maglev#2475",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -1725,7 +1727,9 @@
   "zulip/zulip-terminal#1708",
   "zulip/zulip-terminal#1709",
   "zulip/zulip-terminal#1712",
-  "zulip/zulip-terminal#1713"
+  "zulip/zulip-terminal#1713",
+  "zulip/zulip-terminal#1714",
+  "zulip/zulip-terminal#1715"
  ],
  "owasp": {
   "OWASP/legacy2mcp#206": "",
@@ -2339,7 +2343,11 @@
   "OWASP/Agentic-Evidence#67": "enhancement,help wanted",
   "OWASP/Top-10-for-Personal-Agents#7": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2475",
+  "zulip/zulip-terminal#1714",
+  "zulip/zulip-terminal#1715"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2351,6 +2359,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T18:15:26.718440+00:00",
- "updated": "2026-12-16T18:15:26.718440+00:00"
+ "last_scan": "2026-12-16T18:30:38.546523+00:00",
+ "updated": "2026-12-16T18:30:38.546523+00:00"
 }
