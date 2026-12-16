@@ -2212,7 +2212,8 @@
   "OWASP/Agentic-Threat-Auditor#23": "",
   "OWASP/Agentic-Threat-Auditor#22": "",
   "OWASP/Agentic-Threat-Auditor#21": "",
-  "OWASP/Agentic-Threat-Auditor#20": ""
+  "OWASP/Agentic-Threat-Auditor#20": "",
+  "OWASP/Nest#6148": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2226,6 +2227,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T06:45:27.594166+00:00",
- "updated": "2026-12-16T06:45:27.594166+00:00"
+ "last_scan": "2026-12-16T07:00:49.283226+00:00",
+ "updated": "2026-12-16T07:00:49.283226+00:00"
 }
