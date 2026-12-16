@@ -753,6 +753,7 @@
   "OneBusAway/wayfinder#840",
   "OneBusAway/wayfinder#843",
   "OneBusAway/wayfinder#844",
+  "OneBusAway/wayfinder#847",
   "OneBusAway/waystation#124",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
@@ -1233,6 +1234,7 @@
   "learningequality/kolibri#16348",
   "learningequality/kolibri#16349",
   "learningequality/kolibri#16351",
+  "learningequality/kolibri#16352",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2357,9 +2359,7 @@
   "OWASP/Nest#6155": "",
   "OWASP/www-project-ai-testing-guide#99": ""
  },
- "free": [
-  "jenkinsci/kubernetes-plugin#2911"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2371,6 +2371,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T20:30:41.062517+00:00",
- "updated": "2026-12-16T20:30:41.062517+00:00"
+ "last_scan": "2026-12-16T20:45:27.525858+00:00",
+ "updated": "2026-12-16T20:45:27.525858+00:00"
 }
