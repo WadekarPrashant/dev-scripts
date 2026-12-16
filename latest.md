@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-16 19:15 UTC  
+Last run: 2026-12-16 19:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-16T18:00:48Z: **82** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-16T18:15:27Z: **99** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [zulip/zulip-terminal#1718](https://github.com/zulip/zulip-terminal/issues/1718) Indicate to user when a conversation has reached the top and/or bottom
+- [chaoss/CollectOSS#631](https://github.com/chaoss/CollectOSS/issues/631) Large gap in pull_request_files data
