@@ -269,6 +269,7 @@
   "CircuitVerse/CircuitVerse#8504",
   "CircuitVerse/CircuitVerse#8507",
   "CircuitVerse/CircuitVerse#8508",
+  "CircuitVerse/CircuitVerse#8510",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -1250,6 +1251,7 @@
   "llvm/llvm-project#251048",
   "llvm/llvm-project#252873",
   "llvm/llvm-project#252896",
+  "llvm/llvm-project#253319",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -2312,7 +2314,8 @@
   "OWASP/Nest#6153": "bug",
   "OWASP/Nest#6154": "",
   "OWASP/CheatSheetSeries#3239": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/Nettacker#2011": ""
+  "OWASP/Nettacker#2011": "",
+  "OWASP/Agentic-Evidence#46": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2326,6 +2329,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T16:15:25.765124+00:00",
- "updated": "2026-12-16T16:15:25.765124+00:00"
+ "last_scan": "2026-12-16T16:30:38.751415+00:00",
+ "updated": "2026-12-16T16:30:38.751415+00:00"
 }
