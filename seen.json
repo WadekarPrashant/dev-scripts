@@ -674,6 +674,7 @@
   "OneBusAway/maglev#2449",
   "OneBusAway/maglev#2450",
   "OneBusAway/maglev#2451",
+  "OneBusAway/maglev#2452",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -2202,7 +2203,7 @@
   "OWASP/Nest#5872": "bug",
   "OWASP/legacy2mcp#237": "",
   "OWASP/Nest#6146": "bug",
-  "OWASP/Nettacker#2004": "",
+  "OWASP/Nettacker#2004": "low priority",
   "OWASP/legacy2mcp#174": "enhancement,needs-design",
   "OWASP/www-project-mcp-top-10#83": "",
   "OWASP/wstg#1865": "new",
@@ -2234,6 +2235,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T07:30:41.905145+00:00",
- "updated": "2026-12-16T07:30:41.905145+00:00"
+ "last_scan": "2026-12-16T07:45:33.353225+00:00",
+ "updated": "2026-12-16T07:45:33.353225+00:00"
 }
