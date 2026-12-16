@@ -2351,9 +2351,7 @@
   "OWASP/Top-10-for-Personal-Agents#7": "",
   "OWASP/Nest#6155": ""
  },
- "free": [
-  "chaoss/CollectOSS#631"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2365,6 +2363,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T19:30:38.918388+00:00",
- "updated": "2026-12-16T19:30:38.918388+00:00"
+ "last_scan": "2026-12-16T19:36:16.139399+00:00",
+ "updated": "2026-12-16T19:36:16.139399+00:00"
 }
