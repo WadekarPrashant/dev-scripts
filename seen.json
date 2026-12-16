@@ -51,6 +51,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#297",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#301",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#303",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#306",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -102,6 +103,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#455",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
+  "AOSSIE-Org/OrgExplorer#492",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
   "AOSSIE-Org/PictoPy#1788",
@@ -2209,7 +2211,8 @@
   "OWASP/Agentic-Threat-Auditor#19": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#433"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#306",
+  "AOSSIE-Org/OrgExplorer#492"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2222,6 +2225,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T06:15:25.855101+00:00",
- "updated": "2026-12-16T06:15:25.855101+00:00"
+ "last_scan": "2026-12-16T06:30:41.772495+00:00",
+ "updated": "2026-12-16T06:30:41.772495+00:00"
 }
