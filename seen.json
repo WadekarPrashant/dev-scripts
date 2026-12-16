@@ -358,6 +358,7 @@
   "ML4SCI/DeepLense-AI-Scientist#430",
   "ML4SCI/DeepLense-AI-Scientist#432",
   "ML4SCI/DeepLense-AI-Scientist#433",
+  "ML4SCI/DeepLense-AI-Scientist#439",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2226,10 +2227,7 @@
   "OWASP/Agentic-Evidence#62": "",
   "OWASP/Agentic-Evidence#61": ""
  },
- "free": [
-  "apache/camel-k#7053",
-  "chaoss/CollectOSS#630"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2241,6 +2239,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T08:15:33.331822+00:00",
- "updated": "2026-12-16T08:15:33.331822+00:00"
+ "last_scan": "2026-12-16T08:30:40.176802+00:00",
+ "updated": "2026-12-16T08:30:40.176802+00:00"
 }
