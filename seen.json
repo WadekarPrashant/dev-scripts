@@ -221,6 +221,7 @@
   "AOSSIE-Org/Rein#642",
   "AOSSIE-Org/Rein#645",
   "AOSSIE-Org/Rein#647",
+  "AOSSIE-Org/Rein#648",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -1733,7 +1734,8 @@
   "zulip/zulip-terminal#1714",
   "zulip/zulip-terminal#1715",
   "zulip/zulip-terminal#1716",
-  "zulip/zulip-terminal#1717"
+  "zulip/zulip-terminal#1717",
+  "zulip/zulip-terminal#1718"
  ],
  "owasp": {
   "OWASP/legacy2mcp#206": "",
@@ -2345,12 +2347,11 @@
   "OWASP/DecodeBox#110": "enhancement",
   "OWASP/Agentic-Evidence#68": "",
   "OWASP/Agentic-Evidence#67": "enhancement,help wanted",
-  "OWASP/Top-10-for-Personal-Agents#7": ""
+  "OWASP/Top-10-for-Personal-Agents#7": "",
+  "OWASP/Nest#6155": ""
  },
  "free": [
-  "jenkinsci/jenkins-lint#161",
-  "jenkinsci/jenkins-lint#162",
-  "zulip/zulip-terminal#1717"
+  "zulip/zulip-terminal#1718"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2363,6 +2364,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T19:00:48.748965+00:00",
- "updated": "2026-12-16T19:00:48.748965+00:00"
+ "last_scan": "2026-12-16T19:15:27.764793+00:00",
+ "updated": "2026-12-16T19:15:27.764793+00:00"
 }
