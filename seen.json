@@ -1250,6 +1250,9 @@
   "learningequality/kolibri-design-system#1451",
   "learningequality/kolibri-design-system#1457",
   "learningequality/le-utils#267",
+  "learningequality/managed-united-utils#1",
+  "learningequality/managed-united-utils#2",
+  "learningequality/managed-united-utils#3",
   "learningequality/morango#432",
   "learningequality/morango#433",
   "learningequality/ricecooker#898",
@@ -2368,15 +2371,21 @@
   "OWASP/Top-10-for-Personal-Agents#9": "",
   "OWASP/www-project-ai-testing-guide#100": "",
   "OWASP/Agentic-Evidence#32": "",
-  "OWASP/Agentic-Evidence#20": ""
+  "OWASP/Agentic-Evidence#20": "",
+  "OWASP/Nest#6156": "bug",
+  "OWASP/CheatSheetSeries#3242": "",
+  "OWASP/cve-lite-cli#2188": "enhancement,help wanted,parser"
  },
  "free": [
-  "sugarlabs/musicblocks#11189"
+  "learningequality/managed-united-utils#1",
+  "learningequality/managed-united-utils#2",
+  "learningequality/managed-united-utils#3"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/cve-lite-cli#2188"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2384,6 +2393,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T23:15:25.154265+00:00",
- "updated": "2026-12-16T23:15:25.154265+00:00"
+ "last_scan": "2026-12-16T23:30:34.996348+00:00",
+ "updated": "2026-12-16T23:30:34.996348+00:00"
 }
