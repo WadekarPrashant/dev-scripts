@@ -273,6 +273,7 @@
   "ML4SCI/DeepLense#297",
   "ML4SCI/DeepLense#299",
   "ML4SCI/DeepLense#300",
+  "ML4SCI/DeepLense#302",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -1012,6 +1013,7 @@
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/gitlab-plugin#2096",
   "jenkinsci/gitlab-plugin#2102",
+  "jenkinsci/gitlab-plugin#2106",
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
@@ -1034,6 +1036,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#170",
   "jenkinsci/user-guide-ai-chatbot-plugin#171",
   "jenkinsci/user-guide-ai-chatbot-plugin#172",
+  "jenkinsci/user-guide-ai-chatbot-plugin#173",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-job-plugin#822",
   "konflux-ci/build-definitions#3942",
@@ -1163,6 +1166,7 @@
   "learningequality/kolibri#16333",
   "learningequality/kolibri#16337",
   "learningequality/kolibri#16339",
+  "learningequality/kolibri#16343",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1246,6 +1250,7 @@
   "meshery/meshery#25578",
   "meshery/meshery#25602",
   "meshery/meshery#25618",
+  "meshery/meshery#25768",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -2233,10 +2238,13 @@
   "OWASP/Agentic-Evidence#62": "",
   "OWASP/Agentic-Evidence#61": "",
   "OWASP/Nettacker#2005": "",
-  "OWASP/legacy2mcp#75": "analyzer,enhancement,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#75": "analyzer,enhancement,help wanted,legacy-tech",
+  "OWASP/Nettacker#2006": ""
  },
  "free": [
-  "jenkinsci/kubernetes-plugin#2908"
+  "ML4SCI/DeepLense#302",
+  "jenkinsci/gitlab-plugin#2106",
+  "jenkinsci/user-guide-ai-chatbot-plugin#173"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2249,6 +2257,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T09:30:36.300777+00:00",
- "updated": "2026-12-16T09:30:36.300777+00:00"
+ "last_scan": "2026-12-16T09:45:26.219154+00:00",
+ "updated": "2026-12-16T09:45:26.219154+00:00"
 }
