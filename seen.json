@@ -2227,7 +2227,9 @@
   "OWASP/Nest#6148": "",
   "OWASP/Agentic-Evidence#63": "",
   "OWASP/Agentic-Evidence#62": "",
-  "OWASP/Agentic-Evidence#61": ""
+  "OWASP/Agentic-Evidence#61": "",
+  "OWASP/Nettacker#2005": "",
+  "OWASP/legacy2mcp#75": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [],
  "claimable_seen": [
@@ -2241,6 +2243,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T09:00:51.766461+00:00",
- "updated": "2026-12-16T09:00:51.766461+00:00"
+ "last_scan": "2026-12-16T09:15:36.819275+00:00",
+ "updated": "2026-12-16T09:15:36.819275+00:00"
 }
