@@ -1748,7 +1748,8 @@
   "zulip/zulip-terminal#1716",
   "zulip/zulip-terminal#1717",
   "zulip/zulip-terminal#1718",
-  "zulip/zulip-terminal#1719"
+  "zulip/zulip-terminal#1719",
+  "zulip/zulipmcp#44"
  ],
  "owasp": {
   "OWASP/legacy2mcp#206": "",
@@ -1967,7 +1968,7 @@
   "OWASP/Nest#6065": "bug",
   "OWASP/Nettacker#1986": "",
   "OWASP/cve-lite-cli#1898": "bug,in-house",
-  "OWASP/Agentic-Evidence#55": "",
+  "OWASP/Agentic-Evidence#55": "research",
   "OWASP/DecodeBox#94": "bug",
   "OWASP/cve-lite-cli#2068": "bug,in-house",
   "OWASP/cve-lite-cli#2069": "bug,in-house",
@@ -2364,9 +2365,13 @@
   "OWASP/Nest#6155": "",
   "OWASP/www-project-ai-testing-guide#99": "",
   "OWASP/Top-10-for-Personal-Agents#9": "",
-  "OWASP/www-project-ai-testing-guide#100": ""
+  "OWASP/www-project-ai-testing-guide#100": "",
+  "OWASP/Agentic-Evidence#32": "",
+  "OWASP/Agentic-Evidence#20": ""
  },
- "free": [],
+ "free": [
+  "zulip/zulipmcp#44"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2378,6 +2383,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T22:00:47.869213+00:00",
- "updated": "2026-12-16T22:00:47.869213+00:00"
+ "last_scan": "2026-12-16T22:15:30.089770+00:00",
+ "updated": "2026-12-16T22:15:30.089770+00:00"
 }
