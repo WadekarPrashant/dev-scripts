@@ -1174,6 +1174,7 @@
   "learningequality/kolibri#16339",
   "learningequality/kolibri#16343",
   "learningequality/kolibri#16344",
+  "learningequality/kolibri#16345",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2252,13 +2253,10 @@
   "OWASP/cve-lite-cli#2176": "bug,in-house",
   "OWASP/cve-lite-cli#2175": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2174": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2173": "enhancement,in-house"
+  "OWASP/cve-lite-cli#2173": "enhancement,in-house",
+  "OWASP/AISVS#1278": ""
  },
- "free": [
-  "OneBusAway/maglev#2456",
-  "OneBusAway/maglev#2457",
-  "jenkinsci/xunit-plugin#511"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2270,6 +2268,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T10:45:24.729881+00:00",
- "updated": "2026-12-16T10:45:24.729881+00:00"
+ "last_scan": "2026-12-16T11:00:49.442630+00:00",
+ "updated": "2026-12-16T11:00:49.442630+00:00"
 }
