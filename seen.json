@@ -752,6 +752,7 @@
   "RocketChat/EmbeddedChat#1498",
   "RocketChat/EmbeddedChat#1501",
   "RocketChat/EmbeddedChat#1503",
+  "RocketChat/EmbeddedChat#1505",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1625,6 +1626,7 @@
   "sugarlabs/musicblocks#11167",
   "sugarlabs/musicblocks#11172",
   "sugarlabs/musicblocks#11174",
+  "sugarlabs/musicblocks#11176",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2285,11 +2287,11 @@
   "OWASP/Nettacker#2007": "",
   "OWASP/Agentic-Evidence#64": "research",
   "OWASP/Nettacker#2008": "",
-  "OWASP/Nest#6152": "bug"
+  "OWASP/Nest#6152": "bug",
+  "OWASP/cve-lite-cli#2180": "bug,needs triage,parser"
  },
  "free": [
-  "jenkinsci/templating-engine-plugin#357",
-  "kornia/kornia-rs#1798"
+  "RocketChat/EmbeddedChat#1505"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2302,6 +2304,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T14:15:26.887971+00:00",
- "updated": "2026-12-16T14:15:26.887971+00:00"
+ "last_scan": "2026-12-16T14:30:51.279948+00:00",
+ "updated": "2026-12-16T14:30:51.279948+00:00"
 }
