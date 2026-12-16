@@ -1168,6 +1168,7 @@
   "learningequality/kolibri#16337",
   "learningequality/kolibri#16339",
   "learningequality/kolibri#16343",
+  "learningequality/kolibri#16344",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1591,6 +1592,7 @@
   "sugarlabs/musicblocks#11161",
   "sugarlabs/musicblocks#11162",
   "sugarlabs/musicblocks#11164",
+  "sugarlabs/musicblocks#11167",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2247,9 +2249,7 @@
   "OWASP/cve-lite-cli#2174": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2173": "bug,enhancement,needs triage"
  },
- "free": [
-  "jenkinsci/rebuild-plugin#365"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2261,6 +2261,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T10:00:57.512207+00:00",
- "updated": "2026-12-16T10:00:57.512207+00:00"
+ "last_scan": "2026-12-16T10:15:27.887442+00:00",
+ "updated": "2026-12-16T10:15:27.887442+00:00"
 }
