@@ -232,6 +232,8 @@
   "CCExtractor/ccextractor#2544",
   "CCExtractor/ccextractor#2545",
   "CCExtractor/ccextractor#2546",
+  "CCExtractor/ccextractor#2551",
+  "CCExtractor/ccextractor#2553",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -1016,6 +1018,7 @@
   "jenkinsci/jenkins#28111",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/kubernetes-plugin#2905",
+  "jenkinsci/kubernetes-plugin#2907",
   "jenkinsci/label-linked-jobs-plugin#48",
   "jenkinsci/lockable-resources-plugin#1182",
   "jenkinsci/okhttp-api-plugin#302",
@@ -2243,6 +2246,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T09:15:36.819275+00:00",
- "updated": "2026-12-16T09:15:36.819275+00:00"
+ "last_scan": "2026-12-16T09:27:49.804997+00:00",
+ "updated": "2026-12-16T09:27:49.804997+00:00"
 }
