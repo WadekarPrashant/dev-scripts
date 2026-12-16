@@ -678,6 +678,8 @@
   "OneBusAway/onebusaway-ios#2524",
   "OneBusAway/onebusaway-ios#2526",
   "OneBusAway/onebusaway-ios#2528",
+  "OneBusAway/onebusaway-ios#2546",
+  "OneBusAway/onebusaway-ios#2547",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -692,6 +694,7 @@
   "OneBusAway/vehicle-positions#1163",
   "OneBusAway/vehicle-positions#1165",
   "OneBusAway/vehicle-positions#1167",
+  "OneBusAway/vehicle-positions#1169",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -2202,9 +2205,9 @@
   "OWASP/www-project-agent-memory-guard#53": "enhancement,integration"
  },
  "free": [
-  "zulip/zulip#41039",
-  "zulip/zulip#41040",
-  "zulip/zulip-flutter#2553"
+  "OneBusAway/onebusaway-ios#2546",
+  "OneBusAway/onebusaway-ios#2547",
+  "OneBusAway/vehicle-positions#1169"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2217,6 +2220,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T05:30:35.980292+00:00",
- "updated": "2026-12-16T05:30:35.980292+00:00"
+ "last_scan": "2026-12-16T05:45:23.251872+00:00",
+ "updated": "2026-12-16T05:45:23.251872+00:00"
 }
