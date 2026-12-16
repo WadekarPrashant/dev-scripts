@@ -377,6 +377,7 @@
   "ML4SCI/DeepLense-AI-Scientist#444",
   "ML4SCI/DeepLense-AI-Scientist#445",
   "ML4SCI/DeepLense-AI-Scientist#446",
+  "ML4SCI/DeepLense-AI-Scientist#449",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2310,7 +2311,8 @@
   "OWASP/cve-lite-cli#2180": "bug,needs triage,parser",
   "OWASP/Nest#6153": "bug",
   "OWASP/Nest#6154": "",
-  "OWASP/CheatSheetSeries#3239": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3239": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/Nettacker#2011": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2324,6 +2326,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T16:00:48.714321+00:00",
- "updated": "2026-12-16T16:00:48.714321+00:00"
+ "last_scan": "2026-12-16T16:15:25.765124+00:00",
+ "updated": "2026-12-16T16:15:25.765124+00:00"
 }
