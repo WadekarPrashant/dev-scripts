@@ -54,6 +54,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#303",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#306",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#309",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#313",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -2499,11 +2500,10 @@
   "OWASP/Agentic-Evidence#77": "needs-triage,research",
   "OWASP/Agentic-Evidence#76": "needs-adr,needs-triage,schema",
   "OWASP/openshield#440": "core,enhancement,roadmap",
-  "OWASP/DecodeBox#125": "bug"
+  "OWASP/DecodeBox#125": "bug",
+  "OWASP/Nest#6169": ""
  },
- "free": [
-  "ohcnetwork/care_fe#17663"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2515,6 +2515,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T11:00:47.530161+00:00",
- "updated": "2026-12-17T11:00:47.530161+00:00"
+ "last_scan": "2026-12-17T11:15:28.888516+00:00",
+ "updated": "2026-12-17T11:15:28.888516+00:00"
 }
