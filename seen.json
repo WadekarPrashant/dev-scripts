@@ -2532,7 +2532,8 @@
   "OWASP/Top-10-for-Personal-Agents#11": "",
   "OWASP/cornucopia#3851": "copi.owasp.org,elixir,help wanted,javascript",
   "OWASP/cve-lite-cli#2220": "bug,needs triage",
-  "OWASP/Nest#5996": ""
+  "OWASP/Nest#5996": "",
+  "OWASP/cve-lite-cli#2221": "documentation,in-house"
  },
  "free": [],
  "claimable_seen": [
@@ -2546,6 +2547,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T14:00:45.719803+00:00",
- "updated": "2026-12-17T14:00:45.719803+00:00"
+ "last_scan": "2026-12-17T14:15:25.406840+00:00",
+ "updated": "2026-12-17T14:15:25.406840+00:00"
 }
