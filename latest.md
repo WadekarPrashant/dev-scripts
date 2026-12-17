@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-17 19:39 UTC  
+Last run: 2026-12-17 19:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-17T18:30:36Z: **75** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-17T18:39:25Z: **69** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [zulip/zulip#41062](https://github.com/zulip/zulip/issues/41062) Reminders for text messages starting with "/poll" or "/todo" don't include the message
