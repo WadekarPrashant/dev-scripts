@@ -2387,7 +2387,11 @@
   "OWASP/Agentic-Evidence#74": "research",
   "OWASP/DecodeBox#122": "bug",
   "OWASP/ASVS#3482": "",
-  "OWASP/ASVS#3481": ""
+  "OWASP/ASVS#3481": "",
+  "OWASP/ASVS#3486": "",
+  "OWASP/ASVS#3485": "",
+  "OWASP/ASVS#3484": "",
+  "OWASP/ASVS#3483": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2402,6 +2406,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T02:00:51.666031+00:00",
- "updated": "2026-12-17T02:00:51.666031+00:00"
+ "last_scan": "2026-12-17T02:15:29.077555+00:00",
+ "updated": "2026-12-17T02:15:29.077555+00:00"
 }
