@@ -2489,18 +2489,15 @@
   "OWASP/cve-lite-cli#2207": "bug,help wanted",
   "OWASP/cve-lite-cli#2208": "bug,needs triage,parser",
   "OWASP/Honeypot-Project#114": "",
-  "OWASP/cve-lite-cli#2212": "bug,needs triage"
+  "OWASP/cve-lite-cli#2212": "bug,needs triage",
+  "OWASP/Agentic-Evidence#77": "needs-triage,research",
+  "OWASP/Agentic-Evidence#76": "needs-adr,needs-triage,schema"
  },
- "free": [
-  "jenkinsci/ansicolor-plugin#440"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#2200",
-  "OWASP/cve-lite-cli#2205",
-  "OWASP/cve-lite-cli#2206"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2508,6 +2505,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T10:00:47.320335+00:00",
- "updated": "2026-12-17T10:00:47.320335+00:00"
+ "last_scan": "2026-12-17T10:15:29.821899+00:00",
+ "updated": "2026-12-17T10:15:29.821899+00:00"
 }
