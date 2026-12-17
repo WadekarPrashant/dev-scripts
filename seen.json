@@ -2535,7 +2535,9 @@
   "OWASP/cornucopia#3851": "copi.owasp.org,elixir,help wanted,javascript",
   "OWASP/cve-lite-cli#2220": "bug,needs triage",
   "OWASP/Nest#5996": "",
-  "OWASP/cve-lite-cli#2221": "documentation,in-house"
+  "OWASP/cve-lite-cli#2221": "documentation,in-house",
+  "OWASP/cve-lite-cli#2224": "bug,in-house",
+  "OWASP/cve-lite-cli#2223": "bug,needs triage,performance,question"
  },
  "free": [],
  "claimable_seen": [
@@ -2549,6 +2551,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T15:00:51.840547+00:00",
- "updated": "2026-12-17T15:00:51.840547+00:00"
+ "last_scan": "2026-12-17T15:15:25.763680+00:00",
+ "updated": "2026-12-17T15:15:25.763680+00:00"
 }
