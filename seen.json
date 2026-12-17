@@ -944,6 +944,8 @@
   "apache/superset#47684",
   "apache/superset#47685",
   "apache/superset#47686",
+  "apache/tsfile#1250",
+  "apache/tsfile#1251",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
   "chaoss/CollectOSS#629",
@@ -2404,7 +2406,10 @@
   "OWASP/ASVS#3483": "",
   "OWASP/ASVS#3487": ""
  },
- "free": [],
+ "free": [
+  "apache/tsfile#1250",
+  "apache/tsfile#1251"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2416,6 +2421,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T03:45:34.803496+00:00",
- "updated": "2026-12-17T03:45:34.803496+00:00"
+ "last_scan": "2026-12-17T04:00:45.445410+00:00",
+ "updated": "2026-12-17T04:00:45.445410+00:00"
 }
