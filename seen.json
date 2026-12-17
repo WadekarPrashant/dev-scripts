@@ -228,6 +228,7 @@
   "AOSSIE-Org/Rein#648",
   "AOSSIE-Org/Rein#649",
   "AOSSIE-Org/Rein#651",
+  "AOSSIE-Org/Rein#654",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -980,6 +981,7 @@
   "apache/superset#47686",
   "apache/tsfile#1250",
   "apache/tsfile#1251",
+  "chaoss/8Knot#1295",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
   "chaoss/CollectOSS#629",
@@ -1174,6 +1176,7 @@
   "jenkinsci/summary_report-plugin#98",
   "jenkinsci/summary_report-plugin#99",
   "jenkinsci/templating-engine-plugin#357",
+  "jenkinsci/test-results-analyzer-plugin#298",
   "jenkinsci/user-guide-ai-chatbot-plugin#166",
   "jenkinsci/user-guide-ai-chatbot-plugin#167",
   "jenkinsci/user-guide-ai-chatbot-plugin#170",
@@ -1193,6 +1196,12 @@
   "konflux-ci/konflux-ci#10518",
   "konflux-ci/konflux-ci#10599",
   "konflux-ci/konflux-ci#10600",
+  "konflux-ci/konflux-ci#10614",
+  "konflux-ci/konflux-ci#10615",
+  "konflux-ci/konflux-ci#10616",
+  "konflux-ci/konflux-ci#10617",
+  "konflux-ci/konflux-ci#10618",
+  "konflux-ci/konflux-ci#10619",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -2539,7 +2548,16 @@
   "OWASP/cve-lite-cli#2224": "bug,in-house",
   "OWASP/cve-lite-cli#2223": "bug,needs triage,performance,question"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Rein#654",
+  "chaoss/8Knot#1295",
+  "jenkinsci/test-results-analyzer-plugin#298",
+  "konflux-ci/konflux-ci#10614",
+  "konflux-ci/konflux-ci#10615",
+  "konflux-ci/konflux-ci#10616",
+  "konflux-ci/konflux-ci#10617",
+  "konflux-ci/konflux-ci#10618"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2551,6 +2569,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T15:15:25.763680+00:00",
- "updated": "2026-12-17T15:15:25.763680+00:00"
+ "last_scan": "2026-12-17T15:30:45.418997+00:00",
+ "updated": "2026-12-17T15:30:45.418997+00:00"
 }
