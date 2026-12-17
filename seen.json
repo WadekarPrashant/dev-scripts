@@ -289,6 +289,7 @@
   "ML4SCI/DeepLense#300",
   "ML4SCI/DeepLense#302",
   "ML4SCI/DeepLense#304",
+  "ML4SCI/DeepLense#305",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -1760,6 +1761,9 @@
   "zulip/zulip-terminal#1719",
   "zulip/zulip-terminal#1720",
   "zulip/zulip-terminal#1722",
+  "zulip/zulip-terminal#1723",
+  "zulip/zulip-terminal#1724",
+  "zulip/zulip-terminal#1725",
   "zulip/zulipmcp#44"
  ],
  "owasp": {
@@ -2397,7 +2401,10 @@
   "OWASP/ASVS#3487": ""
  },
  "free": [
-  "zulip/zulip-terminal#1722"
+  "ML4SCI/DeepLense#305",
+  "zulip/zulip-terminal#1723",
+  "zulip/zulip-terminal#1724",
+  "zulip/zulip-terminal#1725"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2411,6 +2418,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T03:00:46.804690+00:00",
- "updated": "2026-12-17T03:00:46.804690+00:00"
+ "last_scan": "2026-12-17T03:15:26.352874+00:00",
+ "updated": "2026-12-17T03:15:26.352874+00:00"
 }
