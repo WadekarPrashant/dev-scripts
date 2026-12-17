@@ -1754,6 +1754,7 @@
   "zulip/zulip-terminal#1717",
   "zulip/zulip-terminal#1718",
   "zulip/zulip-terminal#1719",
+  "zulip/zulip-terminal#1720",
   "zulip/zulipmcp#44"
  ],
  "owasp": {
@@ -2378,17 +2379,18 @@
   "OWASP/cve-lite-cli#2188": "enhancement,help wanted,parser",
   "OWASP/Agentic-Evidence#73": "",
   "OWASP/cve-lite-cli#2190": "documentation,enhancement,help wanted",
-  "OWASP/cve-lite-cli#2189": "enhancement,in-house"
+  "OWASP/cve-lite-cli#2189": "enhancement,in-house",
+  "OWASP/cve-lite-cli#2192": "ci,enhancement,help wanted"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2551"
+  "zulip/zulip-terminal#1720"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#2188",
-  "OWASP/cve-lite-cli#2190"
+  "OWASP/cve-lite-cli#2190",
+  "OWASP/cve-lite-cli#2192"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2396,6 +2398,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-16T23:45:25.981653+00:00",
- "updated": "2026-12-16T23:45:25.981653+00:00"
+ "last_scan": "2026-12-17T00:00:48.712266+00:00",
+ "updated": "2026-12-17T00:00:48.712266+00:00"
 }
