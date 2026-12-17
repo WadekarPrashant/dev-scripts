@@ -399,6 +399,8 @@
   "ML4SCI/DeepLense-AI-Scientist#476",
   "ML4SCI/DeepLense-AI-Scientist#477",
   "ML4SCI/DeepLense-AI-Scientist#483",
+  "ML4SCI/DeepLense-AI-Scientist#488",
+  "ML4SCI/DeepLense-AI-Scientist#489",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1099,6 +1101,7 @@
   "jenkinsci/gitlab-plugin#2102",
   "jenkinsci/gitlab-plugin#2106",
   "jenkinsci/gravatar-plugin#246",
+  "jenkinsci/hashicorp-vault-plugin#442",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
   "jenkinsci/jenkins#28111",
@@ -1429,6 +1432,7 @@
   "meshery/meshery.io#3477",
   "meshery/meshery.io#3480",
   "meshery/meshery.io#3482",
+  "meshery/meshery.io#3485",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -2494,7 +2498,11 @@
   "OWASP/Agentic-Evidence#76": "needs-adr,needs-triage,schema",
   "OWASP/openshield#440": "core,enhancement,roadmap"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#488",
+  "jenkinsci/hashicorp-vault-plugin#442",
+  "meshery/meshery.io#3485"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2506,6 +2514,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T10:30:36.442952+00:00",
- "updated": "2026-12-17T10:30:36.442952+00:00"
+ "last_scan": "2026-12-17T10:45:34.146236+00:00",
+ "updated": "2026-12-17T10:45:34.146236+00:00"
 }
