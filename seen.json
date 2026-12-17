@@ -787,6 +787,7 @@
   "OneBusAway/onebusaway-ios#2568",
   "OneBusAway/onebusaway-ios#2572",
   "OneBusAway/onebusaway-ios#2573",
+  "OneBusAway/onebusaway-ios#2574",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -822,6 +823,7 @@
   "OneBusAway/wayfinder#844",
   "OneBusAway/wayfinder#847",
   "OneBusAway/wayfinder#848",
+  "OneBusAway/wayfinder#849",
   "OneBusAway/waystation#124",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
@@ -2612,7 +2614,9 @@
   "OWASP/Nettacker#1934": "low priority",
   "OWASP/openshield#444": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/onebusaway-ios#2574"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2624,6 +2628,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T21:00:47.873383+00:00",
- "updated": "2026-12-17T21:00:47.873383+00:00"
+ "last_scan": "2026-12-17T21:15:31.601996+00:00",
+ "updated": "2026-12-17T21:15:31.601996+00:00"
 }
