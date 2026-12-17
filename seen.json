@@ -1315,6 +1315,7 @@
   "learningequality/studio#6529",
   "learningequality/studio#6532",
   "learningequality/studio#6537",
+  "learningequality/studio#6538",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -1789,6 +1790,8 @@
   "zulip/zulip#41039",
   "zulip/zulip#41040",
   "zulip/zulip#41050",
+  "zulip/zulip#41055",
+  "zulip/zulip#41056",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-flutter#2553",
@@ -2456,8 +2459,8 @@
   "OWASP/legacy2mcp#132": "documentation,help wanted,legacy-tech"
  },
  "free": [
-  "konflux-ci/konflux-ci#10599",
-  "konflux-ci/konflux-ci#10600"
+  "zulip/zulip#41055",
+  "zulip/zulip#41056"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2470,6 +2473,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T06:45:34.089029+00:00",
- "updated": "2026-12-17T06:45:34.089029+00:00"
+ "last_scan": "2026-12-17T07:00:46.195462+00:00",
+ "updated": "2026-12-17T07:00:46.195462+00:00"
 }
