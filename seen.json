@@ -2522,15 +2522,11 @@
   "OWASP/DecodeBox#126": "enhancement",
   "OWASP/Nest#6170": "enhancement",
   "OWASP/Top-10-for-Personal-Agents#11": "",
-  "OWASP/cornucopia#3851": "copi.owasp.org,elixir,help wanted,javascript"
+  "OWASP/cornucopia#3851": "copi.owasp.org,elixir,help wanted,javascript",
+  "OWASP/cve-lite-cli#2220": "bug,needs triage",
+  "OWASP/Nest#5996": ""
  },
- "free": [
-  "AOSSIE-Org/Rein#651",
-  "OneBusAway/onebusaway-ios#2568",
-  "jenkinsci/jira-plugin#1258",
-  "jenkinsci/jira-plugin#1259",
-  "openfoodfacts/openfoodfacts-exports#179"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2542,6 +2538,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T12:45:30.396497+00:00",
- "updated": "2026-12-17T12:45:30.396497+00:00"
+ "last_scan": "2026-12-17T13:00:44.896102+00:00",
+ "updated": "2026-12-17T13:00:44.896102+00:00"
 }
