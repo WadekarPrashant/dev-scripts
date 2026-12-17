@@ -750,6 +750,7 @@
   "OneBusAway/vehicle-positions#1173",
   "OneBusAway/vehicle-positions#1174",
   "OneBusAway/vehicle-positions#1177",
+  "OneBusAway/vehicle-positions#1178",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -1280,6 +1281,7 @@
   "learningequality/studio#6525",
   "learningequality/studio#6529",
   "learningequality/studio#6532",
+  "learningequality/studio#6537",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -2407,8 +2409,7 @@
   "OWASP/ASVS#3487": ""
  },
  "free": [
-  "apache/tsfile#1250",
-  "apache/tsfile#1251"
+  "OneBusAway/vehicle-positions#1178"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2421,6 +2422,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T04:00:45.445410+00:00",
- "updated": "2026-12-17T04:00:45.445410+00:00"
+ "last_scan": "2026-12-17T04:15:23.987328+00:00",
+ "updated": "2026-12-17T04:15:23.987328+00:00"
 }
