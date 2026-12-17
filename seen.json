@@ -388,6 +388,9 @@
   "ML4SCI/DeepLense-AI-Scientist#464",
   "ML4SCI/DeepLense-AI-Scientist#467",
   "ML4SCI/DeepLense-AI-Scientist#473",
+  "ML4SCI/DeepLense-AI-Scientist#475",
+  "ML4SCI/DeepLense-AI-Scientist#476",
+  "ML4SCI/DeepLense-AI-Scientist#477",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1375,6 +1378,7 @@
   "ohcnetwork/care_fe#17642",
   "ohcnetwork/care_fe#17648",
   "ohcnetwork/care_fe#17654",
+  "ohcnetwork/care_fe#17657",
   "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -2401,16 +2405,13 @@
   "OWASP/ASVS#3487": ""
  },
  "free": [
-  "ML4SCI/DeepLense#305",
-  "zulip/zulip-terminal#1723",
-  "zulip/zulip-terminal#1724",
-  "zulip/zulip-terminal#1725"
+  "ML4SCI/DeepLense-AI-Scientist#475",
+  "ohcnetwork/care_fe#17657"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#2190"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2418,6 +2419,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T03:15:26.352874+00:00",
- "updated": "2026-12-17T03:15:26.352874+00:00"
+ "last_scan": "2026-12-17T03:30:41.237741+00:00",
+ "updated": "2026-12-17T03:30:41.237741+00:00"
 }
