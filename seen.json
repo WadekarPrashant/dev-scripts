@@ -725,6 +725,7 @@
   "OneBusAway/maglev#2480",
   "OneBusAway/maglev#2481",
   "OneBusAway/maglev#2482",
+  "OneBusAway/maglev#2483",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -1146,6 +1147,8 @@
   "konflux-ci/integration-service#1945",
   "konflux-ci/konflux-ci#10512",
   "konflux-ci/konflux-ci#10518",
+  "konflux-ci/konflux-ci#10599",
+  "konflux-ci/konflux-ci#10600",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -2453,7 +2456,8 @@
   "OWASP/legacy2mcp#132": "documentation,help wanted,legacy-tech"
  },
  "free": [
-  "chaoss/CollectOSS#634"
+  "konflux-ci/konflux-ci#10599",
+  "konflux-ci/konflux-ci#10600"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2466,6 +2470,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T06:30:45.895747+00:00",
- "updated": "2026-12-17T06:30:45.895747+00:00"
+ "last_scan": "2026-12-17T06:45:34.089029+00:00",
+ "updated": "2026-12-17T06:45:34.089029+00:00"
 }
