@@ -1251,6 +1251,7 @@
   "learningequality/kolibri-design-system#1451",
   "learningequality/kolibri-design-system#1457",
   "learningequality/le-utils#267",
+  "learningequality/le-utils#272",
   "learningequality/managed-united-utils#1",
   "learningequality/managed-united-utils#2",
   "learningequality/managed-united-utils#3",
@@ -2382,9 +2383,7 @@
   "OWASP/cve-lite-cli#2189": "enhancement,in-house",
   "OWASP/cve-lite-cli#2192": "ci,enhancement,help wanted"
  },
- "free": [
-  "zulip/zulip-terminal#1720"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2398,6 +2397,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T00:00:48.712266+00:00",
- "updated": "2026-12-17T00:00:48.712266+00:00"
+ "last_scan": "2026-12-17T00:15:23.847897+00:00",
+ "updated": "2026-12-17T00:15:23.847897+00:00"
 }
