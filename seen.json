@@ -171,6 +171,7 @@
   "AOSSIE-Org/PictoPy#1887",
   "AOSSIE-Org/PictoPy#1888",
   "AOSSIE-Org/PictoPy#1889",
+  "AOSSIE-Org/PictoPy#1891",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1124,6 +1125,8 @@
   "jenkinsci/summary_report-plugin#104",
   "jenkinsci/summary_report-plugin#105",
   "jenkinsci/summary_report-plugin#106",
+  "jenkinsci/summary_report-plugin#108",
+  "jenkinsci/summary_report-plugin#109",
   "jenkinsci/summary_report-plugin#86",
   "jenkinsci/summary_report-plugin#87",
   "jenkinsci/summary_report-plugin#88",
@@ -1747,6 +1750,7 @@
   "sugarlabs/musicblocks#11199",
   "sugarlabs/musicblocks#11200",
   "sugarlabs/musicblocks#11205",
+  "sugarlabs/musicblocks#11208",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2472,9 +2476,15 @@
   "OWASP/cve-lite-cli#2205": "bug,needs triage",
   "OWASP/cve-lite-cli#2206": "bug,needs triage",
   "OWASP/Nest#5998": "",
-  "OWASP/cve-lite-cli#2207": "bug,needs triage"
+  "OWASP/cve-lite-cli#2207": "bug,needs triage",
+  "OWASP/cve-lite-cli#2208": "bug,needs triage,parser",
+  "OWASP/Honeypot-Project#114": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1891",
+  "jenkinsci/summary_report-plugin#108",
+  "jenkinsci/summary_report-plugin#109"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2486,6 +2496,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T08:30:43.768086+00:00",
- "updated": "2026-12-17T08:30:43.768086+00:00"
+ "last_scan": "2026-12-17T08:45:26.049749+00:00",
+ "updated": "2026-12-17T08:45:26.049749+00:00"
 }
