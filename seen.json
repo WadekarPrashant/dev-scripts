@@ -224,6 +224,7 @@
   "AOSSIE-Org/Rein#645",
   "AOSSIE-Org/Rein#647",
   "AOSSIE-Org/Rein#648",
+  "AOSSIE-Org/Rein#649",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -277,6 +278,7 @@
   "CircuitVerse/CircuitVerse#8507",
   "CircuitVerse/CircuitVerse#8508",
   "CircuitVerse/CircuitVerse#8510",
+  "CircuitVerse/CircuitVerse#8512",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -2474,26 +2476,28 @@
   "OWASP/ASVS#3483": "",
   "OWASP/ASVS#3487": "",
   "OWASP/cornucopia#3849": "",
-  "OWASP/cve-lite-cli#2200": "bug,needs triage",
+  "OWASP/cve-lite-cli#2200": "bug,help wanted",
   "OWASP/cve-lite-cli#2204": "bug,needs triage",
   "OWASP/cve-lite-cli#2203": "bug,needs triage,parser",
   "OWASP/legacy2mcp#241": "",
   "OWASP/legacy2mcp#240": "",
   "OWASP/legacy2mcp#132": "documentation,help wanted,legacy-tech",
-  "OWASP/cve-lite-cli#2205": "bug,needs triage",
-  "OWASP/cve-lite-cli#2206": "bug,needs triage",
+  "OWASP/cve-lite-cli#2205": "bug,help wanted",
+  "OWASP/cve-lite-cli#2206": "bug,help wanted",
   "OWASP/Nest#5998": "",
-  "OWASP/cve-lite-cli#2207": "bug,needs triage",
+  "OWASP/cve-lite-cli#2207": "bug,help wanted",
   "OWASP/cve-lite-cli#2208": "bug,needs triage,parser",
   "OWASP/Honeypot-Project#114": ""
  },
- "free": [
-  "jenkinsci/nested-view-plugin#136"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/cve-lite-cli#2200",
+  "OWASP/cve-lite-cli#2205",
+  "OWASP/cve-lite-cli#2206",
+  "OWASP/cve-lite-cli#2207"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2501,6 +2505,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T09:30:37.334303+00:00",
- "updated": "2026-12-17T09:30:37.334303+00:00"
+ "last_scan": "2026-12-17T09:45:25.575249+00:00",
+ "updated": "2026-12-17T09:45:25.575249+00:00"
 }
