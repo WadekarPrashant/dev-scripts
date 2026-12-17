@@ -176,6 +176,7 @@
   "AOSSIE-Org/PictoPy#1888",
   "AOSSIE-Org/PictoPy#1889",
   "AOSSIE-Org/PictoPy#1891",
+  "AOSSIE-Org/PictoPy#1895",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -286,6 +287,7 @@
   "CircuitVerse/CircuitVerse#8510",
   "CircuitVerse/CircuitVerse#8512",
   "CircuitVerse/CircuitVerse#8514",
+  "CircuitVerse/CircuitVerse#8517",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -421,6 +423,7 @@
   "ML4SCI/DeepLense-AI-Scientist#515",
   "ML4SCI/DeepLense-AI-Scientist#517",
   "ML4SCI/DeepLense-AI-Scientist#518",
+  "ML4SCI/DeepLense-AI-Scientist#519",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2577,9 +2580,13 @@
   "OWASP/cve-lite-cli#2227": "bug,ci,help wanted",
   "OWASP/DecodeBox#132": "",
   "OWASP/Nest#6176": "bug",
-  "OWASP/OpenCRE#1288": ""
+  "OWASP/OpenCRE#1288": "",
+  "OWASP/Nest#6177": "bug"
  },
- "free": [],
+ "free": [
+  "CircuitVerse/CircuitVerse#8517",
+  "ML4SCI/DeepLense-AI-Scientist#519"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2591,6 +2598,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T17:45:25.286965+00:00",
- "updated": "2026-12-17T17:45:25.286965+00:00"
+ "last_scan": "2026-12-17T18:00:52.058624+00:00",
+ "updated": "2026-12-17T18:00:52.058624+00:00"
 }
