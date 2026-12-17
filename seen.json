@@ -762,6 +762,7 @@
   "OneBusAway/onebusaway-ios#2551",
   "OneBusAway/onebusaway-ios#2568",
   "OneBusAway/onebusaway-ios#2572",
+  "OneBusAway/onebusaway-ios#2573",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1808,6 +1809,12 @@
   "sugarlabs/musicblocks#11214",
   "sugarlabs/musicblocks#11219",
   "sugarlabs/musicblocks#11222",
+  "sugarlabs/musicblocks#11226",
+  "sugarlabs/musicblocks#11227",
+  "sugarlabs/musicblocks#11228",
+  "sugarlabs/musicblocks#11229",
+  "sugarlabs/musicblocks#11230",
+  "sugarlabs/musicblocks#11231",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2562,7 +2569,13 @@
   "OWASP/cve-lite-cli#2227": "bug,ci,help wanted"
  },
  "free": [
-  "AOSSIE-Org/DebateAI#853"
+  "OneBusAway/onebusaway-ios#2573",
+  "sugarlabs/musicblocks#11226",
+  "sugarlabs/musicblocks#11227",
+  "sugarlabs/musicblocks#11228",
+  "sugarlabs/musicblocks#11229",
+  "sugarlabs/musicblocks#11230",
+  "sugarlabs/musicblocks#11231"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2575,6 +2588,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T17:00:50.815748+00:00",
- "updated": "2026-12-17T17:00:50.815748+00:00"
+ "last_scan": "2026-12-17T17:15:34.216676+00:00",
+ "updated": "2026-12-17T17:15:34.216676+00:00"
 }
