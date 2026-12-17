@@ -53,6 +53,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#301",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#303",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#306",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#309",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -1064,6 +1065,7 @@
   "google/site-kit-wp#14430",
   "intel/SVS-Extension-for-PostgreSQL#116",
   "internetarchive/openlibrary#14910",
+  "jenkinsci/artifactdeployer-plugin#184",
   "jenkinsci/azure-keyvault-plugin#400",
   "jenkinsci/buildtriggerbadge-plugin#235",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
@@ -2409,7 +2411,7 @@
   "OWASP/ASVS#3487": ""
  },
  "free": [
-  "OneBusAway/vehicle-positions#1178"
+  "jenkinsci/artifactdeployer-plugin#184"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2422,6 +2424,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T04:15:23.987328+00:00",
- "updated": "2026-12-17T04:15:23.987328+00:00"
+ "last_scan": "2026-12-17T04:30:34.645366+00:00",
+ "updated": "2026-12-17T04:30:34.645366+00:00"
 }
