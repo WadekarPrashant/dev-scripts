@@ -759,6 +759,8 @@
   "OneBusAway/vehicle-positions#1174",
   "OneBusAway/vehicle-positions#1177",
   "OneBusAway/vehicle-positions#1178",
+  "OneBusAway/vehicle-positions#1181",
+  "OneBusAway/vehicle-positions#1182",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -2469,11 +2471,10 @@
   "OWASP/legacy2mcp#132": "documentation,help wanted,legacy-tech",
   "OWASP/cve-lite-cli#2205": "bug,needs triage",
   "OWASP/cve-lite-cli#2206": "bug,needs triage",
-  "OWASP/Nest#5998": ""
+  "OWASP/Nest#5998": "",
+  "OWASP/cve-lite-cli#2207": "bug,needs triage"
  },
- "free": [
-  "chaoss/CollectOSS#638"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2485,6 +2486,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T08:15:36.465273+00:00",
- "updated": "2026-12-17T08:15:36.465273+00:00"
+ "last_scan": "2026-12-17T08:30:43.768086+00:00",
+ "updated": "2026-12-17T08:30:43.768086+00:00"
 }
