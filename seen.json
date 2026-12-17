@@ -264,6 +264,8 @@
   "CCExtractor/ccextractor#2563",
   "CCExtractor/ccextractor#2564",
   "CCExtractor/ccextractor#2565",
+  "CCExtractor/ccextractor#2566",
+  "CCExtractor/ccextractor#2567",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -916,6 +918,7 @@
   "RocketChat/Rocket.Chat#44516",
   "RocketChat/Rocket.Chat#44519",
   "RocketChat/Rocket.Chat#44526",
+  "RocketChat/Rocket.Chat#44530",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -2595,9 +2598,7 @@
   "OWASP/OpenCRE#1288": "",
   "OWASP/Nest#6177": "bug"
  },
- "free": [
-  "AOSSIE-Org/Rein#656"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2609,6 +2610,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T18:45:25.256944+00:00",
- "updated": "2026-12-17T18:45:25.256944+00:00"
+ "last_scan": "2026-12-17T19:00:44.298069+00:00",
+ "updated": "2026-12-17T19:00:44.298069+00:00"
 }
