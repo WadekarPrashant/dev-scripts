@@ -235,6 +235,7 @@
   "AOSSIE-Org/Rein#654",
   "AOSSIE-Org/Rein#656",
   "AOSSIE-Org/Rein#658",
+  "AOSSIE-Org/Rein#660",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -2618,9 +2619,7 @@
   "OWASP/Nettacker#1934": "low priority",
   "OWASP/openshield#444": ""
  },
- "free": [
-  "jenkinsci/scm-filter-branch-pr-plugin#161"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2632,6 +2631,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T21:45:33.022374+00:00",
- "updated": "2026-12-17T21:45:33.022374+00:00"
+ "last_scan": "2026-12-17T22:00:46.307213+00:00",
+ "updated": "2026-12-17T22:00:46.307213+00:00"
 }
