@@ -1,16 +1,14 @@
 # GSoC watcher
 
-Last run: 2026-12-17 17:15 UTC  
+Last run: 2026-12-17 17:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-17T16:00:50Z: **105** new, **7** passed the noise/interest filter, **7** genuinely free.
+Scanned issues opened since 2026-12-17T16:15:34Z: **119** new, **5** passed the noise/interest filter, **5** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/onebusaway-ios#2573](https://github.com/OneBusAway/onebusaway-ios/issues/2573) CI: cache the KiedyBus compile in the watch job and document it
-- [sugarlabs/musicblocks#11226](https://github.com/sugarlabs/musicblocks/issues/11226) [Bug] Temperament equal edit can exceed 57 pitches when subdividing a range
-- [sugarlabs/musicblocks#11227](https://github.com/sugarlabs/musicblocks/issues/11227) [Chore] Move static Temperament edit controls into CSS classes
-- [sugarlabs/musicblocks#11228](https://github.com/sugarlabs/musicblocks/issues/11228) [Bug] Temperament edit handlers can read missing fields after the panel changes
-- [sugarlabs/musicblocks#11229](https://github.com/sugarlabs/musicblocks/issues/11229) [Chore] Share the Temperament widget's ratio and arbitrary edit commit logic
-- [sugarlabs/musicblocks#11230](https://github.com/sugarlabs/musicblocks/issues/11230) [Chore] Clarify ratio and angle variable names in TemperamentUI
-- [sugarlabs/musicblocks#11231](https://github.com/sugarlabs/musicblocks/issues/11231) [Chore] Name repeated timing and wheel geometry values in the Temperament widget
+- [ML4SCI/DeepLense-AI-Scientist#513](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/513) **[beginner]** `prepare_deeplense_dataset.py` exits 0 after leaving a class with no train or no validation images
+- [meshery/meshery.io#3489](https://github.com/meshery/meshery.io/issues/3489) **[beginner]** [Talks and Trainings] Make video modals keyboard accessible and validate embed/slide URLs
+- [ML4SCI/DeepLense-AI-Scientist#514](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/514) **[beginner]** Sandbox stdout and stderr keep Windows line endings, so two sandbox tests fail on Windows
+- [ML4SCI/DeepLense-AI-Scientist#515](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/515) **[beginner]** Seven symlink tests fail on Windows instead of being skipped when symlinks aren't permitted
+- [ML4SCI/DeepLense-AI-Scientist#512](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/512) Code check: imported names, `global` writes from nested helpers and class-body globals can hide a changed parameter

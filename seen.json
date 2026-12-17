@@ -415,6 +415,10 @@
   "ML4SCI/DeepLense-AI-Scientist#500",
   "ML4SCI/DeepLense-AI-Scientist#504",
   "ML4SCI/DeepLense-AI-Scientist#505",
+  "ML4SCI/DeepLense-AI-Scientist#512",
+  "ML4SCI/DeepLense-AI-Scientist#513",
+  "ML4SCI/DeepLense-AI-Scientist#514",
+  "ML4SCI/DeepLense-AI-Scientist#515",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1467,6 +1471,7 @@
   "meshery/meshery.io#3480",
   "meshery/meshery.io#3482",
   "meshery/meshery.io#3485",
+  "meshery/meshery.io#3489",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
@@ -2566,16 +2571,16 @@
   "OWASP/DecodeBox#131": "bug",
   "OWASP/Nest#6173": "bug",
   "OWASP/cve-lite-cli#2228": "bug,needs triage",
-  "OWASP/cve-lite-cli#2227": "bug,ci,help wanted"
+  "OWASP/cve-lite-cli#2227": "bug,ci,help wanted",
+  "OWASP/DecodeBox#132": "",
+  "OWASP/Nest#6176": "bug"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2573",
-  "sugarlabs/musicblocks#11226",
-  "sugarlabs/musicblocks#11227",
-  "sugarlabs/musicblocks#11228",
-  "sugarlabs/musicblocks#11229",
-  "sugarlabs/musicblocks#11230",
-  "sugarlabs/musicblocks#11231"
+  "ML4SCI/DeepLense-AI-Scientist#512",
+  "ML4SCI/DeepLense-AI-Scientist#513",
+  "ML4SCI/DeepLense-AI-Scientist#514",
+  "ML4SCI/DeepLense-AI-Scientist#515",
+  "meshery/meshery.io#3489"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2588,6 +2593,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T17:15:34.216676+00:00",
- "updated": "2026-12-17T17:15:34.216676+00:00"
+ "last_scan": "2026-12-17T17:30:38.210889+00:00",
+ "updated": "2026-12-17T17:30:38.210889+00:00"
 }
