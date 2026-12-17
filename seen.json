@@ -266,6 +266,8 @@
   "CCExtractor/ccextractor#2565",
   "CCExtractor/ccextractor#2566",
   "CCExtractor/ccextractor#2567",
+  "CCExtractor/ccextractor#2568",
+  "CCExtractor/ccextractor#2569",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -2610,6 +2612,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T19:00:44.298069+00:00",
- "updated": "2026-12-17T19:00:44.298069+00:00"
+ "last_scan": "2026-12-17T19:15:26.964701+00:00",
+ "updated": "2026-12-17T19:15:26.964701+00:00"
 }
