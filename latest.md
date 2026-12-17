@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-17 11:45 UTC  
+Last run: 2026-12-17 12:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-17T10:30:39Z: **138** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-17T10:45:29Z: **148** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/artifactdeployer-plugin#186](https://github.com/jenkinsci/artifactdeployer-plugin/issues/186) Deployment fails on macOS: jna-posix is incompatible with JNA 5
+- [ohcnetwork/care_fe#17665](https://github.com/ohcnetwork/care_fe/issues/17665) Show the patient's name, age and gender on specimen QR labels

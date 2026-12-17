@@ -1449,6 +1449,7 @@
   "ohcnetwork/care_fe#17654",
   "ohcnetwork/care_fe#17657",
   "ohcnetwork/care_fe#17663",
+  "ohcnetwork/care_fe#17665",
   "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -2512,7 +2513,7 @@
   "OWASP/Nest#6170": "enhancement"
  },
  "free": [
-  "jenkinsci/artifactdeployer-plugin#186"
+  "ohcnetwork/care_fe#17665"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2525,6 +2526,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-17T11:45:29.465557+00:00",
- "updated": "2026-12-17T11:45:29.465557+00:00"
+ "last_scan": "2026-12-17T12:00:46.641323+00:00",
+ "updated": "2026-12-17T12:00:46.641323+00:00"
 }
