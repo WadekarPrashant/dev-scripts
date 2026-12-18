@@ -485,6 +485,7 @@
   "ML4SCI/DeepLense-AI-Scientist#575",
   "ML4SCI/DeepLense-AI-Scientist#578",
   "ML4SCI/DeepLense-AI-Scientist#58",
+  "ML4SCI/DeepLense-AI-Scientist#581",
   "ML4SCI/DeepLense-AI-Scientist#59",
   "ML4SCI/DeepLense-AI-Scientist#60",
   "ML4SCI/DeepLense-AI-Scientist#61",
@@ -1246,6 +1247,7 @@
   "jenkinsci/gitlab-plugin#2106",
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/hashicorp-vault-plugin#442",
+  "jenkinsci/http-request-plugin#371",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
   "jenkinsci/jenkins#28111",
@@ -2780,7 +2782,10 @@
   "OWASP/CheatSheetSeries#3254": "",
   "OWASP/CheatSheetSeries#3253": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#581",
+  "jenkinsci/http-request-plugin#371"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2792,6 +2797,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T17:15:31.171869+00:00",
- "updated": "2026-12-18T17:15:31.171869+00:00"
+ "last_scan": "2026-12-18T17:30:40.768244+00:00",
+ "updated": "2026-12-18T17:30:40.768244+00:00"
 }
