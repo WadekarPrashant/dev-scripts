@@ -313,6 +313,7 @@
   "CircuitVerse/cv-frontend-vue#1684",
   "CircuitVerse/cv-frontend-vue#1688",
   "CircuitVerse/cv-frontend-vue#1689",
+  "CircuitVerse/cv-frontend-vue#1690",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
   "ML4SCI/DeepLense#292",
@@ -807,6 +808,8 @@
   "OneBusAway/onebusaway-ios#2574",
   "OneBusAway/onebusaway-ios#2589",
   "OneBusAway/onebusaway-ios#2596",
+  "OneBusAway/onebusaway-ios#2597",
+  "OneBusAway/onebusaway-ios#2598",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -2711,7 +2714,8 @@
   "OWASP/DecodeBox#133": "bug"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2596"
+  "OneBusAway/onebusaway-ios#2597",
+  "OneBusAway/onebusaway-ios#2598"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2724,6 +2728,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T10:30:38.750985+00:00",
- "updated": "2026-12-18T10:30:38.750985+00:00"
+ "last_scan": "2026-12-18T10:45:28.591735+00:00",
+ "updated": "2026-12-18T10:45:28.591735+00:00"
 }
