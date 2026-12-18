@@ -73,6 +73,7 @@
   "AOSSIE-Org/Meridian#5",
   "AOSSIE-Org/Meridian#6",
   "AOSSIE-Org/Meridian#8",
+  "AOSSIE-Org/MoveYourBody#45",
   "AOSSIE-Org/Ogh#30",
   "AOSSIE-Org/Ogh#31",
   "AOSSIE-Org/Ogh#36",
@@ -444,6 +445,9 @@
   "ML4SCI/DeepLense-AI-Scientist#528",
   "ML4SCI/DeepLense-AI-Scientist#531",
   "ML4SCI/DeepLense-AI-Scientist#532",
+  "ML4SCI/DeepLense-AI-Scientist#535",
+  "ML4SCI/DeepLense-AI-Scientist#536",
+  "ML4SCI/DeepLense-AI-Scientist#537",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2650,13 +2654,7 @@
   "OWASP/legacy2mcp#248": ""
  },
  "free": [
-  "apache/tsfile#1257",
-  "apache/tsfile#1258",
-  "apache/tsfile#1259",
-  "apache/tsfile#1260",
-  "apache/tsfile#1261",
-  "apache/tsfile#1262",
-  "apache/tsfile#1263"
+  "ML4SCI/DeepLense-AI-Scientist#535"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2669,6 +2667,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T03:45:33.009738+00:00",
- "updated": "2026-12-18T03:45:33.009738+00:00"
+ "last_scan": "2026-12-18T04:01:01.211465+00:00",
+ "updated": "2026-12-18T04:01:01.211465+00:00"
 }
