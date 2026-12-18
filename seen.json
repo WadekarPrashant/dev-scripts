@@ -2672,9 +2672,7 @@
   "OWASP/Nest#6186": "enhancement",
   "OWASP/cve-lite-cli#2253": "enhancement,needs triage"
  },
- "free": [
-  "zulip/zulip#41076"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2686,6 +2684,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T05:30:47.352732+00:00",
- "updated": "2026-12-18T05:30:47.352732+00:00"
+ "last_scan": "2026-12-18T05:45:29.023250+00:00",
+ "updated": "2026-12-18T05:45:29.023250+00:00"
 }
