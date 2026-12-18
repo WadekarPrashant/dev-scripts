@@ -179,6 +179,8 @@
   "AOSSIE-Org/PictoPy#1889",
   "AOSSIE-Org/PictoPy#1891",
   "AOSSIE-Org/PictoPy#1895",
+  "AOSSIE-Org/PictoPy#1896",
+  "AOSSIE-Org/PictoPy#1897",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -239,6 +241,7 @@
   "AOSSIE-Org/Rein#660",
   "AOSSIE-Org/Rein#663",
   "AOSSIE-Org/Rein#665",
+  "AOSSIE-Org/Rein#667",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -2750,7 +2753,8 @@
   "OWASP/TCASVS#29": "enhancement"
  },
  "free": [
-  "CCExtractor/ccextractor#2580"
+  "AOSSIE-Org/PictoPy#1897",
+  "AOSSIE-Org/Rein#667"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2763,6 +2767,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T14:00:53.596778+00:00",
- "updated": "2026-12-18T14:00:53.596778+00:00"
+ "last_scan": "2026-12-18T14:15:29.530865+00:00",
+ "updated": "2026-12-18T14:15:29.530865+00:00"
 }
