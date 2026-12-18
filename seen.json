@@ -2758,7 +2758,13 @@
   "OWASP/cve-lite-cli#2266": "bug,ci,needs triage",
   "OWASP/cve-lite-cli#2267": "bug,needs triage",
   "OWASP/TCASVS#29": "enhancement",
-  "OWASP/mastg#4068": ""
+  "OWASP/mastg#4068": "",
+  "OWASP/Nest#6198": "",
+  "OWASP/Nest#6197": "",
+  "OWASP/Nest#6196": "",
+  "OWASP/cve-lite-cli#2269": "bug,needs triage,parser",
+  "OWASP/Nest#6195": "",
+  "OWASP/www-project-api-security-testing-framework#175": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2772,6 +2778,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T15:15:30.019740+00:00",
- "updated": "2026-12-18T15:15:30.019740+00:00"
+ "last_scan": "2026-12-18T15:30:54.308294+00:00",
+ "updated": "2026-12-18T15:30:54.308294+00:00"
 }
