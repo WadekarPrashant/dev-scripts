@@ -181,6 +181,7 @@
   "AOSSIE-Org/PictoPy#1895",
   "AOSSIE-Org/PictoPy#1896",
   "AOSSIE-Org/PictoPy#1897",
+  "AOSSIE-Org/PictoPy#1898",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1629,6 +1630,7 @@
   "ohcnetwork/care_fe#17663",
   "ohcnetwork/care_fe#17665",
   "ohcnetwork/docs#189",
+  "ohcnetwork/docs#190",
   "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -1981,6 +1983,7 @@
   "sugarlabs/musicblocks#11268",
   "sugarlabs/musicblocks#11271",
   "sugarlabs/musicblocks#11275",
+  "sugarlabs/musicblocks#11277",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2792,9 +2795,13 @@
   "OWASP/www-project-mcp-top-10#85": "",
   "OWASP/Nettacker#2018": "",
   "OWASP/TCASVS#49": "help wanted,translation",
-  "OWASP/Nest#6201": ""
+  "OWASP/Nest#6201": "",
+  "OWASP/owasp-ctf-in-a-box#935": "area:web,bug,scoring,size:S"
  },
- "free": [],
+ "free": [
+  "ohcnetwork/docs#190",
+  "sugarlabs/musicblocks#11277"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2806,6 +2813,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T18:15:49.158842+00:00",
- "updated": "2026-12-18T18:15:49.158842+00:00"
+ "last_scan": "2026-12-18T18:30:41.689189+00:00",
+ "updated": "2026-12-18T18:30:41.689189+00:00"
 }
