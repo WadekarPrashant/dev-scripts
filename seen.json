@@ -2715,11 +2715,10 @@
   "OWASP/cve-lite-cli#2256": "bug,needs triage",
   "OWASP/www-project-csrfguard#350": "bug",
   "OWASP/DecodeBox#133": "bug",
-  "OWASP/www-project-api-security-testing-framework#223": "bug"
+  "OWASP/www-project-api-security-testing-framework#223": "bug",
+  "OWASP/cve-lite-cli#1904": "bug,help wanted"
  },
- "free": [
-  "apache/opennlp#1769"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2731,6 +2730,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T11:30:35.829052+00:00",
- "updated": "2026-12-18T11:30:35.829052+00:00"
+ "last_scan": "2026-12-18T11:45:29.413478+00:00",
+ "updated": "2026-12-18T11:45:29.413478+00:00"
 }
