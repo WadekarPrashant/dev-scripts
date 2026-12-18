@@ -1036,6 +1036,7 @@
   "apache/maven-site-plugin#1366",
   "apache/maven-surefire#3644",
   "apache/maven-war-plugin#694",
+  "apache/opennlp#1769",
   "apache/polaris#6352",
   "apache/polaris#6497",
   "apache/shenyu#9005",
@@ -2716,7 +2717,9 @@
   "OWASP/DecodeBox#133": "bug",
   "OWASP/www-project-api-security-testing-framework#223": "bug"
  },
- "free": [],
+ "free": [
+  "apache/opennlp#1769"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2728,6 +2731,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T11:15:23.550225+00:00",
- "updated": "2026-12-18T11:15:23.550225+00:00"
+ "last_scan": "2026-12-18T11:30:35.829052+00:00",
+ "updated": "2026-12-18T11:30:35.829052+00:00"
 }
