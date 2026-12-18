@@ -1,18 +1,16 @@
 # GSoC watcher
 
-Last run: 2026-12-18 03:30 UTC  
+Last run: 2026-12-18 03:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-18T02:15:29Z: **67** new, **9** passed the noise/interest filter, **9** genuinely free.
+Scanned issues opened since 2026-12-18T02:30:40Z: **75** new, **7** passed the noise/interest filter, **7** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/emotional-jenkins-plugin#32](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/32) Show relieved and furious moods based on build history
-- [jenkinsci/emotional-jenkins-plugin#33](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/33) Themes: predefined Mr. Jenkins styles with messages
-- [jenkinsci/emotional-jenkins-plugin#34](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/34) Update Mr. Jenkins' mood without a page reload when a build finishes
-- [jenkinsci/emotional-jenkins-plugin#35](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/35) Add a mood column for list views and dashboards
-- [jenkinsci/emotional-jenkins-plugin#36](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/36) Show the recent mood history on the job page
-- [jenkinsci/emotional-jenkins-plugin#37](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/37) Global option to show Mr. Jenkins on all jobs
-- [jenkinsci/emotional-jenkins-plugin#38](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/38) Make the user-facing text translatable
-- [jenkinsci/emotional-jenkins-plugin#39](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/39) Accessibility review of Mr. Jenkins' images
-- [jenkinsci/emotional-jenkins-plugin#40](https://github.com/jenkinsci/emotional-jenkins-plugin/issues/40) Show an aggregate mood on Multibranch and organization folders
+- [apache/tsfile#1257](https://github.com/apache/tsfile/issues/1257) **[beginner]** bug: [Python] to_dataframe loses precision for nullable INT64 values above 2^53
+- [apache/tsfile#1258](https://github.com/apache/tsfile/issues/1258) **[beginner]** bug: [Python] Consecutive read_data_frame calls repeat the last row of the previous frame
+- [apache/tsfile#1259](https://github.com/apache/tsfile/issues/1259) **[beginner]** bug: [Python] TAG-only to_dataframe queries add a time column on every iterator batch
+- [apache/tsfile#1260](https://github.com/apache/tsfile/issues/1260) **[beginner]** feature: [Python] Read table-model pandas DataFrames in native batches
+- [apache/tsfile#1261](https://github.com/apache/tsfile/issues/1261) **[beginner]** feature: [Python] Write pandas DataFrames in bounded columnar batches
+- [apache/tsfile#1262](https://github.com/apache/tsfile/issues/1262) **[beginner]** feature: [C++/Python] Support batch reads in query_table_on_tree and to_dataframe
+- [apache/tsfile#1263](https://github.com/apache/tsfile/issues/1263) **[beginner]** feature: [Python] Vectorize timestamp conversion in TsFileDataFrame.list_timeseries_metadata

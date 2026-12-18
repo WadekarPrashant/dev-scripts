@@ -1023,6 +1023,13 @@
   "apache/superset#47686",
   "apache/tsfile#1250",
   "apache/tsfile#1251",
+  "apache/tsfile#1257",
+  "apache/tsfile#1258",
+  "apache/tsfile#1259",
+  "apache/tsfile#1260",
+  "apache/tsfile#1261",
+  "apache/tsfile#1262",
+  "apache/tsfile#1263",
   "chaoss/8Knot#1295",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
@@ -2643,15 +2650,13 @@
   "OWASP/legacy2mcp#248": ""
  },
  "free": [
-  "jenkinsci/emotional-jenkins-plugin#32",
-  "jenkinsci/emotional-jenkins-plugin#33",
-  "jenkinsci/emotional-jenkins-plugin#34",
-  "jenkinsci/emotional-jenkins-plugin#35",
-  "jenkinsci/emotional-jenkins-plugin#36",
-  "jenkinsci/emotional-jenkins-plugin#37",
-  "jenkinsci/emotional-jenkins-plugin#38",
-  "jenkinsci/emotional-jenkins-plugin#39",
-  "jenkinsci/emotional-jenkins-plugin#40"
+  "apache/tsfile#1257",
+  "apache/tsfile#1258",
+  "apache/tsfile#1259",
+  "apache/tsfile#1260",
+  "apache/tsfile#1261",
+  "apache/tsfile#1262",
+  "apache/tsfile#1263"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2664,6 +2669,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T03:30:40.073351+00:00",
- "updated": "2026-12-18T03:30:40.073351+00:00"
+ "last_scan": "2026-12-18T03:45:33.009738+00:00",
+ "updated": "2026-12-18T03:45:33.009738+00:00"
 }
