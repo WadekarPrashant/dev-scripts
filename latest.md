@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-18 06:45 UTC  
+Last run: 2026-12-18 07:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-18T05:30:40Z: **102** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-18T05:45:38Z: **114** new, **3** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [apache/camel-k#7061](https://github.com/apache/camel-k/issues/7061) Builder Pod requires maven settings configuration
+- [meshery/meshery.io#3493](https://github.com/meshery/meshery.io/issues/3493) **[beginner]** [Website] Integration (model) pages publish wrong SEO titles, a shared description, and BlogPosting structured data
+- [chaoss/8Knot#1296](https://github.com/chaoss/8Knot/issues/1296) pje 
