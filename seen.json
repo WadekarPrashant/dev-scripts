@@ -486,6 +486,8 @@
   "ML4SCI/DeepLense-AI-Scientist#578",
   "ML4SCI/DeepLense-AI-Scientist#58",
   "ML4SCI/DeepLense-AI-Scientist#581",
+  "ML4SCI/DeepLense-AI-Scientist#583",
+  "ML4SCI/DeepLense-AI-Scientist#584",
   "ML4SCI/DeepLense-AI-Scientist#59",
   "ML4SCI/DeepLense-AI-Scientist#60",
   "ML4SCI/DeepLense-AI-Scientist#61",
@@ -860,6 +862,7 @@
   "OneBusAway/vehicle-positions#1181",
   "OneBusAway/vehicle-positions#1182",
   "OneBusAway/vehicle-positions#1186",
+  "OneBusAway/vehicle-positions#1188",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -1283,6 +1286,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#584",
   "jenkinsci/resources-ai-chatbot-plugin#585",
   "jenkinsci/resources-ai-chatbot-plugin#587",
+  "jenkinsci/resources-ai-chatbot-plugin#590",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2782,9 +2786,13 @@
   "OWASP/mastg#4073": "",
   "OWASP/CheatSheetSeries#3254": "",
   "OWASP/CheatSheetSeries#3253": "",
-  "OWASP/Nest#6200": "enhancement"
+  "OWASP/Nest#6200": "enhancement",
+  "OWASP/www-project-mcp-top-10#85": "",
+  "OWASP/Nettacker#2018": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#584"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2796,6 +2804,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T17:45:30.272184+00:00",
- "updated": "2026-12-18T17:45:30.272184+00:00"
+ "last_scan": "2026-12-18T18:00:51.358196+00:00",
+ "updated": "2026-12-18T18:00:51.358196+00:00"
 }
