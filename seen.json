@@ -273,6 +273,7 @@
   "CCExtractor/ccextractor#2567",
   "CCExtractor/ccextractor#2568",
   "CCExtractor/ccextractor#2569",
+  "CCExtractor/ccextractor#2580",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -467,7 +468,11 @@
   "ML4SCI/DeepLense-AI-Scientist#563",
   "ML4SCI/DeepLense-AI-Scientist#565",
   "ML4SCI/DeepLense-AI-Scientist#566",
+  "ML4SCI/DeepLense-AI-Scientist#568",
+  "ML4SCI/DeepLense-AI-Scientist#569",
   "ML4SCI/DeepLense-AI-Scientist#57",
+  "ML4SCI/DeepLense-AI-Scientist#570",
+  "ML4SCI/DeepLense-AI-Scientist#571",
   "ML4SCI/DeepLense-AI-Scientist#58",
   "ML4SCI/DeepLense-AI-Scientist#59",
   "ML4SCI/DeepLense-AI-Scientist#60",
@@ -1949,6 +1954,7 @@
   "sugarlabs/musicblocks#11257",
   "sugarlabs/musicblocks#11261",
   "sugarlabs/musicblocks#11265",
+  "sugarlabs/musicblocks#11266",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2744,8 +2750,7 @@
   "OWASP/TCASVS#29": "enhancement"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#566",
-  "sugarlabs/musicblocks#11265"
+  "CCExtractor/ccextractor#2580"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2758,6 +2763,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T13:45:45.143496+00:00",
- "updated": "2026-12-18T13:45:45.143496+00:00"
+ "last_scan": "2026-12-18T14:00:53.596778+00:00",
+ "updated": "2026-12-18T14:00:53.596778+00:00"
 }
