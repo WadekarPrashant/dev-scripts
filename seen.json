@@ -2814,11 +2814,10 @@
   "OWASP/TCASVS#49": "help wanted,translation",
   "OWASP/Nest#6201": "",
   "OWASP/owasp-ctf-in-a-box#935": "area:web,bug,scoring,size:S",
-  "OWASP/owasp-ctf-in-a-box#665": "enhancement,good first issue"
+  "OWASP/owasp-ctf-in-a-box#665": "enhancement,good first issue",
+  "OWASP/GitHub-Workflow-Updater-Extension#57": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat#44580"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2830,6 +2829,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T20:00:49.273287+00:00",
- "updated": "2026-12-18T20:00:49.273287+00:00"
+ "last_scan": "2026-12-18T20:15:50.772615+00:00",
+ "updated": "2026-12-18T20:15:50.772615+00:00"
 }
