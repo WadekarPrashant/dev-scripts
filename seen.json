@@ -2651,11 +2651,13 @@
   "OWASP/Nettacker#2017": "",
   "OWASP/QRLJacking#249": "",
   "OWASP/QRLJacking#258": "",
-  "OWASP/legacy2mcp#248": ""
+  "OWASP/legacy2mcp#248": "",
+  "OWASP/Nest#6189": "enhancement",
+  "OWASP/Nest#6188": "enhancement",
+  "OWASP/Nest#6187": "enhancement",
+  "OWASP/Nest#6186": "enhancement"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#535"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2667,6 +2669,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T04:01:01.211465+00:00",
- "updated": "2026-12-18T04:01:01.211465+00:00"
+ "last_scan": "2026-12-18T04:15:44.439903+00:00",
+ "updated": "2026-12-18T04:15:44.439903+00:00"
 }
