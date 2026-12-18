@@ -442,6 +442,8 @@
   "ML4SCI/DeepLense-AI-Scientist#526",
   "ML4SCI/DeepLense-AI-Scientist#527",
   "ML4SCI/DeepLense-AI-Scientist#528",
+  "ML4SCI/DeepLense-AI-Scientist#531",
+  "ML4SCI/DeepLense-AI-Scientist#532",
   "ML4SCI/DeepLense-AI-Scientist#54",
   "ML4SCI/DeepLense-AI-Scientist#55",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -2628,7 +2630,10 @@
   "OWASP/QRLJacking#249": "",
   "OWASP/QRLJacking#258": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#531",
+  "ML4SCI/DeepLense-AI-Scientist#532"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2640,6 +2645,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T01:30:32.681948+00:00",
- "updated": "2026-12-18T01:30:32.681948+00:00"
+ "last_scan": "2026-12-18T01:45:26.673623+00:00",
+ "updated": "2026-12-18T01:45:26.673623+00:00"
 }
