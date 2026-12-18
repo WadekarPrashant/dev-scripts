@@ -502,6 +502,7 @@
   "ML4SCI/DeepLense-AI-Scientist#599",
   "ML4SCI/DeepLense-AI-Scientist#60",
   "ML4SCI/DeepLense-AI-Scientist#600",
+  "ML4SCI/DeepLense-AI-Scientist#601",
   "ML4SCI/DeepLense-AI-Scientist#61",
   "ML4SCI/DeepLense-AI-Scientist#62",
   "ML4SCI/DeepLense-AI-Scientist#63",
@@ -2817,11 +2818,10 @@
   "OWASP/Nest#6201": "",
   "OWASP/owasp-ctf-in-a-box#935": "area:web,bug,scoring,size:S",
   "OWASP/owasp-ctf-in-a-box#665": "enhancement,good first issue",
-  "OWASP/GitHub-Workflow-Updater-Extension#57": ""
+  "OWASP/GitHub-Workflow-Updater-Extension#57": "",
+  "OWASP/www-project-citizen-development-top10-security-risks#49": "help wanted"
  },
- "free": [
-  "mautic/mautic#18728"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2833,6 +2833,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T20:29:30.103748+00:00",
- "updated": "2026-12-18T20:29:30.103748+00:00"
+ "last_scan": "2026-12-18T20:45:44.327324+00:00",
+ "updated": "2026-12-18T20:45:44.327324+00:00"
 }
