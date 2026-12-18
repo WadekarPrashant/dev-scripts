@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-18 10:15 UTC  
+Last run: 2026-12-18 10:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-18T09:00:47Z: **92** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-18T09:15:44Z: **94** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/label-linked-jobs-plugin#70](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/70) **[beginner]** Test against the latest 2.580 LTS patch release
-- [jenkinsci/gitlab-branch-source-plugin#788](https://github.com/jenkinsci/gitlab-branch-source-plugin/issues/788) Job-level credential configuration for GitLab Branch Source (not just for Checkout)
+- [OneBusAway/onebusaway-ios#2596](https://github.com/OneBusAway/onebusaway-ios/issues/2596) Remove stale ProgressHUD acknowledgement from README

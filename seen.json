@@ -806,6 +806,7 @@
   "OneBusAway/onebusaway-ios#2573",
   "OneBusAway/onebusaway-ios#2574",
   "OneBusAway/onebusaway-ios#2589",
+  "OneBusAway/onebusaway-ios#2596",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -2706,11 +2707,11 @@
   "OWASP/CheatSheetSeries#3250": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#2255": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2256": "bug,needs triage",
-  "OWASP/www-project-csrfguard#350": "bug"
+  "OWASP/www-project-csrfguard#350": "bug",
+  "OWASP/DecodeBox#133": "bug"
  },
  "free": [
-  "jenkinsci/gitlab-branch-source-plugin#788",
-  "jenkinsci/label-linked-jobs-plugin#70"
+  "OneBusAway/onebusaway-ios#2596"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2723,6 +2724,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T10:15:44.466953+00:00",
- "updated": "2026-12-18T10:15:44.466953+00:00"
+ "last_scan": "2026-12-18T10:30:38.750985+00:00",
+ "updated": "2026-12-18T10:30:38.750985+00:00"
 }
