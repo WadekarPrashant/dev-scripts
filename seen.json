@@ -243,6 +243,7 @@
   "AOSSIE-Org/Rein#663",
   "AOSSIE-Org/Rein#665",
   "AOSSIE-Org/Rein#667",
+  "AOSSIE-Org/Rein#669",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -848,6 +849,7 @@
   "OneBusAway/onebusaway-ios#2596",
   "OneBusAway/onebusaway-ios#2597",
   "OneBusAway/onebusaway-ios#2598",
+  "OneBusAway/onebusaway-ios#2604",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -2806,9 +2808,12 @@
   "OWASP/Nettacker#2018": "",
   "OWASP/TCASVS#49": "help wanted,translation",
   "OWASP/Nest#6201": "",
-  "OWASP/owasp-ctf-in-a-box#935": "area:web,bug,scoring,size:S"
+  "OWASP/owasp-ctf-in-a-box#935": "area:web,bug,scoring,size:S",
+  "OWASP/owasp-ctf-in-a-box#665": "enhancement,good first issue"
  },
- "free": [],
+ "free": [
+  "OneBusAway/onebusaway-ios#2604"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2820,6 +2825,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T19:00:52.212530+00:00",
- "updated": "2026-12-18T19:00:52.212530+00:00"
+ "last_scan": "2026-12-18T19:15:43.387590+00:00",
+ "updated": "2026-12-18T19:15:43.387590+00:00"
 }
