@@ -2622,7 +2622,8 @@
   "OWASP/Nettacker#1934": "low priority",
   "OWASP/openshield#444": "",
   "OWASP/Nest#4063": "backend,bug,cat-reloaded-2026,enhancement",
-  "OWASP/cve-lite-cli#2252": "bug,enhancement,needs triage"
+  "OWASP/cve-lite-cli#2252": "bug,enhancement,needs triage",
+  "OWASP/Nettacker#2017": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2636,6 +2637,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T00:00:46.957807+00:00",
- "updated": "2026-12-18T00:00:46.957807+00:00"
+ "last_scan": "2026-12-18T00:15:23.959071+00:00",
+ "updated": "2026-12-18T00:15:23.959071+00:00"
 }
