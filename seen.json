@@ -1163,6 +1163,17 @@
   "jenkinsci/artifactdeployer-plugin#192",
   "jenkinsci/azure-keyvault-plugin#400",
   "jenkinsci/buildtriggerbadge-plugin#235",
+  "jenkinsci/chucknorris-plugin#348",
+  "jenkinsci/chucknorris-plugin#349",
+  "jenkinsci/chucknorris-plugin#350",
+  "jenkinsci/chucknorris-plugin#351",
+  "jenkinsci/chucknorris-plugin#352",
+  "jenkinsci/chucknorris-plugin#353",
+  "jenkinsci/chucknorris-plugin#354",
+  "jenkinsci/chucknorris-plugin#355",
+  "jenkinsci/chucknorris-plugin#356",
+  "jenkinsci/chucknorris-plugin#357",
+  "jenkinsci/chucknorris-plugin#358",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
   "jenkinsci/dockerhub-notification-plugin#112",
   "jenkinsci/electricflow-plugin#439",
@@ -1214,6 +1225,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#583",
   "jenkinsci/resources-ai-chatbot-plugin#584",
   "jenkinsci/resources-ai-chatbot-plugin#585",
+  "jenkinsci/resources-ai-chatbot-plugin#587",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2655,9 +2667,22 @@
   "OWASP/Nest#6189": "enhancement",
   "OWASP/Nest#6188": "enhancement",
   "OWASP/Nest#6187": "enhancement",
-  "OWASP/Nest#6186": "enhancement"
+  "OWASP/Nest#6186": "enhancement",
+  "OWASP/cve-lite-cli#2253": "enhancement,needs triage"
  },
- "free": [],
+ "free": [
+  "jenkinsci/chucknorris-plugin#348",
+  "jenkinsci/chucknorris-plugin#349",
+  "jenkinsci/chucknorris-plugin#350",
+  "jenkinsci/chucknorris-plugin#351",
+  "jenkinsci/chucknorris-plugin#352",
+  "jenkinsci/chucknorris-plugin#353",
+  "jenkinsci/chucknorris-plugin#354",
+  "jenkinsci/chucknorris-plugin#355",
+  "jenkinsci/chucknorris-plugin#356",
+  "jenkinsci/chucknorris-plugin#357",
+  "jenkinsci/chucknorris-plugin#358"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2669,6 +2694,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T04:15:44.439903+00:00",
- "updated": "2026-12-18T04:15:44.439903+00:00"
+ "last_scan": "2026-12-18T04:30:39.658883+00:00",
+ "updated": "2026-12-18T04:30:39.658883+00:00"
 }
