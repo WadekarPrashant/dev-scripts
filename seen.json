@@ -1206,6 +1206,7 @@
   "jenkinsci/git-client-plugin#1823",
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/github-branch-source-plugin#1591",
+  "jenkinsci/gitlab-branch-source-plugin#788",
   "jenkinsci/gitlab-plugin#2096",
   "jenkinsci/gitlab-plugin#2102",
   "jenkinsci/gitlab-plugin#2106",
@@ -1227,6 +1228,7 @@
   "jenkinsci/kubernetes-plugin#2908",
   "jenkinsci/kubernetes-plugin#2911",
   "jenkinsci/label-linked-jobs-plugin#48",
+  "jenkinsci/label-linked-jobs-plugin#70",
   "jenkinsci/lockable-resources-plugin#1182",
   "jenkinsci/lockable-resources-plugin#1187",
   "jenkinsci/mcp-server-plugin#344",
@@ -2707,7 +2709,8 @@
   "OWASP/www-project-csrfguard#350": "bug"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44551"
+  "jenkinsci/gitlab-branch-source-plugin#788",
+  "jenkinsci/label-linked-jobs-plugin#70"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2720,6 +2723,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T10:00:47.056540+00:00",
- "updated": "2026-12-18T10:00:47.056540+00:00"
+ "last_scan": "2026-12-18T10:15:44.466953+00:00",
+ "updated": "2026-12-18T10:15:44.466953+00:00"
 }
