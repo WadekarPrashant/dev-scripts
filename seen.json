@@ -987,6 +987,7 @@
   "apache/datafusion-comet#7791",
   "apache/fineract-backoffice-ui#927",
   "apache/fineract-backoffice-ui#930",
+  "apache/fineract-backoffice-ui#946",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -1640,6 +1641,7 @@
   "openfoodfacts/openfoodfacts-explorer#2399",
   "openfoodfacts/openfoodfacts-explorer#2406",
   "openfoodfacts/openfoodfacts-explorer#2407",
+  "openfoodfacts/openfoodfacts-explorer#2417",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -2694,7 +2696,7 @@
   "OWASP/CheatSheetSeries#3250": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "jenkinsci/lockable-resources-plugin#1187"
+  "openfoodfacts/openfoodfacts-explorer#2417"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2707,6 +2709,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T08:15:30.792106+00:00",
- "updated": "2026-12-18T08:15:30.792106+00:00"
+ "last_scan": "2026-12-18T08:30:39.348496+00:00",
+ "updated": "2026-12-18T08:30:39.348496+00:00"
 }
