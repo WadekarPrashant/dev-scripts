@@ -2775,11 +2775,11 @@
   "OWASP/mastg#4072": "",
   "OWASP/Nest#6199": "",
   "OWASP/legacy2mcp#124": "adapter,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/mastg#4073": ""
+  "OWASP/mastg#4073": "",
+  "OWASP/CheatSheetSeries#3254": "",
+  "OWASP/CheatSheetSeries#3253": ""
  },
- "free": [
-  "rust-lang/rust#167830"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2791,6 +2791,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T16:45:28.600891+00:00",
- "updated": "2026-12-18T16:45:28.600891+00:00"
+ "last_scan": "2026-12-18T17:00:50.447972+00:00",
+ "updated": "2026-12-18T17:00:50.447972+00:00"
 }
