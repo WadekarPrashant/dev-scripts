@@ -1224,6 +1224,7 @@
   "jenkinsci/kubernetes-plugin#2911",
   "jenkinsci/label-linked-jobs-plugin#48",
   "jenkinsci/lockable-resources-plugin#1182",
+  "jenkinsci/lockable-resources-plugin#1187",
   "jenkinsci/mcp-server-plugin#344",
   "jenkinsci/nested-view-plugin#136",
   "jenkinsci/okhttp-api-plugin#302",
@@ -2692,7 +2693,9 @@
   "OWASP/cve-lite-cli#1584": "bug,help wanted",
   "OWASP/CheatSheetSeries#3250": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
- "free": [],
+ "free": [
+  "jenkinsci/lockable-resources-plugin#1187"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2704,6 +2707,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-18T08:00:50.998738+00:00",
- "updated": "2026-12-18T08:00:50.998738+00:00"
+ "last_scan": "2026-12-18T08:15:30.792106+00:00",
+ "updated": "2026-12-18T08:15:30.792106+00:00"
 }
