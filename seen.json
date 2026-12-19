@@ -1067,6 +1067,8 @@
   "apache/fineract-backoffice-ui#948",
   "apache/fineract-backoffice-ui#949",
   "apache/fineract-backoffice-ui#950",
+  "apache/fineract-backoffice-ui#951",
+  "apache/fineract-backoffice-ui#952",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -1674,6 +1676,7 @@
   "ohcnetwork/care_fe#17657",
   "ohcnetwork/care_fe#17663",
   "ohcnetwork/care_fe#17665",
+  "ohcnetwork/care_fe#17680",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "omegaup/omegaup#10747",
@@ -2866,9 +2869,9 @@
   "OWASP/Agentic-Evidence#84": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1901",
-  "AOSSIE-Org/PictoPy#1902",
-  "openfoodfacts/openfoodfacts-php#116"
+  "apache/fineract-backoffice-ui#951",
+  "apache/fineract-backoffice-ui#952",
+  "ohcnetwork/care_fe#17680"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2881,6 +2884,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T08:00:48.932840+00:00",
- "updated": "2026-12-19T08:00:48.932840+00:00"
+ "last_scan": "2026-12-19T08:15:41.833884+00:00",
+ "updated": "2026-12-19T08:15:41.833884+00:00"
 }
