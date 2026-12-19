@@ -1131,6 +1131,7 @@
   "chaoss/CollectOSS#637",
   "chaoss/CollectOSS#638",
   "cncf/endusers#2167",
+  "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "git/git-scm.com#2269",
@@ -2844,7 +2845,9 @@
   "OWASP/owasp-ctf-in-a-box#938": "area:web,bug,infrastructure,size:S,test",
   "OWASP/DecodeBox#136": "bug"
  },
- "free": [],
+ "free": [
+  "dlang/dmd#24709"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2856,6 +2859,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T04:00:46.530779+00:00",
- "updated": "2026-12-19T04:00:46.530779+00:00"
+ "last_scan": "2026-12-19T04:15:28.150063+00:00",
+ "updated": "2026-12-19T04:15:28.150063+00:00"
 }
