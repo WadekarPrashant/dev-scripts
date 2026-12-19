@@ -188,6 +188,7 @@
   "AOSSIE-Org/PictoPy#1900",
   "AOSSIE-Org/PictoPy#1901",
   "AOSSIE-Org/PictoPy#1902",
+  "AOSSIE-Org/PictoPy#1903",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1921,6 +1922,7 @@
   "openfoodfacts/smooth-app#8227",
   "openfoodfacts/smooth-app#8228",
   "openfoodfacts/smooth-app#8229",
+  "openfoodfacts/smooth-app#8234",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -2919,7 +2921,9 @@
   "OWASP/Nettacker#1844": "",
   "OWASP/Nest#6210": "bug"
  },
- "free": [],
+ "free": [
+  "openfoodfacts/smooth-app#8234"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2931,6 +2935,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T15:00:48.488506+00:00",
- "updated": "2026-12-19T15:00:48.488506+00:00"
+ "last_scan": "2026-12-19T15:15:30.227350+00:00",
+ "updated": "2026-12-19T15:15:30.227350+00:00"
 }
