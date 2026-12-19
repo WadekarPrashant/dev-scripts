@@ -1796,6 +1796,7 @@
   "openfoodfacts/openfoodfacts-explorer#2406",
   "openfoodfacts/openfoodfacts-explorer#2407",
   "openfoodfacts/openfoodfacts-explorer#2417",
+  "openfoodfacts/openfoodfacts-explorer#2423",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -2116,6 +2117,7 @@
   "sugarlabs/musicblocks#11337",
   "sugarlabs/musicblocks#11340",
   "sugarlabs/musicblocks#11342",
+  "sugarlabs/musicblocks#11344",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2970,13 +2972,11 @@
   "OWASP/cve-lite-cli#2284": "bug,ci,needs triage",
   "OWASP/cve-lite-cli#2285": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2290": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2289": "bug,needs triage"
+  "OWASP/cve-lite-cli#2289": "bug,needs triage",
+  "OWASP/Nest#6212": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#642",
-  "ML4SCI/DeepLense-AI-Scientist#643",
-  "ML4SCI/DeepLense-AI-Scientist#644",
-  "RocketChat/Rocket.Chat#44607"
+  "openfoodfacts/openfoodfacts-explorer#2423"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2989,6 +2989,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T18:45:28.349466+00:00",
- "updated": "2026-12-19T18:45:28.349466+00:00"
+ "last_scan": "2026-12-19T19:00:49.050828+00:00",
+ "updated": "2026-12-19T19:00:49.050828+00:00"
 }
