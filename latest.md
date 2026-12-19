@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-19 22:15 UTC  
+Last run: 2026-12-19 22:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-19T21:00:45Z: **38** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-19T21:15:26Z: **49** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [CircuitVerse/CircuitVerse#8552](https://github.com/CircuitVerse/CircuitVerse/issues/8552) Function Regression
-- [RocketChat/Rocket.Chat#44613](https://github.com/RocketChat/Rocket.Chat/issues/44613) Reactions added at the same time by different users overwrite each other
+- [ML4SCI/DeepLense-AI-Scientist#652](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/652) Code check: a render inside a lambda or a method marks every field unresolved, so a correct script fails
