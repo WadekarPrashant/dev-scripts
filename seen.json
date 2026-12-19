@@ -2850,7 +2850,8 @@
   "OWASP/DecodeBox#136": "bug",
   "OWASP/cve-lite-cli#2274": "bug,needs triage",
   "OWASP/Nest#6206": "enhancement,good first issue",
-  "OWASP/cve-lite-cli#2275": "bug,needs triage"
+  "OWASP/cve-lite-cli#2275": "bug,needs triage",
+  "OWASP/Agentic-Evidence#84": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2864,6 +2865,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T06:15:27.910368+00:00",
- "updated": "2026-12-19T06:15:27.910368+00:00"
+ "last_scan": "2026-12-19T06:30:41.364459+00:00",
+ "updated": "2026-12-19T06:30:41.364459+00:00"
 }
