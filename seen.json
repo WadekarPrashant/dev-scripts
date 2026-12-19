@@ -189,6 +189,7 @@
   "AOSSIE-Org/PictoPy#1901",
   "AOSSIE-Org/PictoPy#1902",
   "AOSSIE-Org/PictoPy#1903",
+  "AOSSIE-Org/PictoPy#1904",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -2993,7 +2994,9 @@
   "OWASP/OWASP-Agentic-AI-Goat#29": "",
   "OWASP/owasp-ctf-in-a-box#948": "",
   "OWASP/owasp-ctf-in-a-box#950": "",
-  "OWASP/owasp-ctf-in-a-box#952": "area:admin,area:web,bug,size:S"
+  "OWASP/owasp-ctf-in-a-box#952": "area:admin,area:web,bug,size:S",
+  "OWASP/Nest#6217": "bug",
+  "OWASP/Nest#6216": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -3007,6 +3010,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T21:30:41.722107+00:00",
- "updated": "2026-12-19T21:30:41.722107+00:00"
+ "last_scan": "2026-12-19T21:45:30.702925+00:00",
+ "updated": "2026-12-19T21:45:30.702925+00:00"
 }
