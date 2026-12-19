@@ -2071,6 +2071,7 @@
   "tarantool/tarantool#13997",
   "unicode-org/icu4x#8936",
   "zulip/python-zulip-api#963",
+  "zulip/python-zulip-api#964",
   "zulip/zulip#40842",
   "zulip/zulip#40848",
   "zulip/zulip#40850",
@@ -2883,7 +2884,7 @@
   "OWASP/Nest#6208": ""
  },
  "free": [
-  "zulip/python-zulip-api#963"
+  "zulip/python-zulip-api#964"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2896,6 +2897,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T09:45:41.751209+00:00",
- "updated": "2026-12-19T09:45:41.751209+00:00"
+ "last_scan": "2026-12-19T10:00:47.725172+00:00",
+ "updated": "2026-12-19T10:00:47.725172+00:00"
 }
