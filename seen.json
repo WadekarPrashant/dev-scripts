@@ -267,6 +267,7 @@
   "AOSSIE-Org/ThruBox-Client#90",
   "AOSSIE-Org/ThruBox-Server#88",
   "AOSSIE-Org/ThruBox-Server#90",
+  "AOSSIE-Org/Website#764",
   "CCExtractor/ccextractor#2520",
   "CCExtractor/ccextractor#2525",
   "CCExtractor/ccextractor#2531",
@@ -2994,6 +2995,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T19:45:29.039785+00:00",
- "updated": "2026-12-19T19:45:29.039785+00:00"
+ "last_scan": "2026-12-19T20:00:47.877034+00:00",
+ "updated": "2026-12-19T20:00:47.877034+00:00"
 }
