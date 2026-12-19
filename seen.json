@@ -909,6 +909,7 @@
   "OneBusAway/vehicle-positions#1190",
   "OneBusAway/vehicle-positions#1192",
   "OneBusAway/vehicle-positions#1195",
+  "OneBusAway/vehicle-positions#1202",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/wayfinder#770",
@@ -2107,6 +2108,7 @@
   "sugarlabs/musicblocks#11334",
   "sugarlabs/musicblocks#11335",
   "sugarlabs/musicblocks#11337",
+  "sugarlabs/musicblocks#11340",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2963,9 +2965,7 @@
   "OWASP/cve-lite-cli#2290": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2289": "bug,needs triage"
  },
- "free": [
-  "OneBusAway/otpkit#193"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2977,6 +2977,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T18:15:28.406323+00:00",
- "updated": "2026-12-19T18:15:28.406323+00:00"
+ "last_scan": "2026-12-19T18:30:34.095302+00:00",
+ "updated": "2026-12-19T18:30:34.095302+00:00"
 }
