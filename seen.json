@@ -2848,9 +2848,7 @@
   "OWASP/cve-lite-cli#2274": "bug,needs triage",
   "OWASP/Nest#6206": "enhancement,good first issue"
  },
- "free": [
-  "apache/opennlp#1777"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2862,6 +2860,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T04:45:31.458698+00:00",
- "updated": "2026-12-19T04:45:31.458698+00:00"
+ "last_scan": "2026-12-19T05:00:47.258213+00:00",
+ "updated": "2026-12-19T05:00:47.258213+00:00"
 }
