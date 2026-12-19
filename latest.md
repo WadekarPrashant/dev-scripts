@@ -1,12 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-19 16:00 UTC  
+Last run: 2026-12-19 16:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-19T14:44:38Z: **68** new, **6** passed the noise/interest filter, **3** genuinely free.
+Scanned issues opened since 2026-12-19T15:00:45Z: **70** new, **1** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [chaoss/CollectOSS#645](https://github.com/chaoss/CollectOSS/issues/645) RedisList.__delitem__ returns True due to leftover uncommented return statement
-- [chaoss/CollectOSS#646](https://github.com/chaoss/CollectOSS/issues/646) collection_util.py: wrong enum/logic in task_failed_util and wrong logger name in ml_task_success_util
-- [RocketChat/Rocket.Chat.ReactNative#8063](https://github.com/RocketChat/Rocket.Chat.ReactNative/issues/8063) bug: Rooms list does not reorder when a room's sort column changes
