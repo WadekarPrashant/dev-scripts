@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-19 13:15 UTC  
+Last run: 2026-12-19 13:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-19T12:00:47Z: **71** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-19T12:15:28Z: **77** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/onebusaway-ios#2615](https://github.com/OneBusAway/onebusaway-ios/issues/2615) Enable universal-link delivery to the watch app (associated domains + AASA)
+- [ohcnetwork/care#3933](https://github.com/ohcnetwork/care/issues/3933) update_identifier re-saves or creates a blank PatientIdentifier when value is empty
