@@ -58,6 +58,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#313",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#315",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#317",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#320",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -2072,6 +2073,8 @@
   "unicode-org/icu4x#8936",
   "zulip/python-zulip-api#963",
   "zulip/python-zulip-api#964",
+  "zulip/python-zulip-api#965",
+  "zulip/python-zulip-api#966",
   "zulip/zulip#40842",
   "zulip/zulip#40848",
   "zulip/zulip#40850",
@@ -2884,7 +2887,8 @@
   "OWASP/Nest#6208": ""
  },
  "free": [
-  "zulip/python-zulip-api#964"
+  "zulip/python-zulip-api#965",
+  "zulip/python-zulip-api#966"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2897,6 +2901,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T10:00:47.725172+00:00",
- "updated": "2026-12-19T10:00:47.725172+00:00"
+ "last_scan": "2026-12-19T10:15:27.447442+00:00",
+ "updated": "2026-12-19T10:15:27.447442+00:00"
 }
