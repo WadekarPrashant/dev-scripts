@@ -2992,15 +2992,11 @@
   "OWASP/OWASP-Agentic-AI-Goat#29": "",
   "OWASP/owasp-ctf-in-a-box#948": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat#44611",
-  "openfoodfacts/openfoodfacts-python#602"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/owasp-ctf-in-a-box#948"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3008,6 +3004,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T20:45:31.087565+00:00",
- "updated": "2026-12-19T20:45:31.087565+00:00"
+ "last_scan": "2026-12-19T21:00:42.899866+00:00",
+ "updated": "2026-12-19T21:00:42.899866+00:00"
 }
