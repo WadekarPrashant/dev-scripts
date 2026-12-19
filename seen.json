@@ -1517,6 +1517,7 @@
   "learningequality/kolibri#16361",
   "learningequality/kolibri#16363",
   "learningequality/kolibri#16365",
+  "learningequality/kolibri#16368",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2854,9 +2855,7 @@
   "OWASP/cve-lite-cli#2275": "bug,needs triage",
   "OWASP/Agentic-Evidence#84": ""
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1899"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2868,6 +2867,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T06:45:27.507681+00:00",
- "updated": "2026-12-19T06:45:27.507681+00:00"
+ "last_scan": "2026-12-19T07:00:47.424465+00:00",
+ "updated": "2026-12-19T07:00:47.424465+00:00"
 }
