@@ -2048,6 +2048,7 @@
   "sugarlabs/musicblocks#11292",
   "sugarlabs/musicblocks#11295",
   "sugarlabs/musicblocks#11298",
+  "sugarlabs/musicblocks#11299",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2875,13 +2876,10 @@
   "OWASP/cve-lite-cli#2274": "bug,needs triage",
   "OWASP/Nest#6206": "enhancement,good first issue",
   "OWASP/cve-lite-cli#2275": "bug,needs triage",
-  "OWASP/Agentic-Evidence#84": ""
+  "OWASP/Agentic-Evidence#84": "",
+  "OWASP/Nest#6208": ""
  },
- "free": [
-  "openfoodfacts/smooth-app#8227",
-  "openfoodfacts/smooth-app#8228",
-  "openfoodfacts/smooth-app#8229"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2893,6 +2891,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T09:00:47.271179+00:00",
- "updated": "2026-12-19T09:00:47.271179+00:00"
+ "last_scan": "2026-12-19T09:15:26.566827+00:00",
+ "updated": "2026-12-19T09:15:26.566827+00:00"
 }
