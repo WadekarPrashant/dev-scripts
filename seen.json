@@ -308,6 +308,7 @@
   "CCExtractor/sample-platform#1334",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
+  "CCExtractor/taskwarrior-flutter#669",
   "CCExtractor/ultimate_alarm_clock#965",
   "CircuitVerse/CircuitVerse#8498",
   "CircuitVerse/CircuitVerse#8499",
@@ -2085,6 +2086,7 @@
   "sugarlabs/musicblocks-v4#1180",
   "sugarlabs/musicblocks-v4#1181",
   "sugarlabs/musicblocks-v4#1182",
+  "sugarlabs/musicblocks-v4#1188",
   "sympy/sympy#31514",
   "tarantool/tarantool#13997",
   "unicode-org/icu4x#8936",
@@ -2902,7 +2904,7 @@
   "OWASP/DecodeBox#135": "",
   "OWASP/owasp-ctf-in-a-box#938": "area:web,bug,infrastructure,size:S,test",
   "OWASP/DecodeBox#136": "bug",
-  "OWASP/cve-lite-cli#2274": "bug,needs triage",
+  "OWASP/cve-lite-cli#2274": "bug,help wanted",
   "OWASP/Nest#6206": "enhancement,good first issue",
   "OWASP/cve-lite-cli#2275": "bug,needs triage",
   "OWASP/Agentic-Evidence#84": "",
@@ -2912,12 +2914,13 @@
   "OWASP/Nettacker#2022": ""
  },
  "free": [
-  "jenkinsci/resources-ai-chatbot-plugin#593"
+  "sugarlabs/musicblocks-v4#1188"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/cve-lite-cli#2274"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -2925,6 +2928,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T12:45:29.139290+00:00",
- "updated": "2026-12-19T12:45:29.139290+00:00"
+ "last_scan": "2026-12-19T13:00:47.812372+00:00",
+ "updated": "2026-12-19T13:00:47.812372+00:00"
 }
