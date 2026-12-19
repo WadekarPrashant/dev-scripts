@@ -1358,6 +1358,7 @@
   "jenkinsci/openid4java-plugin#11",
   "jenkinsci/opentelemetry-agent-metrics-plugin#176",
   "jenkinsci/p4-plugin#1614",
+  "jenkinsci/packaging#754",
   "jenkinsci/pipeline-graph-view-plugin#1622",
   "jenkinsci/pipeline-graph-view-plugin#1625",
   "jenkinsci/python-tool-plugin#8",
@@ -2101,6 +2102,8 @@
   "sugarlabs/musicblocks#11328",
   "sugarlabs/musicblocks#11331",
   "sugarlabs/musicblocks#11333",
+  "sugarlabs/musicblocks#11334",
+  "sugarlabs/musicblocks#11335",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2957,8 +2960,7 @@
   "OWASP/cve-lite-cli#2289": "bug,needs triage"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2619",
-  "sugarlabs/musicblocks#11333"
+  "sugarlabs/musicblocks#11334"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2971,6 +2973,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T17:45:24.827467+00:00",
- "updated": "2026-12-19T17:45:24.827467+00:00"
+ "last_scan": "2026-12-19T18:00:51.820185+00:00",
+ "updated": "2026-12-19T18:00:51.820185+00:00"
 }
