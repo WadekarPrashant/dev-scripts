@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-19 19:38 UTC  
+Last run: 2026-12-19 19:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-19T18:30:38Z: **47** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-19T18:38:15Z: **52** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [OneBusAway/maglev#2504](https://github.com/OneBusAway/maglev/issues/2504) Clarify the intended uniqueness scope of GTFS-RT alert IDs across feeds
