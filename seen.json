@@ -2946,11 +2946,10 @@
   "OWASP/Nest#6211": "",
   "OWASP/cornucopia#3860": "",
   "OWASP/DecodeBox#144": "bug",
-  "OWASP/cve-lite-cli#2284": "bug,ci,needs triage"
+  "OWASP/cve-lite-cli#2284": "bug,ci,needs triage",
+  "OWASP/cve-lite-cli#2285": "bug,needs triage,parser"
  },
- "free": [
-  "sugarlabs/musicblocks#11328"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2962,6 +2961,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T16:45:33.263756+00:00",
- "updated": "2026-12-19T16:45:33.263756+00:00"
+ "last_scan": "2026-12-19T17:00:49.721945+00:00",
+ "updated": "2026-12-19T17:00:49.721945+00:00"
 }
