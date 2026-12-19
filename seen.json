@@ -2844,9 +2844,7 @@
   "OWASP/owasp-ctf-in-a-box#938": "area:web,bug,infrastructure,size:S,test",
   "OWASP/DecodeBox#136": "bug"
  },
- "free": [
-  "sugarlabs/musicblocks#11286"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -2858,6 +2856,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T03:45:29.008678+00:00",
- "updated": "2026-12-19T03:45:29.008678+00:00"
+ "last_scan": "2026-12-19T04:00:46.530779+00:00",
+ "updated": "2026-12-19T04:00:46.530779+00:00"
 }
