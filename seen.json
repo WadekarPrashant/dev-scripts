@@ -252,6 +252,7 @@
   "AOSSIE-Org/Rein#667",
   "AOSSIE-Org/Rein#669",
   "AOSSIE-Org/Rein#671",
+  "AOSSIE-Org/Rein#673",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -1087,6 +1088,7 @@
   "apache/fineract-backoffice-ui#950",
   "apache/fineract-backoffice-ui#951",
   "apache/fineract-backoffice-ui#952",
+  "apache/fineract-backoffice-ui#954",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -1400,6 +1402,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#173",
   "jenkinsci/user-guide-ai-chatbot-plugin#174",
   "jenkinsci/user-guide-ai-chatbot-plugin#175",
+  "jenkinsci/user-guide-ai-chatbot-plugin#179",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-job-plugin#822",
   "jenkinsci/xunit-plugin#511",
@@ -2937,7 +2940,8 @@
   "OWASP/Nest#6210": "bug",
   "OWASP/CheatSheetSeries#3260": "",
   "OWASP/CheatSheetSeries#3259": "",
-  "OWASP/Nest#6211": ""
+  "OWASP/Nest#6211": "",
+  "OWASP/cornucopia#3860": ""
  },
  "free": [],
  "claimable_seen": [
@@ -2951,6 +2955,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T16:15:28.650369+00:00",
- "updated": "2026-12-19T16:15:28.650369+00:00"
+ "last_scan": "2026-12-19T16:30:36.891441+00:00",
+ "updated": "2026-12-19T16:30:36.891441+00:00"
 }
