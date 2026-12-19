@@ -1060,6 +1060,9 @@
   "apache/fineract-backoffice-ui#927",
   "apache/fineract-backoffice-ui#930",
   "apache/fineract-backoffice-ui#946",
+  "apache/fineract-backoffice-ui#948",
+  "apache/fineract-backoffice-ui#949",
+  "apache/fineract-backoffice-ui#950",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -2858,7 +2861,9 @@
   "OWASP/Agentic-Evidence#84": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1900"
+  "apache/fineract-backoffice-ui#948",
+  "apache/fineract-backoffice-ui#949",
+  "apache/fineract-backoffice-ui#950"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2871,6 +2876,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T07:30:37.760532+00:00",
- "updated": "2026-12-19T07:30:37.760532+00:00"
+ "last_scan": "2026-12-19T07:45:29.593098+00:00",
+ "updated": "2026-12-19T07:45:29.593098+00:00"
 }
