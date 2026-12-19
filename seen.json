@@ -504,6 +504,10 @@
   "ML4SCI/DeepLense-AI-Scientist#600",
   "ML4SCI/DeepLense-AI-Scientist#601",
   "ML4SCI/DeepLense-AI-Scientist#605",
+  "ML4SCI/DeepLense-AI-Scientist#606",
+  "ML4SCI/DeepLense-AI-Scientist#607",
+  "ML4SCI/DeepLense-AI-Scientist#608",
+  "ML4SCI/DeepLense-AI-Scientist#609",
   "ML4SCI/DeepLense-AI-Scientist#61",
   "ML4SCI/DeepLense-AI-Scientist#62",
   "ML4SCI/DeepLense-AI-Scientist#63",
@@ -2832,10 +2836,15 @@
   "OWASP/www-project-citizen-development-top10-security-risks#49": "help wanted",
   "OWASP/Top-10-for-Personal-Agents#14": "",
   "OWASP/Nettacker#2020": "",
-  "OWASP/Nest#6203": ""
+  "OWASP/Nest#6203": "",
+  "OWASP/Nest#6204": "",
+  "OWASP/DecodeBox#135": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#605"
+  "ML4SCI/DeepLense-AI-Scientist#606",
+  "ML4SCI/DeepLense-AI-Scientist#607",
+  "ML4SCI/DeepLense-AI-Scientist#608",
+  "ML4SCI/DeepLense-AI-Scientist#609"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2848,6 +2857,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T02:45:29.553891+00:00",
- "updated": "2026-12-19T02:45:29.553891+00:00"
+ "last_scan": "2026-12-19T03:00:47.449880+00:00",
+ "updated": "2026-12-19T03:00:47.449880+00:00"
 }
