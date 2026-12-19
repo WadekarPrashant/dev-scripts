@@ -881,6 +881,7 @@
   "OneBusAway/onebusaway-ios#2615",
   "OneBusAway/onebusaway-ios#2619",
   "OneBusAway/otpkit#191",
+  "OneBusAway/otpkit#193",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1371,6 +1372,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#590",
   "jenkinsci/resources-ai-chatbot-plugin#593",
   "jenkinsci/resources-ai-chatbot-plugin#594",
+  "jenkinsci/resources-ai-chatbot-plugin#596",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2104,6 +2106,7 @@
   "sugarlabs/musicblocks#11333",
   "sugarlabs/musicblocks#11334",
   "sugarlabs/musicblocks#11335",
+  "sugarlabs/musicblocks#11337",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2121,6 +2124,7 @@
   "sugarlabs/musicblocks-v4#1181",
   "sugarlabs/musicblocks-v4#1182",
   "sugarlabs/musicblocks-v4#1188",
+  "sugarlabs/musicblocks-v4#1193",
   "sympy/sympy#31514",
   "tarantool/tarantool#13997",
   "unicode-org/icu4x#8936",
@@ -2960,7 +2964,7 @@
   "OWASP/cve-lite-cli#2289": "bug,needs triage"
  },
  "free": [
-  "sugarlabs/musicblocks#11334"
+  "OneBusAway/otpkit#193"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -2973,6 +2977,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-19T18:00:51.820185+00:00",
- "updated": "2026-12-19T18:00:51.820185+00:00"
+ "last_scan": "2026-12-19T18:15:28.406323+00:00",
+ "updated": "2026-12-19T18:15:28.406323+00:00"
 }
