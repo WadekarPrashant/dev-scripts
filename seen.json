@@ -1815,6 +1815,7 @@
   "ohcnetwork/care_fe#17680",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
+  "ohcnetwork/docs#191",
   "omegaup/omegaup#10747",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
@@ -2220,6 +2221,8 @@
   "sugarlabs/musicblocks#11380",
   "sugarlabs/musicblocks#11381",
   "sugarlabs/musicblocks#11383",
+  "sugarlabs/musicblocks#11388",
+  "sugarlabs/musicblocks#11389",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3133,9 +3136,12 @@
   "OWASP/Agent-Security-Regression-Harness#233": "enhancement",
   "OWASP/legacy2mcp#82": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-project-agentic-skills-top-10#117": "",
-  "OWASP/Nest#6228": "enhancement"
+  "OWASP/Nest#6228": "enhancement",
+  "OWASP/mastg#4077": ""
  },
- "free": [],
+ "free": [
+  "ohcnetwork/docs#191"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3147,6 +3153,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T18:15:30.308518+00:00",
- "updated": "2026-12-20T18:15:30.308518+00:00"
+ "last_scan": "2026-12-20T18:30:37.087155+00:00",
+ "updated": "2026-12-20T18:30:37.087155+00:00"
 }
