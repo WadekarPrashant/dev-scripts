@@ -1,12 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-20 13:00 UTC  
+Last run: 2026-12-20 13:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-20T11:45:42Z: **82** new, **4** passed the noise/interest filter, **3** genuinely free.
+Scanned issues opened since 2026-12-20T12:00:47Z: **88** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [sugarlabs/musicblocks#11372](https://github.com/sugarlabs/musicblocks/issues/11372) Issue dashboard
-- [ML4SCI/DeepLense-AI-Scientist#678](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/678) TorchInferBackend reports misleading accuracy when finite inputs produce non-finite probabilities
-- [AOSSIE-Org/Gitcord-GithubDiscordBot#329](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/329) [BUG]: Weekly digest reads contribution data twice, potentially producing inconsistent statistics
+- [learningequality/le-skills#199](https://github.com/learningequality/le-skills/issues/199) Recurring review comments on the bot's PRs: 1 proposed change

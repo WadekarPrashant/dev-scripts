@@ -1644,6 +1644,7 @@
   "learningequality/kolibri-design-system#1450",
   "learningequality/kolibri-design-system#1451",
   "learningequality/kolibri-design-system#1457",
+  "learningequality/le-skills#199",
   "learningequality/le-utils#267",
   "learningequality/le-utils#272",
   "learningequality/managed-united-utils#1",
@@ -2189,6 +2190,7 @@
   "sugarlabs/musicblocks#11367",
   "sugarlabs/musicblocks#11369",
   "sugarlabs/musicblocks#11372",
+  "sugarlabs/musicblocks#11373",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3090,9 +3092,7 @@
   "OWASP/CheatSheetSeries#3275": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#329",
-  "ML4SCI/DeepLense-AI-Scientist#678",
-  "sugarlabs/musicblocks#11372"
+  "learningequality/le-skills#199"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3105,6 +3105,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T13:00:47.278364+00:00",
- "updated": "2026-12-20T13:00:47.278364+00:00"
+ "last_scan": "2026-12-20T13:15:41.557018+00:00",
+ "updated": "2026-12-20T13:15:41.557018+00:00"
 }
