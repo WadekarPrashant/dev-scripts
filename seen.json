@@ -3100,7 +3100,8 @@
   "OWASP/DecodeBox#150": "enhancement",
   "OWASP/legacy2mcp#62": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/legacy2mcp#117": "adapter,enhancement,help wanted,legacy-tech",
-  "OWASP/legacy2mcp#108": "adapter,enhancement,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#108": "adapter,enhancement,help wanted,legacy-tech",
+  "OWASP/CheatSheetSeries#3289": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [],
  "claimable_seen": [
@@ -3114,6 +3115,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T14:30:37.375458+00:00",
- "updated": "2026-12-20T14:30:37.375458+00:00"
+ "last_scan": "2026-12-20T14:45:27.532043+00:00",
+ "updated": "2026-12-20T14:45:27.532043+00:00"
 }
