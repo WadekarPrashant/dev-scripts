@@ -1224,6 +1224,8 @@
   "chaoss/CollectOSS#645",
   "chaoss/CollectOSS#646",
   "chaoss/CollectOSS#648",
+  "chaoss/CollectOSS#650",
+  "chaoss/CollectOSS#651",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
@@ -1771,6 +1773,7 @@
   "mozilla/ai-dev#7924",
   "ohcnetwork/care#3926",
   "ohcnetwork/care#3933",
+  "ohcnetwork/care#3936",
   "ohcnetwork/care_fe#17554",
   "ohcnetwork/care_fe#17627",
   "ohcnetwork/care_fe#17642",
@@ -2178,6 +2181,7 @@
   "sugarlabs/musicblocks#11363",
   "sugarlabs/musicblocks#11365",
   "sugarlabs/musicblocks#11367",
+  "sugarlabs/musicblocks#11369",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3070,7 +3074,9 @@
   "OWASP/wstg#1888": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#675"
+  "chaoss/CollectOSS#650",
+  "chaoss/CollectOSS#651",
+  "sugarlabs/musicblocks#11369"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3083,6 +3089,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T11:30:38.308900+00:00",
- "updated": "2026-12-20T11:30:38.308900+00:00"
+ "last_scan": "2026-12-20T11:45:30.327191+00:00",
+ "updated": "2026-12-20T11:45:30.327191+00:00"
 }
