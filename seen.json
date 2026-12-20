@@ -64,6 +64,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#324",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#326",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#327",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#329",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -557,6 +558,7 @@
   "ML4SCI/DeepLense-AI-Scientist#667",
   "ML4SCI/DeepLense-AI-Scientist#669",
   "ML4SCI/DeepLense-AI-Scientist#675",
+  "ML4SCI/DeepLense-AI-Scientist#678",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1769,6 +1771,7 @@
   "meshery/meshery.io#3491",
   "meshery/meshery.io#3493",
   "meshery/meshery.io#3496",
+  "meshery/meshery.io#3501",
   "meshery/meshsync#782",
   "mozilla/ai-dev#7782",
   "mozilla/ai-dev#7820",
@@ -2185,6 +2188,7 @@
   "sugarlabs/musicblocks#11365",
   "sugarlabs/musicblocks#11367",
   "sugarlabs/musicblocks#11369",
+  "sugarlabs/musicblocks#11372",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3085,7 +3089,11 @@
   "OWASP/CheatSheetSeries#3276": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3275": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#329",
+  "ML4SCI/DeepLense-AI-Scientist#678",
+  "sugarlabs/musicblocks#11372"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3097,6 +3105,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T12:45:42.926118+00:00",
- "updated": "2026-12-20T12:45:42.926118+00:00"
+ "last_scan": "2026-12-20T13:00:47.278364+00:00",
+ "updated": "2026-12-20T13:00:47.278364+00:00"
 }
