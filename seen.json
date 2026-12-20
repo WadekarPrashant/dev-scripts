@@ -311,6 +311,7 @@
   "CCExtractor/sample-platform#1328",
   "CCExtractor/sample-platform#1333",
   "CCExtractor/sample-platform#1334",
+  "CCExtractor/sample-platform#1338",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/taskwarrior-flutter#669",
@@ -541,6 +542,7 @@
   "ML4SCI/DeepLense-AI-Scientist#652",
   "ML4SCI/DeepLense-AI-Scientist#655",
   "ML4SCI/DeepLense-AI-Scientist#659",
+  "ML4SCI/DeepLense-AI-Scientist#660",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1599,6 +1601,7 @@
   "learningequality/kolibri#16365",
   "learningequality/kolibri#16368",
   "learningequality/kolibri#16375",
+  "learningequality/kolibri#16376",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3028,6 +3031,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T04:15:27.322115+00:00",
- "updated": "2026-12-20T04:15:27.322115+00:00"
+ "last_scan": "2026-12-20T04:30:39.140500+00:00",
+ "updated": "2026-12-20T04:30:39.140500+00:00"
 }
