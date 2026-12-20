@@ -3130,9 +3130,7 @@
   "OWASP/legacy2mcp#82": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-project-agentic-skills-top-10#117": ""
  },
- "free": [
-  "meshery/meshsync#794"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3144,6 +3142,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T17:15:30.723764+00:00",
- "updated": "2026-12-20T17:15:30.723764+00:00"
+ "last_scan": "2026-12-20T17:30:37.702962+00:00",
+ "updated": "2026-12-20T17:30:37.702962+00:00"
 }
