@@ -1883,6 +1883,7 @@
   "openfoodfacts/openfoodfacts-explorer#2407",
   "openfoodfacts/openfoodfacts-explorer#2417",
   "openfoodfacts/openfoodfacts-explorer#2423",
+  "openfoodfacts/openfoodfacts-explorer#2424",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -3137,11 +3138,15 @@
   "OWASP/legacy2mcp#82": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-project-agentic-skills-top-10#117": "",
   "OWASP/Nest#6228": "enhancement",
-  "OWASP/mastg#4077": ""
+  "OWASP/mastg#4077": "",
+  "OWASP/cve-lite-cli#2329": "bug,needs triage",
+  "OWASP/cve-lite-cli#2328": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2327": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2326": "bug,needs triage",
+  "OWASP/DecodeBox#156": "enhancement",
+  "OWASP/Top-10-for-Personal-Agents#16": ""
  },
- "free": [
-  "ohcnetwork/docs#191"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3153,6 +3158,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T18:30:37.087155+00:00",
- "updated": "2026-12-20T18:30:37.087155+00:00"
+ "last_scan": "2026-12-20T18:43:58.228657+00:00",
+ "updated": "2026-12-20T18:43:58.228657+00:00"
 }
