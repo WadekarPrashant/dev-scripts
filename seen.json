@@ -572,6 +572,7 @@
   "ML4SCI/DeepLense-AI-Scientist#685",
   "ML4SCI/DeepLense-AI-Scientist#686",
   "ML4SCI/DeepLense-AI-Scientist#688",
+  "ML4SCI/DeepLense-AI-Scientist#690",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -3170,11 +3171,7 @@
   "OWASP/Top-10-for-Personal-Agents#16": "",
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
- "free": [
-  "OneBusAway/onebusaway-ios#2650",
-  "OneBusAway/onebusaway-ios#2651",
-  "OneBusAway/onebusaway-ios#2652"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3186,6 +3183,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T20:30:36.811284+00:00",
- "updated": "2026-12-20T20:30:36.811284+00:00"
+ "last_scan": "2026-12-20T20:45:28.786437+00:00",
+ "updated": "2026-12-20T20:45:28.786437+00:00"
 }
