@@ -339,6 +339,8 @@
   "CircuitVerse/CircuitVerse#8517",
   "CircuitVerse/CircuitVerse#8546",
   "CircuitVerse/CircuitVerse#8552",
+  "CircuitVerse/CircuitVerse#8553",
+  "CircuitVerse/community-dashboard#287",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -1700,6 +1702,7 @@
   "llvm/llvm-project#253319",
   "llvm/llvm-project#254332",
   "llvm/llvm-project#254660",
+  "llvm/llvm-project#254661",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -3126,7 +3129,9 @@
   "OWASP/legacy2mcp#82": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "llvm/llvm-project#254660"
+  "CircuitVerse/CircuitVerse#8553",
+  "CircuitVerse/community-dashboard#287",
+  "llvm/llvm-project#254661"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3139,6 +3144,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T16:45:30.165269+00:00",
- "updated": "2026-12-20T16:45:30.165269+00:00"
+ "last_scan": "2026-12-20T17:00:49.153897+00:00",
+ "updated": "2026-12-20T17:00:49.153897+00:00"
 }
