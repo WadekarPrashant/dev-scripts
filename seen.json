@@ -352,6 +352,7 @@
   "CircuitVerse/cv-frontend-vue#1693",
   "CircuitVerse/cv-frontend-vue#1695",
   "CircuitVerse/cv-frontend-vue#1701",
+  "CircuitVerse/cv-frontend-vue#1703",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
   "ML4SCI/DeepLense#292",
@@ -2191,6 +2192,7 @@
   "sugarlabs/musicblocks#11369",
   "sugarlabs/musicblocks#11372",
   "sugarlabs/musicblocks#11373",
+  "sugarlabs/musicblocks#11375",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3106,6 +3108,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T13:45:33.916907+00:00",
- "updated": "2026-12-20T13:45:33.916907+00:00"
+ "last_scan": "2026-12-20T14:00:47.431226+00:00",
+ "updated": "2026-12-20T14:00:47.431226+00:00"
 }
