@@ -3037,11 +3037,10 @@
   "OWASP/Top10#919": "",
   "OWASP/legacy2mcp#89": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
   "OWASP/cve-lite-cli#2305": "bug,needs triage",
-  "OWASP/Nest#6222": "bug"
+  "OWASP/Nest#6222": "bug",
+  "OWASP/cve-lite-cli#2307": "enhancement,needs triage,parser"
  },
- "free": [
-  "zulip/zulip-terminal#1728"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3053,6 +3052,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T08:15:29.474919+00:00",
- "updated": "2026-12-20T08:15:29.474919+00:00"
+ "last_scan": "2026-12-20T08:30:36.374236+00:00",
+ "updated": "2026-12-20T08:30:36.374236+00:00"
 }
