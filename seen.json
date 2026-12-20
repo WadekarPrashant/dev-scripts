@@ -1699,6 +1699,7 @@
   "llvm/llvm-project#252896",
   "llvm/llvm-project#253319",
   "llvm/llvm-project#254332",
+  "llvm/llvm-project#254660",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -3120,9 +3121,13 @@
   "OWASP/CheatSheetSeries#3289": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/DecodeBox#151": "bug",
   "OWASP/DecodeBox#153": "bug",
-  "OWASP/cve-lite-cli#2319": "bug"
+  "OWASP/cve-lite-cli#2319": "bug",
+  "OWASP/Agent-Security-Regression-Harness#233": "enhancement",
+  "OWASP/legacy2mcp#82": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [],
+ "free": [
+  "llvm/llvm-project#254660"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3134,6 +3139,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T16:30:36.883700+00:00",
- "updated": "2026-12-20T16:30:36.883700+00:00"
+ "last_scan": "2026-12-20T16:45:30.165269+00:00",
+ "updated": "2026-12-20T16:45:30.165269+00:00"
 }
