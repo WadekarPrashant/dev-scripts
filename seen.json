@@ -3008,9 +3008,7 @@
   "OWASP/cve-lite-cli#1917": "bug,in-house,parser",
   "OWASP/Nest#6218": "bug"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44616"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3022,6 +3020,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T00:15:47.870939+00:00",
- "updated": "2026-12-20T00:15:47.870939+00:00"
+ "last_scan": "2026-12-20T00:30:35.464927+00:00",
+ "updated": "2026-12-20T00:30:35.464927+00:00"
 }
