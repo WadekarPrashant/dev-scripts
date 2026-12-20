@@ -3074,11 +3074,16 @@
   "OWASP/Nest#6223": "bug",
   "OWASP/cve-lite-cli#2310": "enhancement,in-house,parser,performance",
   "OWASP/Nest#6224": "",
-  "OWASP/wstg#1888": "",
+  "OWASP/wstg#1888": "repo",
   "OWASP/cve-lite-cli#2311": "bug",
   "OWASP/cve-lite-cli#2312": "bug,needs triage,parser",
-  "OWASP/CheatSheetSeries#3274": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/cve-lite-cli#2313": "bug,needs triage,parser"
+  "OWASP/CheatSheetSeries#3274": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
+  "OWASP/cve-lite-cli#2313": "bug,needs triage,parser",
+  "OWASP/CheatSheetSeries#3280": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3279": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3277": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3276": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3275": "ACK_OBTAINED,HELP_WANTED,UPDATE_CS"
  },
  "free": [],
  "claimable_seen": [
@@ -3092,6 +3097,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T12:30:36.925696+00:00",
- "updated": "2026-12-20T12:30:36.925696+00:00"
+ "last_scan": "2026-12-20T12:45:42.926118+00:00",
+ "updated": "2026-12-20T12:45:42.926118+00:00"
 }
