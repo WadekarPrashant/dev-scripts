@@ -1435,6 +1435,7 @@
   "jenkinsci/jenkins#28156",
   "jenkinsci/jenkins#28162",
   "jenkinsci/jenkins#28184",
+  "jenkinsci/jenkins#28186",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -3189,9 +3190,7 @@
   "OWASP/legacy2mcp#278": "",
   "OWASP/legacy2mcp#277": "adapter,enhancement,help wanted,legacy-tech"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44635"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3203,6 +3202,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T23:15:40.018048+00:00",
- "updated": "2026-12-20T23:15:40.018048+00:00"
+ "last_scan": "2026-12-20T23:30:54.427686+00:00",
+ "updated": "2026-12-20T23:30:54.427686+00:00"
 }
