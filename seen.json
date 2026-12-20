@@ -3032,11 +3032,10 @@
   "OWASP/legacy2mcp#88": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
   "OWASP/CheatSheetSeries#3270": "",
   "OWASP/Top10#973": "",
-  "OWASP/Top10#919": ""
+  "OWASP/Top10#919": "",
+  "OWASP/legacy2mcp#89": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
  },
- "free": [
-  "OneBusAway/maglev#2508"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3048,6 +3047,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T07:15:30.146178+00:00",
- "updated": "2026-12-20T07:15:30.146178+00:00"
+ "last_scan": "2026-12-20T07:30:42.475262+00:00",
+ "updated": "2026-12-20T07:30:42.475262+00:00"
 }
