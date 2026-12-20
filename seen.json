@@ -913,6 +913,7 @@
   "OneBusAway/maglev#2507",
   "OneBusAway/maglev#2508",
   "OneBusAway/maglev#2509",
+  "OneBusAway/maglev#2511",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -998,6 +999,7 @@
   "OneBusAway/wayfinder#857",
   "OneBusAway/wayfinder#859",
   "OneBusAway/waystation#124",
+  "OneBusAway/waystation#126",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
   "PalisadoesFoundation/talawa#3380",
@@ -1218,6 +1220,10 @@
   "apache/opennlp#1772",
   "apache/opennlp#1777",
   "apache/opennlp#1785",
+  "apache/otava#212",
+  "apache/otava#213",
+  "apache/otava#214",
+  "apache/otava#215",
   "apache/polaris#6352",
   "apache/polaris#6497",
   "apache/shenyu#9005",
@@ -3175,7 +3181,12 @@
   "OWASP/Top-10-for-Personal-Agents#16": "",
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
- "free": [],
+ "free": [
+  "apache/otava#212",
+  "apache/otava#213",
+  "apache/otava#214",
+  "apache/otava#215"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3187,6 +3198,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T21:30:39.976606+00:00",
- "updated": "2026-12-20T21:30:39.976606+00:00"
+ "last_scan": "2026-12-20T21:45:26.660532+00:00",
+ "updated": "2026-12-20T21:45:26.660532+00:00"
 }
