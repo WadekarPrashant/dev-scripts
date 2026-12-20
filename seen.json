@@ -192,6 +192,7 @@
   "AOSSIE-Org/PictoPy#1903",
   "AOSSIE-Org/PictoPy#1904",
   "AOSSIE-Org/PictoPy#1905",
+  "AOSSIE-Org/PictoPy#1907",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -3035,7 +3036,9 @@
   "OWASP/Top10#919": "",
   "OWASP/legacy2mcp#89": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1907"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3047,6 +3050,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T07:30:42.475262+00:00",
- "updated": "2026-12-20T07:30:42.475262+00:00"
+ "last_scan": "2026-12-20T07:45:27.196489+00:00",
+ "updated": "2026-12-20T07:45:27.196489+00:00"
 }
