@@ -3023,7 +3023,8 @@
   "OWASP/wrongsecrets#2837": "bug",
   "OWASP/Agentic-Evidence#89": "needs-adr,needs-triage,schema",
   "OWASP/legacy2mcp#88": "adapter,enhancement,good first adapter,help wanted,legacy-tech",
-  "OWASP/CheatSheetSeries#3270": ""
+  "OWASP/CheatSheetSeries#3270": "",
+  "OWASP/Top10#973": ""
  },
  "free": [],
  "claimable_seen": [
@@ -3037,6 +3038,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T06:15:27.261134+00:00",
- "updated": "2026-12-20T06:15:27.261134+00:00"
+ "last_scan": "2026-12-20T06:30:36.958733+00:00",
+ "updated": "2026-12-20T06:30:36.958733+00:00"
 }
