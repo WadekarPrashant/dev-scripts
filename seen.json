@@ -3022,9 +3022,7 @@
   "OWASP/Agentic-Evidence#89": "needs-adr,needs-triage,schema",
   "OWASP/legacy2mcp#88": "adapter,enhancement,good first adapter,help wanted,legacy-tech"
  },
- "free": [
-  "ML4SCI/SPINN#5"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3036,6 +3034,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T05:30:38.992297+00:00",
- "updated": "2026-12-20T05:30:38.992297+00:00"
+ "last_scan": "2026-12-20T05:45:45.758615+00:00",
+ "updated": "2026-12-20T05:45:45.758615+00:00"
 }
