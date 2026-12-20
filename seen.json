@@ -3099,9 +3099,7 @@
   "OWASP/DecodeBox#150": "enhancement",
   "OWASP/legacy2mcp#62": "analyzer,enhancement,help wanted,legacy-tech"
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#15933"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3113,6 +3111,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T14:11:16.299455+00:00",
- "updated": "2026-12-20T14:11:16.299455+00:00"
+ "last_scan": "2026-12-20T14:15:33.438062+00:00",
+ "updated": "2026-12-20T14:15:33.438062+00:00"
 }
