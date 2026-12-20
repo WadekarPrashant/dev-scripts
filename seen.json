@@ -259,6 +259,7 @@
   "AOSSIE-Org/Rein#669",
   "AOSSIE-Org/Rein#671",
   "AOSSIE-Org/Rein#673",
+  "AOSSIE-Org/Rein#678",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -3060,7 +3061,7 @@
   "OWASP/cve-lite-cli#2308": "bug,needs triage"
  },
  "free": [
-  "ML4SCI/PrediCT#17"
+  "AOSSIE-Org/Rein#678"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3073,6 +3074,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T10:00:47.667170+00:00",
- "updated": "2026-12-20T10:00:47.667170+00:00"
+ "last_scan": "2026-12-20T10:15:45.095789+00:00",
+ "updated": "2026-12-20T10:15:45.095789+00:00"
 }

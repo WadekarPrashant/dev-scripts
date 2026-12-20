@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-20 10:00 UTC  
+Last run: 2026-12-20 10:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-20T08:45:30Z: **72** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-20T09:00:47Z: **77** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/PrediCT#17](https://github.com/ML4SCI/PrediCT/issues/17) COCA_pipeline.py fails to start with a SyntaxError in the voxel spacing check
+- [AOSSIE-Org/Rein#678](https://github.com/AOSSIE-Org/Rein/issues/678) [Bug]: Uploaded files with non-English names are saved with garbled names
