@@ -941,6 +941,9 @@
   "OneBusAway/onebusaway-ios#2638",
   "OneBusAway/onebusaway-ios#2639",
   "OneBusAway/onebusaway-ios#2640",
+  "OneBusAway/onebusaway-ios#2650",
+  "OneBusAway/onebusaway-ios#2651",
+  "OneBusAway/onebusaway-ios#2652",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/vehicle-positions#1134",
@@ -3159,15 +3162,19 @@
   "OWASP/www-project-agentic-skills-top-10#117": "",
   "OWASP/Nest#6228": "enhancement",
   "OWASP/mastg#4077": "",
-  "OWASP/cve-lite-cli#2329": "bug,needs triage",
+  "OWASP/cve-lite-cli#2329": "bug",
   "OWASP/cve-lite-cli#2328": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2327": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2326": "bug,needs triage",
+  "OWASP/cve-lite-cli#2327": "bug,parser",
+  "OWASP/cve-lite-cli#2326": "bug",
   "OWASP/DecodeBox#156": "enhancement",
   "OWASP/Top-10-for-Personal-Agents#16": "",
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/onebusaway-ios#2650",
+  "OneBusAway/onebusaway-ios#2651",
+  "OneBusAway/onebusaway-ios#2652"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3179,6 +3186,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T20:15:34.246046+00:00",
- "updated": "2026-12-20T20:15:34.246046+00:00"
+ "last_scan": "2026-12-20T20:30:36.811284+00:00",
+ "updated": "2026-12-20T20:30:36.811284+00:00"
 }
