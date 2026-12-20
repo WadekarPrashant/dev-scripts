@@ -2266,6 +2266,7 @@
   "zulip/python-zulip-api#970",
   "zulip/python-zulip-api#971",
   "zulip/python-zulip-api#972",
+  "zulip/python-zulip-api#982",
   "zulip/zulip#40842",
   "zulip/zulip#40848",
   "zulip/zulip#40850",
@@ -3159,11 +3160,7 @@
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
  "free": [
-  "sugarlabs/musicblocks#11396",
-  "sugarlabs/musicblocks#11397",
-  "sugarlabs/musicblocks#11398",
-  "sugarlabs/musicblocks#11399",
-  "sugarlabs/musicblocks#11400"
+  "zulip/python-zulip-api#982"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3176,6 +3173,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T19:30:36.845636+00:00",
- "updated": "2026-12-20T19:30:36.845636+00:00"
+ "last_scan": "2026-12-20T19:45:31.633089+00:00",
+ "updated": "2026-12-20T19:45:31.633089+00:00"
 }
