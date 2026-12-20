@@ -561,6 +561,7 @@
   "ML4SCI/DeepLense-AI-Scientist#669",
   "ML4SCI/DeepLense-AI-Scientist#675",
   "ML4SCI/DeepLense-AI-Scientist#678",
+  "ML4SCI/DeepLense-AI-Scientist#680",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -3112,9 +3113,12 @@
   "OWASP/legacy2mcp#108": "adapter,enhancement,help wanted,legacy-tech",
   "OWASP/CheatSheetSeries#3289": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/DecodeBox#151": "bug",
-  "OWASP/DecodeBox#153": "bug"
+  "OWASP/DecodeBox#153": "bug",
+  "OWASP/cve-lite-cli#2319": "bug"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#680"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3126,6 +3130,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T15:45:28.369183+00:00",
- "updated": "2026-12-20T15:45:28.369183+00:00"
+ "last_scan": "2026-12-20T16:00:57.768163+00:00",
+ "updated": "2026-12-20T16:00:57.768163+00:00"
 }
