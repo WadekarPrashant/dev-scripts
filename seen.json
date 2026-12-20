@@ -1840,6 +1840,7 @@
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
   "omegaup/omegaup#10747",
+  "openemr/openemr#16622",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
   "openfoodfacts/folksonomy_api#440",
@@ -3183,7 +3184,9 @@
   "OWASP/www-project-ai-security-and-privacy-guide#291": "",
   "OWASP/threat-dragon#1947": "enhancement"
  },
- "free": [],
+ "free": [
+  "openemr/openemr#16622"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3195,6 +3198,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T22:12:06.408812+00:00",
- "updated": "2026-12-20T22:12:06.408812+00:00"
+ "last_scan": "2026-12-20T22:15:27.203417+00:00",
+ "updated": "2026-12-20T22:15:27.203417+00:00"
 }
