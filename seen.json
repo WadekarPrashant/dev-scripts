@@ -264,6 +264,7 @@
   "AOSSIE-Org/Rein#671",
   "AOSSIE-Org/Rein#673",
   "AOSSIE-Org/Rein#678",
+  "AOSSIE-Org/Rein#681",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -568,6 +569,8 @@
   "ML4SCI/DeepLense-AI-Scientist#680",
   "ML4SCI/DeepLense-AI-Scientist#681",
   "ML4SCI/DeepLense-AI-Scientist#684",
+  "ML4SCI/DeepLense-AI-Scientist#685",
+  "ML4SCI/DeepLense-AI-Scientist#686",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1911,6 +1914,7 @@
   "openfoodfacts/openfoodfacts-python#599",
   "openfoodfacts/openfoodfacts-python#601",
   "openfoodfacts/openfoodfacts-python#602",
+  "openfoodfacts/openfoodfacts-python#604",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -2235,6 +2239,7 @@
   "sugarlabs/musicblocks#11398",
   "sugarlabs/musicblocks#11399",
   "sugarlabs/musicblocks#11400",
+  "sugarlabs/musicblocks#11402",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3160,7 +3165,9 @@
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
  "free": [
-  "zulip/python-zulip-api#982"
+  "AOSSIE-Org/Rein#681",
+  "ML4SCI/DeepLense-AI-Scientist#686",
+  "openfoodfacts/openfoodfacts-python#604"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3173,6 +3180,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T19:45:31.633089+00:00",
- "updated": "2026-12-20T19:45:31.633089+00:00"
+ "last_scan": "2026-12-20T20:00:50.305632+00:00",
+ "updated": "2026-12-20T20:00:50.305632+00:00"
 }
