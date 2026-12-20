@@ -884,6 +884,7 @@
   "OneBusAway/maglev#2505",
   "OneBusAway/maglev#2507",
   "OneBusAway/maglev#2508",
+  "OneBusAway/maglev#2509",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -1212,6 +1213,7 @@
   "chaoss/CollectOSS#644",
   "chaoss/CollectOSS#645",
   "chaoss/CollectOSS#646",
+  "chaoss/CollectOSS#648",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
@@ -1453,6 +1455,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#174",
   "jenkinsci/user-guide-ai-chatbot-plugin#175",
   "jenkinsci/user-guide-ai-chatbot-plugin#179",
+  "jenkinsci/user-guide-ai-chatbot-plugin#181",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-job-plugin#822",
   "jenkinsci/xunit-plugin#511",
@@ -3040,7 +3043,10 @@
   "OWASP/Nest#6222": "bug",
   "OWASP/cve-lite-cli#2307": "enhancement,needs triage,parser"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2509",
+  "chaoss/CollectOSS#648"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3052,6 +3058,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T08:30:36.374236+00:00",
- "updated": "2026-12-20T08:30:36.374236+00:00"
+ "last_scan": "2026-12-20T08:45:39.800772+00:00",
+ "updated": "2026-12-20T08:45:39.800772+00:00"
 }
