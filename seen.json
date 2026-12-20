@@ -3014,10 +3014,7 @@
   "OWASP/Nest#6218": "bug",
   "OWASP/wrongsecrets#2837": "bug"
  },
- "free": [
-  "OneBusAway/onebusaway-ios#2623",
-  "OneBusAway/onebusaway-ios#2624"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3029,6 +3026,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T03:00:45.975456+00:00",
- "updated": "2026-12-20T03:00:45.975456+00:00"
+ "last_scan": "2026-12-20T03:15:38.787929+00:00",
+ "updated": "2026-12-20T03:15:38.787929+00:00"
 }
