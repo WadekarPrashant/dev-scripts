@@ -1256,6 +1256,7 @@
   "chaoss/CollectOSS#648",
   "chaoss/CollectOSS#650",
   "chaoss/CollectOSS#651",
+  "chaoss/CollectOSS#653",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
@@ -2248,6 +2249,8 @@
   "sugarlabs/musicblocks#11399",
   "sugarlabs/musicblocks#11400",
   "sugarlabs/musicblocks#11402",
+  "sugarlabs/musicblocks#11404",
+  "sugarlabs/musicblocks#11405",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3172,7 +3175,9 @@
   "OWASP/Top-10-for-Personal-Agents#16": "",
   "OWASP/www-project-ai-security-and-privacy-guide#291": ""
  },
- "free": [],
+ "free": [
+  "chaoss/CollectOSS#653"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3184,6 +3189,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T21:01:04.964159+00:00",
- "updated": "2026-12-20T21:01:04.964159+00:00"
+ "last_scan": "2026-12-20T21:15:40.756576+00:00",
+ "updated": "2026-12-20T21:15:40.756576+00:00"
 }
