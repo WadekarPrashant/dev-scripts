@@ -2351,6 +2351,7 @@
   "sugarlabs/musicblocks#11441",
   "sugarlabs/musicblocks#11446",
   "sugarlabs/musicblocks#11449",
+  "sugarlabs/musicblocks#11453",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3319,6 +3320,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T14:30:40.157056+00:00",
- "updated": "2026-12-21T14:30:40.157056+00:00"
+ "last_scan": "2026-12-21T14:45:32.804684+00:00",
+ "updated": "2026-12-21T14:45:32.804684+00:00"
 }
