@@ -1,12 +1,13 @@
 # GSoC watcher
 
-Last run: 2026-12-21 07:00 UTC  
+Last run: 2026-12-21 07:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T05:45:27Z: **112** new, **3** passed the noise/interest filter, **3** genuinely free.
+Scanned issues opened since 2026-12-21T06:00:49Z: **107** new, **7** passed the noise/interest filter, **4** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/pipeline-graph-view-plugin#1629](https://github.com/jenkinsci/pipeline-graph-view-plugin/issues/1629) Immediatly visualize the number of failed tests
-- [sugarlabs/musicblocks#11422](https://github.com/sugarlabs/musicblocks/issues/11422) [Bug] Save as Lilypond, ABC and MusicXML write the pitches of notes that Set Drum plays as a drum
-- [ML4SCI/DeepLense-AI-Scientist#699](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/699) bug(code-check): compare_code_to_params allows shadowed _BUILDERS and ignores extra image() kwargs
+- [OpenMS/OpenMS-benchmarking#77](https://github.com/OpenMS/OpenMS-benchmarking/issues/77) **[beginner]** prepare_pxd028735_inputs.sh and its test use GNU-only stat and sha256sum, so the check fails on macOS
+- [OpenMS/OpenMS-benchmarking#79](https://github.com/OpenMS/OpenMS-benchmarking/issues/79) **[beginner]** Add shellcheck to the lightweight PR checks
+- [OpenMS/OpenMS-benchmarking#80](https://github.com/OpenMS/OpenMS-benchmarking/issues/80) **[beginner]** README Testing section lists 2 of the 17 test files
+- [OpenMS/OpenMS-benchmarking#81](https://github.com/OpenMS/OpenMS-benchmarking/issues/81) **[beginner]** ProSE input preparation records SHA256 but never verifies it

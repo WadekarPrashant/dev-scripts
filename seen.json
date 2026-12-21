@@ -579,6 +579,8 @@
   "ML4SCI/DeepLense-AI-Scientist#690",
   "ML4SCI/DeepLense-AI-Scientist#691",
   "ML4SCI/DeepLense-AI-Scientist#699",
+  "ML4SCI/DeepLense-AI-Scientist#700",
+  "ML4SCI/DeepLense-AI-Scientist#701",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1015,8 +1017,13 @@
   "OneBusAway/wayfinder#857",
   "OneBusAway/wayfinder#859",
   "OneBusAway/wayfinder#862",
+  "OneBusAway/wayfinder#863",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
+  "OpenMS/OpenMS-benchmarking#77",
+  "OpenMS/OpenMS-benchmarking#79",
+  "OpenMS/OpenMS-benchmarking#80",
+  "OpenMS/OpenMS-benchmarking#81",
   "OpenMS/pyopenms_viz#217",
   "OpenMS/pyopenms_viz#226",
   "PalisadoesFoundation/talawa#3380",
@@ -3230,9 +3237,10 @@
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#699",
-  "jenkinsci/pipeline-graph-view-plugin#1629",
-  "sugarlabs/musicblocks#11422"
+  "OpenMS/OpenMS-benchmarking#77",
+  "OpenMS/OpenMS-benchmarking#79",
+  "OpenMS/OpenMS-benchmarking#80",
+  "OpenMS/OpenMS-benchmarking#81"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3245,6 +3253,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T07:00:49.448019+00:00",
- "updated": "2026-12-21T07:00:49.448019+00:00"
+ "last_scan": "2026-12-21T07:15:28.027322+00:00",
+ "updated": "2026-12-21T07:15:28.027322+00:00"
 }
