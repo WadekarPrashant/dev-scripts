@@ -3397,13 +3397,16 @@
   "OWASP/Nest#6257": "bug",
   "OWASP/legacy2mcp#69": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/owasp-ctf-in-a-box#961": "bug,docker_compose,size:S,test",
-  "OWASP/legacy2mcp#118": "adapter,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#118": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/owasp-ctf-in-a-box#963": "bug,scoring,size:S",
+  "OWASP/owasp-ctf-in-a-box#962": "area:docs,bug,docker,documentation,infrastructure,scoring,size:S"
  },
  "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/owasp-ctf-in-a-box#963"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3411,6 +3414,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T22:30:38.658057+00:00",
- "updated": "2026-12-21T22:30:38.658057+00:00"
+ "last_scan": "2026-12-21T22:45:26.800324+00:00",
+ "updated": "2026-12-21T22:45:26.800324+00:00"
 }
