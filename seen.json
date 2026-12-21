@@ -1416,6 +1416,7 @@
   "google/esmeralda#360",
   "google/site-kit-wp#14430",
   "intel/SVS-Extension-for-PostgreSQL#116",
+  "intel/llvm#24256",
   "internetarchive/openlibrary#14910",
   "jenkinsci/ansicolor-plugin#440",
   "jenkinsci/apache-httpcomponents-client-5-api-plugin#147",
@@ -2348,6 +2349,7 @@
   "sugarlabs/musicblocks#11436",
   "sugarlabs/musicblocks#11441",
   "sugarlabs/musicblocks#11446",
+  "sugarlabs/musicblocks#11449",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -2367,6 +2369,7 @@
   "sugarlabs/musicblocks-v4#1188",
   "sugarlabs/musicblocks-v4#1193",
   "sugarlabs/musicblocks-v4#1196",
+  "sugarlabs/musicblocks-v4#1200",
   "sympy/sympy#31514",
   "tarantool/tarantool#13997",
   "unicode-org/icu4x#8936",
@@ -3304,7 +3307,7 @@
   "OWASP/DecodeBox#167": "bug"
  },
  "free": [
-  "llvm/llvm-project#254929"
+  "intel/llvm#24256"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3317,6 +3320,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T13:45:35.540006+00:00",
- "updated": "2026-12-21T13:45:35.540006+00:00"
+ "last_scan": "2026-12-21T14:00:54.330491+00:00",
+ "updated": "2026-12-21T14:00:54.330491+00:00"
 }
