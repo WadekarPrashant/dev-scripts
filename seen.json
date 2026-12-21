@@ -590,6 +590,7 @@
   "ML4SCI/DeepLense-AI-Scientist#701",
   "ML4SCI/DeepLense-AI-Scientist#703",
   "ML4SCI/DeepLense-AI-Scientist#704",
+  "ML4SCI/DeepLense-AI-Scientist#707",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -3294,10 +3295,7 @@
   "OWASP/legacy2mcp#293": "",
   "OWASP/legacy2mcp#110": "adapter,enhancement,help wanted,legacy-tech"
  },
- "free": [
-  "llvm/llvm-project#254902",
-  "sugarlabs/Sugar-activity-on-Demand#36"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3309,6 +3307,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T12:45:42.850552+00:00",
- "updated": "2026-12-21T12:45:42.850552+00:00"
+ "last_scan": "2026-12-21T13:00:51.527992+00:00",
+ "updated": "2026-12-21T13:00:51.527992+00:00"
 }
