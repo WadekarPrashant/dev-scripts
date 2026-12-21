@@ -121,6 +121,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#455",
   "AOSSIE-Org/OpenVerifiableLLM#462",
   "AOSSIE-Org/OpenVerifiableLLM#466",
+  "AOSSIE-Org/OpenVerifiableLLM#468",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -364,6 +365,7 @@
   "CircuitVerse/cv-frontend-vue#1701",
   "CircuitVerse/cv-frontend-vue#1703",
   "CircuitVerse/cv-frontend-vue#1705",
+  "CircuitVerse/cv-frontend-vue#1707",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
   "ML4SCI/DeepLense#292",
@@ -582,6 +584,7 @@
   "ML4SCI/DeepLense-AI-Scientist#699",
   "ML4SCI/DeepLense-AI-Scientist#700",
   "ML4SCI/DeepLense-AI-Scientist#701",
+  "ML4SCI/DeepLense-AI-Scientist#703",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1857,6 +1860,8 @@
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
   "mozilla/ai-dev#7924",
+  "mozilla/sccache#3164",
+  "mozilla/sccache#3171",
   "ohcnetwork/care#3926",
   "ohcnetwork/care#3933",
   "ohcnetwork/care#3936",
@@ -3241,7 +3246,10 @@
   "OWASP/CheatSheetSeries#3302": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/wstg#1893": "revise"
  },
- "free": [],
+ "free": [
+  "mozilla/sccache#3164",
+  "mozilla/sccache#3171"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3253,6 +3261,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T08:00:49.719620+00:00",
- "updated": "2026-12-21T08:00:49.719620+00:00"
+ "last_scan": "2026-12-21T08:15:29.109105+00:00",
+ "updated": "2026-12-21T08:15:29.109105+00:00"
 }
