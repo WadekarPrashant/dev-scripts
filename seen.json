@@ -3391,9 +3391,7 @@
   "OWASP/Nest#6257": "bug",
   "OWASP/legacy2mcp#69": "analyzer,enhancement,help wanted,legacy-tech"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#736"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3405,6 +3403,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T20:30:40.722230+00:00",
- "updated": "2026-12-21T20:30:40.722230+00:00"
+ "last_scan": "2026-12-21T20:45:29.221073+00:00",
+ "updated": "2026-12-21T20:45:29.221073+00:00"
 }
