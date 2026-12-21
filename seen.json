@@ -1785,6 +1785,7 @@
   "llvm/llvm-project#254871",
   "llvm/llvm-project#254873",
   "llvm/llvm-project#254887",
+  "llvm/llvm-project#254902",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -2219,6 +2220,7 @@
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/Sugar-activity-on-Demand#32",
   "sugarlabs/Sugar-activity-on-Demand#35",
+  "sugarlabs/Sugar-activity-on-Demand#36",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
   "sugarlabs/musicblocks#11091",
@@ -2338,6 +2340,7 @@
   "sugarlabs/musicblocks#11427",
   "sugarlabs/musicblocks#11430",
   "sugarlabs/musicblocks#11434",
+  "sugarlabs/musicblocks#11436",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3287,10 +3290,13 @@
   "OWASP/DecodeBox#161": "enhancement",
   "OWASP/Nest#6240": "bug",
   "OWASP/DecodeBox#163": "bug",
-  "OWASP/cornucopia#3918": ""
+  "OWASP/cornucopia#3918": "",
+  "OWASP/legacy2mcp#293": "",
+  "OWASP/legacy2mcp#110": "adapter,enhancement,help wanted,legacy-tech"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2713"
+  "llvm/llvm-project#254902",
+  "sugarlabs/Sugar-activity-on-Demand#36"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3303,6 +3309,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T12:30:58.999174+00:00",
- "updated": "2026-12-21T12:30:58.999174+00:00"
+ "last_scan": "2026-12-21T12:45:42.850552+00:00",
+ "updated": "2026-12-21T12:45:42.850552+00:00"
 }
