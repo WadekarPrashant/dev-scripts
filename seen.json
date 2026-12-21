@@ -2022,6 +2022,8 @@
   "openfoodfacts/openfoodfacts-python#602",
   "openfoodfacts/openfoodfacts-python#604",
   "openfoodfacts/openfoodfacts-python#605",
+  "openfoodfacts/openfoodfacts-python#607",
+  "openfoodfacts/openfoodfacts-python#608",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3324,10 +3326,7 @@
   "OWASP/Nettacker#2034": ""
  },
  "free": [
-  "jenkinsci/pipeline-dora-metrics-plugin#88",
-  "jenkinsci/pipeline-dora-metrics-plugin#89",
-  "jenkinsci/pipeline-dora-metrics-plugin#90",
-  "jenkinsci/pipeline-dora-metrics-plugin#91"
+  "openfoodfacts/openfoodfacts-python#608"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3340,6 +3339,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T16:00:49.255078+00:00",
- "updated": "2026-12-21T16:00:49.255078+00:00"
+ "last_scan": "2026-12-21T16:15:31.753656+00:00",
+ "updated": "2026-12-21T16:15:31.753656+00:00"
 }
