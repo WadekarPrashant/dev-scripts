@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-21 12:15 UTC  
+Last run: 2026-12-21 12:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T11:00:49Z: **93** new, **2** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-21T11:15:32Z: **94** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [CircuitVerse/cv-frontend-vue#1709](https://github.com/CircuitVerse/cv-frontend-vue/issues/1709) 🐞 Bug: v1 simulatorHandler keeps resize listener after unmount
-- [AOSSIE-Org/Rein#686](https://github.com/AOSSIE-Org/Rein/issues/686) [Bug]: Upload fails silently for files picked from the Android system picker in Chrome
+- [OneBusAway/onebusaway-ios#2713](https://github.com/OneBusAway/onebusaway-ios/issues/2713) UserDefaultsStore.addRecentStop and delete(recentStop:) delete colliding stop IDs in other regions
