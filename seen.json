@@ -602,6 +602,7 @@
   "ML4SCI/DeepLense-AI-Scientist#717",
   "ML4SCI/DeepLense-AI-Scientist#719",
   "ML4SCI/DeepLense-AI-Scientist#722",
+  "ML4SCI/DeepLense-AI-Scientist#725",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1455,6 +1456,7 @@
   "jenkinsci/chucknorris-plugin#356",
   "jenkinsci/chucknorris-plugin#357",
   "jenkinsci/chucknorris-plugin#358",
+  "jenkinsci/claim-plugin#539",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
   "jenkinsci/coverage-model#393",
   "jenkinsci/docker-plugin#1396",
@@ -2104,6 +2106,7 @@
   "openfoodfacts/openfoodfacts-web#1212",
   "openfoodfacts/openfoodfacts-web#1214",
   "openfoodfacts/openfoodfacts-web#1216",
+  "openfoodfacts/openfoodfacts-web#1219",
   "openfoodfacts/products-catalog#11",
   "openfoodfacts/products-catalog#12",
   "openfoodfacts/products-catalog#13",
@@ -3344,10 +3347,13 @@
   "OWASP/owasp-ctf-in-a-box#960": "area:web,bug,hardening,security,size:S",
   "OWASP/Nest#6247": "",
   "OWASP/cornucopia#3919": "",
-  "OWASP/Nettacker#2037": ""
+  "OWASP/Nettacker#2037": "",
+  "OWASP/www-project-agent-observability-standard-2#1": "",
+  "OWASP/Nest#6249": "bug",
+  "OWASP/legacy2mcp#74": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [
-  "RocketChat/Rocket.Chat.Houston#23"
+  "jenkinsci/claim-plugin#539"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3360,6 +3366,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T17:30:43.813819+00:00",
- "updated": "2026-12-21T17:30:43.813819+00:00"
+ "last_scan": "2026-12-21T17:42:59.023144+00:00",
+ "updated": "2026-12-21T17:42:59.023144+00:00"
 }
