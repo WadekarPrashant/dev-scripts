@@ -200,6 +200,7 @@
   "AOSSIE-Org/PictoPy#1907",
   "AOSSIE-Org/PictoPy#1908",
   "AOSSIE-Org/PictoPy#1909",
+  "AOSSIE-Org/PictoPy#1912",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -3235,9 +3236,12 @@
   "OWASP/Agentic-Threat-Auditor#31": "",
   "OWASP/legacy2mcp#113": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#4036": "enhancement",
-  "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/www-project-agentic-skills-top-10#70": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1912"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3249,6 +3253,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T07:45:32.952101+00:00",
- "updated": "2026-12-21T07:45:32.952101+00:00"
+ "last_scan": "2026-12-21T07:48:30.977423+00:00",
+ "updated": "2026-12-21T07:48:30.977423+00:00"
 }
