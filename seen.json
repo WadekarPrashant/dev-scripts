@@ -986,6 +986,7 @@
   "OneBusAway/vehicle-positions#1202",
   "OneBusAway/vehicle-positions#1219",
   "OneBusAway/vehicle-positions#1220",
+  "OneBusAway/vehicle-positions#1222",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -3203,7 +3204,9 @@
   "OWASP/legacy2mcp#64": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/CheatSheetSeries#3299": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/vehicle-positions#1222"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3215,6 +3218,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T01:15:29.497853+00:00",
- "updated": "2026-12-21T01:15:29.497853+00:00"
+ "last_scan": "2026-12-21T01:29:48.492600+00:00",
+ "updated": "2026-12-21T01:29:48.492600+00:00"
 }
