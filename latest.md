@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-21 12:00 UTC  
+Last run: 2026-12-21 12:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T10:45:30Z: **89** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-21T11:00:49Z: **93** new, **2** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [llvm/llvm-project#254887](https://github.com/llvm/llvm-project/issues/254887) **[beginner]** GraphicsMagick benchmarks slower on clang23 than gcc16 on avx512 target
+- [CircuitVerse/cv-frontend-vue#1709](https://github.com/CircuitVerse/cv-frontend-vue/issues/1709) 🐞 Bug: v1 simulatorHandler keeps resize listener after unmount
+- [AOSSIE-Org/Rein#686](https://github.com/AOSSIE-Org/Rein/issues/686) [Bug]: Upload fails silently for files picked from the Android system picker in Chrome

@@ -271,6 +271,7 @@
   "AOSSIE-Org/Rein#681",
   "AOSSIE-Org/Rein#682",
   "AOSSIE-Org/Rein#683",
+  "AOSSIE-Org/Rein#686",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -368,6 +369,7 @@
   "CircuitVerse/cv-frontend-vue#1703",
   "CircuitVerse/cv-frontend-vue#1705",
   "CircuitVerse/cv-frontend-vue#1707",
+  "CircuitVerse/cv-frontend-vue#1709",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
   "ML4SCI/DeepLense#292",
@@ -3285,7 +3287,8 @@
   "OWASP/DecodeBox#163": "bug"
  },
  "free": [
-  "llvm/llvm-project#254887"
+  "AOSSIE-Org/Rein#686",
+  "CircuitVerse/cv-frontend-vue#1709"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3298,6 +3301,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T12:00:49.850293+00:00",
- "updated": "2026-12-21T12:00:49.850293+00:00"
+ "last_scan": "2026-12-21T12:15:32.981541+00:00",
+ "updated": "2026-12-21T12:15:32.981541+00:00"
 }
