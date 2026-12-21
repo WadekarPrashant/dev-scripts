@@ -1781,6 +1781,7 @@
   "llvm/llvm-project#254869",
   "llvm/llvm-project#254871",
   "llvm/llvm-project#254873",
+  "llvm/llvm-project#254887",
   "matrix-org/conference-bot#275",
   "matrix-org/matrix-spec#2490",
   "matrix-org/matrix.org#3817",
@@ -3283,7 +3284,9 @@
   "OWASP/Nest#6240": "bug",
   "OWASP/DecodeBox#163": "bug"
  },
- "free": [],
+ "free": [
+  "llvm/llvm-project#254887"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3295,6 +3298,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T11:45:30.130909+00:00",
- "updated": "2026-12-21T11:45:30.130909+00:00"
+ "last_scan": "2026-12-21T12:00:49.850293+00:00",
+ "updated": "2026-12-21T12:00:49.850293+00:00"
 }
