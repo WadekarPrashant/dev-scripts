@@ -998,6 +998,8 @@
   "OneBusAway/onebusaway-ios#2701",
   "OneBusAway/onebusaway-ios#2703",
   "OneBusAway/onebusaway-ios#2713",
+  "OneBusAway/onebusaway-ios#2719",
+  "OneBusAway/onebusaway-ios#2720",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/vehicle-positions#1134",
@@ -3405,14 +3407,13 @@
   "OWASP/openshield#448": ""
  },
  "free": [
-  "RocketChat/Rocket.Chat#44693",
-  "openfoodfacts/openfoodfacts-server#15942"
+  "OneBusAway/onebusaway-ios#2719",
+  "OneBusAway/onebusaway-ios#2720"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/owasp-ctf-in-a-box#962"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3420,6 +3421,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T23:15:28.950826+00:00",
- "updated": "2026-12-21T23:15:28.950826+00:00"
+ "last_scan": "2026-12-21T23:30:39.709029+00:00",
+ "updated": "2026-12-21T23:30:39.709029+00:00"
 }
