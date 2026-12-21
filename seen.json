@@ -120,6 +120,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#450",
   "AOSSIE-Org/OpenVerifiableLLM#455",
   "AOSSIE-Org/OpenVerifiableLLM#462",
+  "AOSSIE-Org/OpenVerifiableLLM#466",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -3212,9 +3213,12 @@
   "OWASP/legacy2mcp#73": "analyzer,enhancement,help wanted,legacy-tech",
   "OWASP/Agentic-Threat-Auditor#31": "",
   "OWASP/legacy2mcp#113": "adapter,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/Nest#4036": "enhancement"
+  "OWASP/Nest#4036": "enhancement",
+  "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#466"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3226,6 +3230,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T05:00:49.948973+00:00",
- "updated": "2026-12-21T05:00:49.948973+00:00"
+ "last_scan": "2026-12-21T05:15:29.032924+00:00",
+ "updated": "2026-12-21T05:15:29.032924+00:00"
 }
