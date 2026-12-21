@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-21 16:30 UTC  
+Last run: 2026-12-21 16:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T15:15:31Z: **115** new, **7** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-21T15:30:39Z: **115** new, **2** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [AOSSIE-Org/Rein#689](https://github.com/AOSSIE-Org/Rein/issues/689) [Bug]: src/config.tsx fallback PORT is "0.1.0" and REPO_URL points to stale repo

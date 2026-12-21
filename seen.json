@@ -599,6 +599,7 @@
   "ML4SCI/DeepLense-AI-Scientist#710",
   "ML4SCI/DeepLense-AI-Scientist#711",
   "ML4SCI/DeepLense-AI-Scientist#712",
+  "ML4SCI/DeepLense-AI-Scientist#717",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1075,6 +1076,7 @@
   "RocketChat/EmbeddedChat#1503",
   "RocketChat/EmbeddedChat#1505",
   "RocketChat/EmbeddedChat#1507",
+  "RocketChat/EmbeddedChat#1515",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -3332,16 +3334,14 @@
   "OWASP/DecodeBox#167": "bug",
   "OWASP/Nettacker#2034": "",
   "OWASP/Nettacker#2036": "",
-  "OWASP/owasp-ctf-in-a-box#960": "area:web,bug,hardening,security,size:S"
+  "OWASP/owasp-ctf-in-a-box#960": "area:web,bug,hardening,security,size:S",
+  "OWASP/Nest#6247": ""
  },
- "free": [
-  "AOSSIE-Org/Rein#689"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/owasp-ctf-in-a-box#960"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3349,6 +3349,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T16:30:39.792012+00:00",
- "updated": "2026-12-21T16:30:39.792012+00:00"
+ "last_scan": "2026-12-21T16:45:33.610916+00:00",
+ "updated": "2026-12-21T16:45:33.610916+00:00"
 }
