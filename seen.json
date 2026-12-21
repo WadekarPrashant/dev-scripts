@@ -65,6 +65,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#326",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#327",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#329",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#333",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -3306,9 +3307,7 @@
   "OWASP/Nettacker#2033": "",
   "OWASP/DecodeBox#167": "bug"
  },
- "free": [
-  "intel/llvm#24256"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3320,6 +3319,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T14:00:54.330491+00:00",
- "updated": "2026-12-21T14:00:54.330491+00:00"
+ "last_scan": "2026-12-21T14:15:27.402848+00:00",
+ "updated": "2026-12-21T14:15:27.402848+00:00"
 }
