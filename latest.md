@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-21 09:15 UTC  
+Last run: 2026-12-21 09:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T08:00:50Z: **121** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-21T08:15:51Z: **112** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-infrastructure#772](https://github.com/openfoodfacts/openfoodfacts-infrastructure/issues/772) Explorer staging: keep /api, /cgi and static file paths on Product Opener
+- [jenkinsci/helm-charts#1945](https://github.com/jenkinsci/helm-charts/issues/1945) overwriteConfiguration deletes FlowExecutionList.xml, running builds don't resume after restart
