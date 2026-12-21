@@ -600,6 +600,7 @@
   "ML4SCI/DeepLense-AI-Scientist#711",
   "ML4SCI/DeepLense-AI-Scientist#712",
   "ML4SCI/DeepLense-AI-Scientist#717",
+  "ML4SCI/DeepLense-AI-Scientist#719",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1316,6 +1317,7 @@
   "chaoss/CollectOSS#650",
   "chaoss/CollectOSS#651",
   "chaoss/CollectOSS#653",
+  "chaoss/community#839",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
@@ -1860,6 +1862,7 @@
   "meshery/meshery#25779",
   "meshery/meshery#26203",
   "meshery/meshery#26208",
+  "meshery/meshery#26322",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -1901,6 +1904,7 @@
   "meshery/meshery.io#3505",
   "meshery/meshery.io#3507",
   "meshery/meshery.io#3515",
+  "meshery/meshery.io#3518",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -3335,9 +3339,14 @@
   "OWASP/Nettacker#2034": "",
   "OWASP/Nettacker#2036": "",
   "OWASP/owasp-ctf-in-a-box#960": "area:web,bug,hardening,security,size:S",
-  "OWASP/Nest#6247": ""
+  "OWASP/Nest#6247": "",
+  "OWASP/cornucopia#3919": "",
+  "OWASP/Nettacker#2037": ""
  },
- "free": [],
+ "free": [
+  "chaoss/community#839",
+  "meshery/meshery.io#3518"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3349,6 +3358,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T16:45:33.610916+00:00",
- "updated": "2026-12-21T16:45:33.610916+00:00"
+ "last_scan": "2026-12-21T17:01:03.272172+00:00",
+ "updated": "2026-12-21T17:01:03.272172+00:00"
 }
