@@ -3237,11 +3237,11 @@
   "OWASP/legacy2mcp#113": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#4036": "enhancement",
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/www-project-agentic-skills-top-10#70": ""
+  "OWASP/www-project-agentic-skills-top-10#70": "",
+  "OWASP/CheatSheetSeries#3302": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/wstg#1893": "revise"
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1912"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3253,6 +3253,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T07:48:30.977423+00:00",
- "updated": "2026-12-21T07:48:30.977423+00:00"
+ "last_scan": "2026-12-21T08:00:49.719620+00:00",
+ "updated": "2026-12-21T08:00:49.719620+00:00"
 }
