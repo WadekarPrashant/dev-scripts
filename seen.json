@@ -1749,6 +1749,7 @@
   "learningequality/studio#6537",
   "learningequality/studio#6538",
   "learningequality/studio#6543",
+  "learningequality/studio#6547",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -1854,6 +1855,7 @@
   "meshery/meshery.io#3496",
   "meshery/meshery.io#3501",
   "meshery/meshery.io#3505",
+  "meshery/meshery.io#3507",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -3244,7 +3246,8 @@
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-project-agentic-skills-top-10#70": "",
   "OWASP/CheatSheetSeries#3302": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/wstg#1893": "revise"
+  "OWASP/wstg#1893": "revise",
+  "OWASP/Nest#6238": ""
  },
  "free": [],
  "claimable_seen": [
@@ -3258,6 +3261,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T08:30:42.167780+00:00",
- "updated": "2026-12-21T08:30:42.167780+00:00"
+ "last_scan": "2026-12-21T08:45:32.162002+00:00",
+ "updated": "2026-12-21T08:45:32.162002+00:00"
 }
