@@ -3225,9 +3225,7 @@
   "OWASP/Nest#4036": "enhancement",
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [
-  "AOSSIE-Org/Rein#683"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3239,6 +3237,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T06:15:27.623797+00:00",
- "updated": "2026-12-21T06:15:27.623797+00:00"
+ "last_scan": "2026-12-21T06:30:42.475097+00:00",
+ "updated": "2026-12-21T06:30:42.475097+00:00"
 }
