@@ -329,6 +329,7 @@
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/taskwarrior-flutter#669",
   "CCExtractor/ultimate_alarm_clock#965",
+  "CCExtractor/ultimate_alarm_clock#967",
   "CircuitVerse/CircuitVerse#8498",
   "CircuitVerse/CircuitVerse#8499",
   "CircuitVerse/CircuitVerse#8500",
@@ -2283,6 +2284,7 @@
   "sugarlabs/musicblocks#11405",
   "sugarlabs/musicblocks#11409",
   "sugarlabs/musicblocks#11411",
+  "sugarlabs/musicblocks#11412",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3222,9 +3224,7 @@
   "OWASP/Nest#4036": "enhancement",
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [
-  "sugarlabs/musicblocks#11411"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3236,6 +3236,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T05:45:47.755884+00:00",
- "updated": "2026-12-21T05:45:47.755884+00:00"
+ "last_scan": "2026-12-21T06:01:07.343636+00:00",
+ "updated": "2026-12-21T06:01:07.343636+00:00"
 }
