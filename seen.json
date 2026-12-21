@@ -285,6 +285,7 @@
   "AOSSIE-Org/ThruBox-Server#88",
   "AOSSIE-Org/ThruBox-Server#90",
   "AOSSIE-Org/Website#764",
+  "AOSSIE-Org/admin#7",
   "CCExtractor/ccextractor#2520",
   "CCExtractor/ccextractor#2525",
   "CCExtractor/ccextractor#2531",
@@ -2321,6 +2322,7 @@
   "sugarlabs/musicblocks#11422",
   "sugarlabs/musicblocks#11425",
   "sugarlabs/musicblocks#11427",
+  "sugarlabs/musicblocks#11430",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3266,16 +3268,11 @@
   "OWASP/Nettacker#2032": "",
   "OWASP/Nettacker#2031": "",
   "OWASP/Nettacker#2030": "",
-  "OWASP/Nettacker#2029": ""
+  "OWASP/Nettacker#2029": "",
+  "OWASP/DecodeBox#161": "enhancement"
  },
  "free": [
-  "mozilla/sccache#3175",
-  "mozilla/sccache#3177",
-  "mozilla/sccache#3180",
-  "mozilla/sccache#3182",
-  "mozilla/sccache#3190",
-  "mozilla/sccache#3201",
-  "mozilla/sccache#3204"
+  "AOSSIE-Org/admin#7"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3288,6 +3285,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T09:45:29.182773+00:00",
- "updated": "2026-12-21T09:45:29.182773+00:00"
+ "last_scan": "2026-12-21T10:00:50.828140+00:00",
+ "updated": "2026-12-21T10:00:50.828140+00:00"
 }
