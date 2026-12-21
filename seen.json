@@ -1694,6 +1694,7 @@
   "learningequality/kolibri#16382",
   "learningequality/kolibri#16383",
   "learningequality/kolibri#16385",
+  "learningequality/kolibri#16387",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -1952,6 +1953,7 @@
   "openfoodfacts/openfoodfacts-python#601",
   "openfoodfacts/openfoodfacts-python#602",
   "openfoodfacts/openfoodfacts-python#604",
+  "openfoodfacts/openfoodfacts-python#605",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -2279,6 +2281,8 @@
   "sugarlabs/musicblocks#11402",
   "sugarlabs/musicblocks#11404",
   "sugarlabs/musicblocks#11405",
+  "sugarlabs/musicblocks#11409",
+  "sugarlabs/musicblocks#11411",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3219,7 +3223,7 @@
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "OneBusAway/maglev#2512"
+  "sugarlabs/musicblocks#11411"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3232,6 +3236,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T05:30:38.390387+00:00",
- "updated": "2026-12-21T05:30:38.390387+00:00"
+ "last_scan": "2026-12-21T05:45:47.755884+00:00",
+ "updated": "2026-12-21T05:45:47.755884+00:00"
 }
