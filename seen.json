@@ -3205,7 +3205,8 @@
   "OWASP/CheatSheetSeries#3299": "",
   "OWASP/legacy2mcp#281": "",
   "OWASP/legacy2mcp#68": "analyzer,enhancement,help wanted,legacy-tech",
-  "OWASP/www-project-top-10-for-large-language-model-applications#855": ""
+  "OWASP/www-project-top-10-for-large-language-model-applications#855": "",
+  "OWASP/legacy2mcp#72": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [],
  "claimable_seen": [
@@ -3219,6 +3220,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T02:30:36.127640+00:00",
- "updated": "2026-12-21T02:30:36.127640+00:00"
+ "last_scan": "2026-12-21T02:45:35.932337+00:00",
+ "updated": "2026-12-21T02:45:35.932337+00:00"
 }
