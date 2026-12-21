@@ -987,6 +987,7 @@
   "OneBusAway/vehicle-positions#1219",
   "OneBusAway/vehicle-positions#1220",
   "OneBusAway/vehicle-positions#1222",
+  "OneBusAway/vehicle-positions#1225",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1689,6 +1690,7 @@
   "learningequality/kolibri#16381",
   "learningequality/kolibri#16382",
   "learningequality/kolibri#16383",
+  "learningequality/kolibri#16385",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3220,6 +3222,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T03:15:29.361935+00:00",
- "updated": "2026-12-21T03:15:29.361935+00:00"
+ "last_scan": "2026-12-21T03:30:41.790323+00:00",
+ "updated": "2026-12-21T03:30:41.790323+00:00"
 }
