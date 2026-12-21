@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-21 17:01 UTC  
+Last run: 2026-12-21 17:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T15:45:33Z: **114** new, **4** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-21T16:01:03Z: **103** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [meshery/meshery.io#3518](https://github.com/meshery/meshery.io/issues/3518) **[beginner]** [Website] : catalog/models/ ships 13.4 MB of unused model JSON (95% of the page), mobile Lighthouse 34
-- [chaoss/community#839](https://github.com/chaoss/community/issues/839) old discourse link still present
+- [ML4SCI/PrediCT#18](https://github.com/ML4SCI/PrediCT/issues/18) image_cleaner.py deletes new scans when their folder looks old, and its cutoff is 9:30 PM, not 5 PM

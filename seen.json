@@ -609,6 +609,7 @@
   "ML4SCI/GENIE#43",
   "ML4SCI/NeuroDyads#7",
   "ML4SCI/PrediCT#17",
+  "ML4SCI/PrediCT#18",
   "ML4SCI/SPINN#3",
   "ML4SCI/SPINN#4",
   "ML4SCI/SPINN#5",
@@ -3344,8 +3345,7 @@
   "OWASP/Nettacker#2037": ""
  },
  "free": [
-  "chaoss/community#839",
-  "meshery/meshery.io#3518"
+  "ML4SCI/PrediCT#18"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3358,6 +3358,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T17:01:03.272172+00:00",
- "updated": "2026-12-21T17:01:03.272172+00:00"
+ "last_scan": "2026-12-21T17:15:30.142638+00:00",
+ "updated": "2026-12-21T17:15:30.142638+00:00"
 }
