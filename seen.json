@@ -2208,6 +2208,7 @@
   "stdlib-js/stdlib#17650",
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/Sugar-activity-on-Demand#32",
+  "sugarlabs/Sugar-activity-on-Demand#35",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
   "sugarlabs/musicblocks#11091",
@@ -3274,10 +3275,7 @@
   "OWASP/Nettacker#2029": "",
   "OWASP/DecodeBox#161": "enhancement"
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1913",
-  "jenkinsci/localization-zh-cn-plugin#224"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3289,6 +3287,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T10:15:46.742454+00:00",
- "updated": "2026-12-21T10:15:46.742454+00:00"
+ "last_scan": "2026-12-21T10:30:56.558695+00:00",
+ "updated": "2026-12-21T10:30:56.558695+00:00"
 }
