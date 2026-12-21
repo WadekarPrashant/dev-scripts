@@ -1326,6 +1326,7 @@
   "chaoss/CollectOSS#651",
   "chaoss/CollectOSS#653",
   "chaoss/community#839",
+  "chaoss/grimoirelab-core#228",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "fossasia/WPFAevent#400",
@@ -2391,6 +2392,7 @@
   "sugarlabs/musicblocks#11461",
   "sugarlabs/musicblocks#11463",
   "sugarlabs/musicblocks#11465",
+  "sugarlabs/musicblocks#11471",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3358,12 +3360,13 @@
   "OWASP/Nest#6250": "bug",
   "OWASP/DecodeBox#168": "bug",
   "OWASP/legacy2mcp#300": "",
-  "OWASP/cve-lite-cli#2338": "enhancement,needs triage"
+  "OWASP/cve-lite-cli#2338": "enhancement,needs triage",
+  "OWASP/cve-lite-cli#2339": "enhancement,needs triage",
+  "OWASP/Nest#6251": "bug"
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8561",
-  "ML4SCI/DeepLense-AI-Scientist#729",
-  "OneBusAway/maglev#2516"
+  "chaoss/grimoirelab-core#228",
+  "sugarlabs/musicblocks#11471"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3376,6 +3379,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T18:00:45.900988+00:00",
- "updated": "2026-12-21T18:00:45.900988+00:00"
+ "last_scan": "2026-12-21T18:15:27.379067+00:00",
+ "updated": "2026-12-21T18:15:27.379067+00:00"
 }
