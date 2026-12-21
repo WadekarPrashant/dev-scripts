@@ -266,6 +266,7 @@
   "AOSSIE-Org/Rein#673",
   "AOSSIE-Org/Rein#678",
   "AOSSIE-Org/Rein#681",
+  "AOSSIE-Org/Rein#682",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -916,6 +917,7 @@
   "OneBusAway/maglev#2508",
   "OneBusAway/maglev#2509",
   "OneBusAway/maglev#2511",
+  "OneBusAway/maglev#2512",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-ios#2520",
@@ -3217,7 +3219,7 @@
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#466"
+  "OneBusAway/maglev#2512"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3230,6 +3232,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T05:15:29.032924+00:00",
- "updated": "2026-12-21T05:15:29.032924+00:00"
+ "last_scan": "2026-12-21T05:30:38.390387+00:00",
+ "updated": "2026-12-21T05:30:38.390387+00:00"
 }
