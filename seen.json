@@ -2131,6 +2131,7 @@
   "openfoodfacts/openfoodfacts-web#1214",
   "openfoodfacts/openfoodfacts-web#1216",
   "openfoodfacts/openfoodfacts-web#1219",
+  "openfoodfacts/openfoodfacts-web#1222",
   "openfoodfacts/products-catalog#11",
   "openfoodfacts/products-catalog#12",
   "openfoodfacts/products-catalog#13",
@@ -2416,6 +2417,7 @@
   "sugarlabs/musicblocks#11474",
   "sugarlabs/musicblocks#11476",
   "sugarlabs/musicblocks#11477",
+  "sugarlabs/musicblocks#11479",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3395,8 +3397,7 @@
   "OWASP/legacy2mcp#69": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [
-  "jenkinsci/coverage-plugin#939",
-  "meshery/meshery.io#3521"
+  "sugarlabs/musicblocks#11479"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3409,6 +3410,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T21:01:00.085173+00:00",
- "updated": "2026-12-21T21:01:00.085173+00:00"
+ "last_scan": "2026-12-21T21:15:29.184043+00:00",
+ "updated": "2026-12-21T21:15:29.184043+00:00"
 }

@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-21 21:01 UTC  
+Last run: 2026-12-21 21:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-21T19:45:29Z: **93** new, **3** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-21T20:01:00Z: **73** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [meshery/meshery.io#3521](https://github.com/meshery/meshery.io/issues/3521) **[beginner]** [Catalog] Add a shortlist and comparison view for designs
-- [jenkinsci/coverage-plugin#939](https://github.com/jenkinsci/coverage-plugin/issues/939) No source files found.
+- [sugarlabs/musicblocks#11479](https://github.com/sugarlabs/musicblocks/issues/11479) [Docs]Grammar errors and an empty RUN LIVE link in the guide's beat graphics section
