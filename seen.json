@@ -578,6 +578,7 @@
   "ML4SCI/DeepLense-AI-Scientist#688",
   "ML4SCI/DeepLense-AI-Scientist#690",
   "ML4SCI/DeepLense-AI-Scientist#691",
+  "ML4SCI/DeepLense-AI-Scientist#699",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1478,6 +1479,7 @@
   "jenkinsci/packaging#754",
   "jenkinsci/pipeline-graph-view-plugin#1622",
   "jenkinsci/pipeline-graph-view-plugin#1625",
+  "jenkinsci/pipeline-graph-view-plugin#1629",
   "jenkinsci/python-tool-plugin#8",
   "jenkinsci/rebuild-plugin#365",
   "jenkinsci/resources-ai-chatbot-plugin#575",
@@ -2287,6 +2289,7 @@
   "sugarlabs/musicblocks#11411",
   "sugarlabs/musicblocks#11412",
   "sugarlabs/musicblocks#11420",
+  "sugarlabs/musicblocks#11422",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3226,7 +3229,11 @@
   "OWASP/Nest#4036": "enhancement",
   "OWASP/legacy2mcp#115": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#699",
+  "jenkinsci/pipeline-graph-view-plugin#1629",
+  "sugarlabs/musicblocks#11422"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3238,6 +3245,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T06:45:27.360521+00:00",
- "updated": "2026-12-21T06:45:27.360521+00:00"
+ "last_scan": "2026-12-21T07:00:49.448019+00:00",
+ "updated": "2026-12-21T07:00:49.448019+00:00"
 }
