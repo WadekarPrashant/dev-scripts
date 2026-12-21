@@ -611,6 +611,7 @@
   "ML4SCI/DeepLense-AI-Scientist#732",
   "ML4SCI/DeepLense-AI-Scientist#734",
   "ML4SCI/DeepLense-AI-Scientist#735",
+  "ML4SCI/DeepLense-AI-Scientist#736",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -1469,6 +1470,7 @@
   "jenkinsci/chucknorris-plugin#358",
   "jenkinsci/claim-plugin#539",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
+  "jenkinsci/configuration-as-code-plugin#3004",
   "jenkinsci/coverage-model#393",
   "jenkinsci/docker-plugin#1396",
   "jenkinsci/docker-workflow-plugin#809",
@@ -3390,8 +3392,7 @@
   "OWASP/legacy2mcp#69": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [
-  "jenkinsci/jenkins#28197",
-  "jenkinsci/swarm-agents-cloud-plugin#46"
+  "ML4SCI/DeepLense-AI-Scientist#736"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3404,6 +3405,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T20:15:30.290094+00:00",
- "updated": "2026-12-21T20:15:30.290094+00:00"
+ "last_scan": "2026-12-21T20:30:40.722230+00:00",
+ "updated": "2026-12-21T20:30:40.722230+00:00"
 }
