@@ -1677,6 +1677,8 @@
   "learningequality/kolibri#16379",
   "learningequality/kolibri#16380",
   "learningequality/kolibri#16381",
+  "learningequality/kolibri#16382",
+  "learningequality/kolibri#16383",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3188,7 +3190,8 @@
   "OWASP/threat-dragon#1947": "enhancement",
   "OWASP/legacy2mcp#279": "",
   "OWASP/legacy2mcp#278": "",
-  "OWASP/legacy2mcp#277": "adapter,enhancement,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#277": "adapter,enhancement,help wanted,legacy-tech",
+  "OWASP/legacy2mcp#64": "analyzer,enhancement,help wanted,legacy-tech"
  },
  "free": [],
  "claimable_seen": [
@@ -3202,6 +3205,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-20T23:45:32.355061+00:00",
- "updated": "2026-12-20T23:45:32.355061+00:00"
+ "last_scan": "2026-12-21T00:01:01.685717+00:00",
+ "updated": "2026-12-21T00:01:01.685717+00:00"
 }
