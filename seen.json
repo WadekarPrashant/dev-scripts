@@ -209,6 +209,7 @@
   "AOSSIE-Org/PictoPy#1912",
   "AOSSIE-Org/PictoPy#1913",
   "AOSSIE-Org/PictoPy#1914",
+  "AOSSIE-Org/PictoPy#1915",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -279,6 +280,7 @@
   "AOSSIE-Org/Rein#683",
   "AOSSIE-Org/Rein#686",
   "AOSSIE-Org/Rein#689",
+  "AOSSIE-Org/Rein#692",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -629,6 +631,9 @@
   "ML4SCI/DeepLense-AI-Scientist#742",
   "ML4SCI/DeepLense-AI-Scientist#743",
   "ML4SCI/DeepLense-AI-Scientist#744",
+  "ML4SCI/DeepLense-AI-Scientist#745",
+  "ML4SCI/DeepLense-AI-Scientist#746",
+  "ML4SCI/DeepLense-AI-Scientist#747",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
   "ML4SCI/EXXA#40",
@@ -3456,9 +3461,13 @@
   "OWASP/cve-lite-cli#2346": "bug,needs triage",
   "OWASP/legacy2mcp#76": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-chapter-new-york-city#25": "",
-  "OWASP/www-chapter-new-york-city#24": ""
+  "OWASP/www-chapter-new-york-city#24": "",
+  "OWASP/Nest#6262": "bug"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1915",
+  "AOSSIE-Org/Rein#692"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3470,6 +3479,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T06:00:48.100000+00:00",
- "updated": "2026-12-22T06:00:48.100000+00:00"
+ "last_scan": "2026-12-22T06:15:27.225452+00:00",
+ "updated": "2026-12-22T06:15:27.225452+00:00"
 }
