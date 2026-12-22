@@ -665,6 +665,7 @@
   "ML4SCI/DeepLense-AI-Scientist#767",
   "ML4SCI/DeepLense-AI-Scientist#770",
   "ML4SCI/DeepLense-AI-Scientist#772",
+  "ML4SCI/DeepLense-AI-Scientist#775",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
   "ML4SCI/GENIE#43",
@@ -3643,7 +3644,8 @@
   "OWASP/AISVS#1293": "",
   "OWASP/Nest#6284": "bug",
   "OWASP/Nest#6283": "bug",
-  "OWASP/owasp-ctf-in-a-box#836": "help wanted,infrastructure,size:S,test"
+  "OWASP/owasp-ctf-in-a-box#836": "help wanted,infrastructure,size:S,test",
+  "OWASP/legacy2mcp#84": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [],
  "claimable_seen": [
@@ -3659,6 +3661,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T16:30:40.407181+00:00",
- "updated": "2026-12-22T16:30:40.407181+00:00"
+ "last_scan": "2026-12-22T16:45:29.810343+00:00",
+ "updated": "2026-12-22T16:45:29.810343+00:00"
 }
