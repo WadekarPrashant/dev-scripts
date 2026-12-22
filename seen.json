@@ -3736,7 +3736,8 @@
   "OWASP/cve-lite-cli#2376": "bug,needs triage",
   "OWASP/cve-lite-cli#2377": "bug,needs triage,parser",
   "OWASP/www-project-modsecurity-core-rule-set#17": "",
-  "OWASP/AISVS#1294": ""
+  "OWASP/AISVS#1294": "",
+  "OWASP/cve-lite-cli#2379": "bug,needs triage,parser"
  },
  "free": [],
  "claimable_seen": [
@@ -3751,6 +3752,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T23:00:52.532295+00:00",
- "updated": "2026-12-22T23:00:52.532295+00:00"
+ "last_scan": "2026-12-22T23:15:30.240481+00:00",
+ "updated": "2026-12-22T23:15:30.240481+00:00"
 }
