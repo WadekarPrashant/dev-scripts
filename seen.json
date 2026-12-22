@@ -1610,6 +1610,7 @@
   "jenkinsci/hashicorp-vault-plugin#442",
   "jenkinsci/helm-charts#1945",
   "jenkinsci/http-request-plugin#371",
+  "jenkinsci/ignore-committer-strategy-plugin#63",
   "jenkinsci/jenkins#28085",
   "jenkinsci/jenkins#28088",
   "jenkinsci/jenkins#28111",
@@ -3629,7 +3630,7 @@
   "OWASP/Nest#6279": ""
  },
  "free": [
-  "JabRef/jabref#18186"
+  "jenkinsci/ignore-committer-strategy-plugin#63"
  ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
@@ -3644,6 +3645,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T15:30:38.123063+00:00",
- "updated": "2026-12-22T15:30:38.123063+00:00"
+ "last_scan": "2026-12-22T15:45:26.690528+00:00",
+ "updated": "2026-12-22T15:45:26.690528+00:00"
 }
