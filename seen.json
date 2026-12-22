@@ -403,6 +403,7 @@
   "CircuitVerse/cv-frontend-vue#1715",
   "CircuitVerse/cv-frontend-vue#1719",
   "CircuitVerse/cv-frontend-vue#1720",
+  "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
@@ -972,6 +973,7 @@
   "OneBusAway/go-gtfs#101",
   "OneBusAway/go-gtfs#104",
   "OneBusAway/go-gtfs#108",
+  "OneBusAway/go-gtfs#113",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1017,6 +1019,8 @@
   "OneBusAway/maglev#2520",
   "OneBusAway/maglev#2530",
   "OneBusAway/maglev#2531",
+  "OneBusAway/maglev#2532",
+  "OneBusAway/maglev#2533",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
@@ -2611,6 +2615,7 @@
   "sugarlabs/musicblocks#11539",
   "sugarlabs/musicblocks#11540",
   "sugarlabs/musicblocks#11545",
+  "sugarlabs/musicblocks#11549",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3650,7 +3655,9 @@
   "OWASP/legacy2mcp#84": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8564"
+  "OneBusAway/go-gtfs#113",
+  "OneBusAway/maglev#2532",
+  "OneBusAway/maglev#2533"
  ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
@@ -3665,6 +3672,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T17:01:08.381717+00:00",
- "updated": "2026-12-22T17:01:08.381717+00:00"
+ "last_scan": "2026-12-22T17:15:29.748572+00:00",
+ "updated": "2026-12-22T17:15:29.748572+00:00"
 }
