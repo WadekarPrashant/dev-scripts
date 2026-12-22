@@ -1006,6 +1006,7 @@
   "OneBusAway/maglev#2519",
   "OneBusAway/maglev#2520",
   "OneBusAway/maglev#2530",
+  "OneBusAway/maglev#2531",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
@@ -2588,6 +2589,7 @@
   "sugarlabs/musicblocks#11524",
   "sugarlabs/musicblocks#11526",
   "sugarlabs/musicblocks#11527",
+  "sugarlabs/musicblocks#11531",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3555,7 +3557,7 @@
   "OWASP/Nest#6250": "bug",
   "OWASP/DecodeBox#168": "bug",
   "OWASP/legacy2mcp#300": "",
-  "OWASP/cve-lite-cli#2338": "enhancement,needs triage",
+  "OWASP/cve-lite-cli#2338": "enhancement,help wanted",
   "OWASP/cve-lite-cli#2339": "enhancement,needs triage",
   "OWASP/Nest#6251": "bug",
   "OWASP/Nest#6255": "bug",
@@ -3613,13 +3615,14 @@
   "OWASP/Nest#6277": "bug",
   "OWASP/cornucopia#3938": "",
   "OWASP/cornucopia#3936": "",
-  "OWASP/cornucopia#3940": ""
+  "OWASP/cornucopia#3940": "",
+  "OWASP/Nettacker#2039": ""
  },
  "free": [
-  "jenkinsci/ansicolor-plugin#448"
+  "OneBusAway/maglev#2531",
+  "sugarlabs/musicblocks#11531"
  ],
  "claimable_seen": [
-  "CircuitVerse/cv-frontend-vue#1719",
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3632,6 +3635,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T14:15:32.342191+00:00",
- "updated": "2026-12-22T14:15:32.342191+00:00"
+ "last_scan": "2026-12-22T14:30:40.119000+00:00",
+ "updated": "2026-12-22T14:30:40.119000+00:00"
 }
