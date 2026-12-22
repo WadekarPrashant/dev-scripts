@@ -612,6 +612,7 @@
   "ML4SCI/DeepLense-AI-Scientist#734",
   "ML4SCI/DeepLense-AI-Scientist#735",
   "ML4SCI/DeepLense-AI-Scientist#736",
+  "ML4SCI/DeepLense-AI-Scientist#737",
   "ML4SCI/DeepLense-AI-Scientist#74",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#76",
@@ -2262,6 +2263,7 @@
   "oppia/oppia-android#6616",
   "oppia/oppia-android#6617",
   "oppia/oppia-android#6625",
+  "orcasound/orcahello#720",
   "orcasound/orcasite#1106",
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
@@ -3408,7 +3410,7 @@
   "OWASP/openshield#448": ""
  },
  "free": [
-  "OneBusAway/go-gtfs#108"
+  "orcasound/orcahello#720"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3421,6 +3423,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-21T23:45:26.658364+00:00",
- "updated": "2026-12-21T23:45:26.658364+00:00"
+ "last_scan": "2026-12-22T00:00:50.432476+00:00",
+ "updated": "2026-12-22T00:00:50.432476+00:00"
 }
