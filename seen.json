@@ -353,6 +353,7 @@
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/taskwarrior-flutter#669",
+  "CCExtractor/taskwarrior-flutter#673",
   "CCExtractor/ultimate_alarm_clock#965",
   "CCExtractor/ultimate_alarm_clock#967",
   "CircuitVerse/CircuitVerse#8498",
@@ -652,6 +653,7 @@
   "ML4SCI/DeepLense-AI-Scientist#76",
   "ML4SCI/DeepLense-AI-Scientist#761",
   "ML4SCI/DeepLense-AI-Scientist#763",
+  "ML4SCI/DeepLense-AI-Scientist#766",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
   "ML4SCI/GENIE#43",
@@ -1043,6 +1045,7 @@
   "OneBusAway/onebusaway-ios#2713",
   "OneBusAway/onebusaway-ios#2719",
   "OneBusAway/onebusaway-ios#2720",
+  "OneBusAway/onebusaway-ios#2730",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2150,6 +2153,7 @@
   "openfoodfacts/openfoodfacts-explorer#2424",
   "openfoodfacts/openfoodfacts-explorer#2434",
   "openfoodfacts/openfoodfacts-explorer#2437",
+  "openfoodfacts/openfoodfacts-explorer#2440",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -3570,9 +3574,13 @@
   "OWASP/Agentic-Evidence#113": "needs-adr,needs-triage,schema",
   "OWASP/cve-lite-cli#2353": "bug,good first issue",
   "OWASP/cve-lite-cli#2352": "bug,good first issue",
-  "OWASP/Nest#6275": "bug"
+  "OWASP/Nest#6275": "bug",
+  "OWASP/Nest#6276": "bug"
  },
- "free": [],
+ "free": [
+  "CCExtractor/taskwarrior-flutter#673",
+  "OneBusAway/onebusaway-ios#2730"
+ ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1719",
   "CircuitVerse/cv-frontend-vue#1720",
@@ -3587,6 +3595,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T12:30:43.601508+00:00",
- "updated": "2026-12-22T12:30:43.601508+00:00"
+ "last_scan": "2026-12-22T12:45:29.551696+00:00",
+ "updated": "2026-12-22T12:45:29.551696+00:00"
 }
