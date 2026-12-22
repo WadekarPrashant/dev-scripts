@@ -998,6 +998,7 @@
   "OneBusAway/go-gtfs#113",
   "OneBusAway/go-gtfs#114",
   "OneBusAway/go-gtfs#118",
+  "OneBusAway/go-gtfs#119",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -2697,6 +2698,8 @@
   "sympy/sympy#31514",
   "tarantool/tarantool#13997",
   "unicode-org/icu4x#8936",
+  "unicode-org/icu4x#9041",
+  "unicode-org/icu4x#9042",
   "zulip/python-zulip-api#963",
   "zulip/python-zulip-api#964",
   "zulip/python-zulip-api#965",
@@ -3726,7 +3729,9 @@
   "OWASP/cve-lite-cli#2376": "bug,needs triage"
  },
  "free": [
-  "AOSSIE-Org/Rein#696"
+  "OneBusAway/go-gtfs#119",
+  "unicode-org/icu4x#9041",
+  "unicode-org/icu4x#9042"
  ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
@@ -3740,6 +3745,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T21:15:50.599121+00:00",
- "updated": "2026-12-22T21:15:50.599121+00:00"
+ "last_scan": "2026-12-22T21:30:41.339445+00:00",
+ "updated": "2026-12-22T21:30:41.339445+00:00"
 }
