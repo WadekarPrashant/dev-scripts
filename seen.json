@@ -2164,6 +2164,7 @@
   "ohcnetwork/care_fe#17699",
   "ohcnetwork/care_fe#17700",
   "ohcnetwork/care_fe#17703",
+  "ohcnetwork/care_fe#17704",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -2308,6 +2309,7 @@
   "openfoodfacts/openfoodfacts-server#15933",
   "openfoodfacts/openfoodfacts-server#15942",
   "openfoodfacts/openfoodfacts-server#15949",
+  "openfoodfacts/openfoodfacts-server#15951",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -3706,14 +3708,10 @@
   "OWASP/cve-lite-cli#2371": "bug,needs triage",
   "OWASP/DecodeBox#175": "enhancement",
   "OWASP/cve-lite-cli#2373": "bug,enhancement,needs triage,performance",
-  "OWASP/cve-lite-cli#2372": "bug,needs triage,performance"
+  "OWASP/cve-lite-cli#2372": "bug,needs triage,performance",
+  "OWASP/Nest#6292": ""
  },
- "free": [
-  "OneBusAway/vehicle-positions#1232",
-  "OneBusAway/vehicle-positions#1233",
-  "OneBusAway/vehicle-positions#1235",
-  "OneBusAway/vehicle-positions#1236"
- ],
+ "free": [],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
@@ -3727,6 +3725,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T19:30:40.206507+00:00",
- "updated": "2026-12-22T19:30:40.206507+00:00"
+ "last_scan": "2026-12-22T19:45:30.429377+00:00",
+ "updated": "2026-12-22T19:45:30.429377+00:00"
 }
