@@ -318,6 +318,7 @@
   "CCExtractor/ccextractor#2582",
   "CCExtractor/ccextractor#2583",
   "CCExtractor/ccextractor#2589",
+  "CCExtractor/ccextractor#2590",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -3421,13 +3422,15 @@
   "OWASP/Nest#6259": "",
   "OWASP/Nest#6260": "",
   "OWASP/Nest#6261": "",
-  "OWASP/Top10#998": ""
+  "OWASP/Top10#998": "",
+  "OWASP/Agentic-Evidence#104": "help wanted",
+  "OWASP/Agentic-Evidence#103": "help wanted",
+  "OWASP/Agentic-Evidence#102": "help wanted,needs-adr",
+  "OWASP/Agentic-Evidence#101": "good first issue,help wanted",
+  "OWASP/Top-10-for-Personal-Agents#17": ""
  },
  "free": [
-  "CCExtractor/sample-platform#1340",
-  "CCExtractor/sample-platform#1341",
-  "CCExtractor/sample-platform#1342",
-  "CCExtractor/sample-platform#1343"
+  "CCExtractor/ccextractor#2590"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3440,6 +3443,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T03:15:29.278470+00:00",
- "updated": "2026-12-22T03:15:29.278470+00:00"
+ "last_scan": "2026-12-22T03:30:39.056949+00:00",
+ "updated": "2026-12-22T03:30:39.056949+00:00"
 }
