@@ -1025,6 +1025,7 @@
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
+  "OneBusAway/otpkit#204",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1922,6 +1923,7 @@
   "meshery/meshery#26203",
   "meshery/meshery#26208",
   "meshery/meshery#26322",
+  "meshery/meshery#26382",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -2459,6 +2461,9 @@
   "sugarlabs/musicblocks#11486",
   "sugarlabs/musicblocks#11488",
   "sugarlabs/musicblocks#11495",
+  "sugarlabs/musicblocks#11500",
+  "sugarlabs/musicblocks#11502",
+  "sugarlabs/musicblocks#11503",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3462,12 +3467,14 @@
   "OWASP/legacy2mcp#76": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/www-chapter-new-york-city#25": "",
   "OWASP/www-chapter-new-york-city#24": "",
-  "OWASP/Nest#6262": "bug"
+  "OWASP/Nest#6262": "bug",
+  "OWASP/DecodeBox#174": "enhancement",
+  "OWASP/cve-lite-cli#2351": "enhancement,needs triage,parser,performance",
+  "OWASP/cve-lite-cli#2350": "enhancement,needs triage,performance",
+  "OWASP/cve-lite-cli#2349": "enhancement,needs triage,performance",
+  "OWASP/cve-lite-cli#2348": "enhancement,needs triage,performance"
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1915",
-  "AOSSIE-Org/Rein#692"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3479,6 +3486,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T06:15:27.225452+00:00",
- "updated": "2026-12-22T06:15:27.225452+00:00"
+ "last_scan": "2026-12-22T06:30:43.882130+00:00",
+ "updated": "2026-12-22T06:30:43.882130+00:00"
 }
