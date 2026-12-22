@@ -5,6 +5,7 @@
   "AOSSIE-Org/BringYourOwnKey#5",
   "AOSSIE-Org/CarbonTracker#51",
   "AOSSIE-Org/CarbonTracker#53",
+  "AOSSIE-Org/CarbonTracker#57",
   "AOSSIE-Org/CarbonTracker-WatchCompanionApp#43",
   "AOSSIE-Org/DebateAI#817",
   "AOSSIE-Org/DebateAI#820",
@@ -3440,7 +3441,9 @@
   "OWASP/Agentic-Evidence#105": "help wanted",
   "OWASP/CheatSheetSeries#3311": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/CarbonTracker#57"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3452,6 +3455,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T04:30:38.018310+00:00",
- "updated": "2026-12-22T04:30:38.018310+00:00"
+ "last_scan": "2026-12-22T04:45:28.024781+00:00",
+ "updated": "2026-12-22T04:45:28.024781+00:00"
 }
