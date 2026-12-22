@@ -360,6 +360,7 @@
   "CCExtractor/sample-platform#1341",
   "CCExtractor/sample-platform#1342",
   "CCExtractor/sample-platform#1343",
+  "CCExtractor/sample-platform#1349",
   "CCExtractor/taskwarrior-flutter#667",
   "CCExtractor/taskwarrior-flutter#668",
   "CCExtractor/taskwarrior-flutter#669",
@@ -2126,6 +2127,7 @@
   "mozilla/ai-dev#7820",
   "mozilla/ai-dev#7821",
   "mozilla/ai-dev#7924",
+  "mozilla/ai-dev#8074",
   "mozilla/sccache#3164",
   "mozilla/sccache#3171",
   "mozilla/sccache#3175",
@@ -3715,9 +3717,12 @@
   "OWASP/DecodeBox#175": "enhancement",
   "OWASP/cve-lite-cli#2373": "enhancement,in-house,performance",
   "OWASP/cve-lite-cli#2372": "bug,in-house,performance",
-  "OWASP/Nest#6292": ""
+  "OWASP/Nest#6292": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#61": ""
  },
- "free": [],
+ "free": [
+  "mozilla/ai-dev#8074"
+ ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
@@ -3730,6 +3735,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T20:30:57.651052+00:00",
- "updated": "2026-12-22T20:30:57.651052+00:00"
+ "last_scan": "2026-12-22T20:43:51.304101+00:00",
+ "updated": "2026-12-22T20:43:51.304101+00:00"
 }
