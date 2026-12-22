@@ -6,6 +6,8 @@
   "AOSSIE-Org/CarbonTracker#51",
   "AOSSIE-Org/CarbonTracker#53",
   "AOSSIE-Org/CarbonTracker#57",
+  "AOSSIE-Org/CarbonTracker#59",
+  "AOSSIE-Org/CarbonTracker#60",
   "AOSSIE-Org/CarbonTracker-WatchCompanionApp#43",
   "AOSSIE-Org/DebateAI#817",
   "AOSSIE-Org/DebateAI#820",
@@ -1252,6 +1254,7 @@
   "apache/camel-k#7059",
   "apache/camel-k#7060",
   "apache/camel-k#7061",
+  "apache/camel-k#7070",
   "apache/datafusion-comet#7789",
   "apache/datafusion-comet#7790",
   "apache/datafusion-comet#7791",
@@ -3449,10 +3452,14 @@
   "OWASP/DecodeBox#173": "enhancement",
   "OWASP/AISVS#1292": "",
   "OWASP/cve-lite-cli#2346": "bug,needs triage",
-  "OWASP/legacy2mcp#76": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#76": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/www-chapter-new-york-city#25": "",
+  "OWASP/www-chapter-new-york-city#24": ""
  },
  "free": [
-  "openfoodfacts/openfoodfacts-explorer#2434"
+  "AOSSIE-Org/CarbonTracker#59",
+  "AOSSIE-Org/CarbonTracker#60",
+  "apache/camel-k#7070"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3465,6 +3472,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T05:30:57.772887+00:00",
- "updated": "2026-12-22T05:30:57.772887+00:00"
+ "last_scan": "2026-12-22T05:45:29.045739+00:00",
+ "updated": "2026-12-22T05:45:29.045739+00:00"
 }
