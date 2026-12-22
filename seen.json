@@ -376,6 +376,7 @@
   "CircuitVerse/CircuitVerse#8553",
   "CircuitVerse/CircuitVerse#8554",
   "CircuitVerse/CircuitVerse#8561",
+  "CircuitVerse/CircuitVerse#8564",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -666,6 +667,7 @@
   "ML4SCI/DeepLense-AI-Scientist#770",
   "ML4SCI/DeepLense-AI-Scientist#772",
   "ML4SCI/DeepLense-AI-Scientist#775",
+  "ML4SCI/DeepLense-AI-Scientist#776",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
   "ML4SCI/GENIE#43",
@@ -3647,7 +3649,9 @@
   "OWASP/owasp-ctf-in-a-box#836": "help wanted,infrastructure,size:S,test",
   "OWASP/legacy2mcp#84": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [],
+ "free": [
+  "CircuitVerse/CircuitVerse#8564"
+ ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
@@ -3661,6 +3665,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T16:45:29.810343+00:00",
- "updated": "2026-12-22T16:45:29.810343+00:00"
+ "last_scan": "2026-12-22T17:01:08.381717+00:00",
+ "updated": "2026-12-22T17:01:08.381717+00:00"
 }
