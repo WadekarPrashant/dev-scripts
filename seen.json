@@ -214,6 +214,7 @@
   "AOSSIE-Org/PictoPy#1915",
   "AOSSIE-Org/PictoPy#1917",
   "AOSSIE-Org/PictoPy#1920",
+  "AOSSIE-Org/PictoPy#1921",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -2361,6 +2362,7 @@
   "openfoodfacts/smooth-app#8236",
   "openfoodfacts/smooth-app#8237",
   "openfoodfacts/smooth-app#8238",
+  "openfoodfacts/smooth-app#8243",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -2594,6 +2596,7 @@
   "sugarlabs/musicblocks#11527",
   "sugarlabs/musicblocks#11531",
   "sugarlabs/musicblocks#11532",
+  "sugarlabs/musicblocks#11534",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3623,7 +3626,8 @@
   "OWASP/Nettacker#2039": ""
  },
  "free": [
-  "ML4SCI/DeepLense#315"
+  "openfoodfacts/smooth-app#8243",
+  "sugarlabs/musicblocks#11534"
  ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
@@ -3638,6 +3642,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T15:00:49.933374+00:00",
- "updated": "2026-12-22T15:00:49.933374+00:00"
+ "last_scan": "2026-12-22T15:15:28.487519+00:00",
+ "updated": "2026-12-22T15:15:28.487519+00:00"
 }
