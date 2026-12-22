@@ -2429,6 +2429,7 @@
   "sugarlabs/musicblocks#11477",
   "sugarlabs/musicblocks#11479",
   "sugarlabs/musicblocks#11485",
+  "sugarlabs/musicblocks#11486",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3413,7 +3414,8 @@
   "OWASP/openshield#448": "",
   "OWASP/Nest#6259": "",
   "OWASP/Nest#6260": "",
-  "OWASP/Nest#6261": ""
+  "OWASP/Nest#6261": "",
+  "OWASP/Top10#998": ""
  },
  "free": [],
  "claimable_seen": [
@@ -3427,6 +3429,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T02:00:47.964309+00:00",
- "updated": "2026-12-22T02:00:47.964309+00:00"
+ "last_scan": "2026-12-22T02:15:27.248893+00:00",
+ "updated": "2026-12-22T02:15:27.248893+00:00"
 }
