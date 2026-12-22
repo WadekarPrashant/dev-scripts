@@ -1,29 +1,27 @@
 # GSoC watcher
 
-Last run: 2026-12-22 08:45 UTC  
+Last run: 2026-12-22 09:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-22T07:30:39Z: **136** new, **21** passed the noise/interest filter, **20** genuinely free.
+Scanned issues opened since 2026-12-22T07:45:29Z: **155** new, **19** passed the noise/interest filter, **18** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/label-linked-jobs-plugin#76](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/76) **[beginner]** Triggered jobs referenced by relative name inside a folder are missed
-- [jenkinsci/label-linked-jobs-plugin#78](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/78) **[beginner]** REST API returns triggered jobs as empty objects
-- [jenkinsci/label-linked-jobs-plugin#79](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/79) **[beginner]** Agent Linked Jobs page has no page title
-- [jenkinsci/label-linked-jobs-plugin#80](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/80) **[beginner]** Condensed lists do not show which folder a job is in
-- [jenkinsci/label-linked-jobs-plugin#81](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/81) **[beginner]** Condensed job lists on the label Linked Jobs page are unstyled
-- [jenkinsci/label-linked-jobs-plugin#82](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/82) **[beginner]** Job with several Label parameters sharing a default is counted more than once
-- [jenkinsci/label-linked-jobs-plugin#83](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/83) **[beginner]** NullPointerException on the agent Linked Jobs page when the agent was just deleted
-- [jenkinsci/label-linked-jobs-plugin#84](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/84) **[beginner]** Labels with a macro after a literal $ are treated as real labels
-- [jenkinsci/label-linked-jobs-plugin#85](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/85) **[beginner]** README links to a LICENSE file that does not exist
-- [jenkinsci/label-linked-jobs-plugin#90](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/90) **[beginner]** Hide configure links from users who cannot use them
-- [jenkinsci/label-linked-jobs-plugin#91](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/91) **[beginner]** Replace deprecated Jenkins API calls
-- [jenkinsci/label-linked-jobs-plugin#72](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/72) Predefined parameters with a malformed \u escape break the dashboard and API
-- [jenkinsci/label-linked-jobs-plugin#73](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/73) Built-in node with 0 executors is treated as able to run jobs
-- [jenkinsci/label-linked-jobs-plugin#74](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/74) Jobs that a cloud can also run are reported as single-agent
-- [jenkinsci/label-linked-jobs-plugin#75](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/75) Label-less jobs are reported as orphaned when a cloud accepts them
-- [jenkinsci/label-linked-jobs-plugin#77](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/77) Triggers in post-build actions and matrix jobs are ignored
-- [jenkinsci/label-linked-jobs-plugin#86](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/86) Add tests for the Labels Dashboard calculations and REST API
-- [jenkinsci/label-linked-jobs-plugin#87](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/87) Reduce repeated job and agent scans on the Labels Dashboard
-- [jenkinsci/label-linked-jobs-plugin#88](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/88) Include matrix label axes
-- [jenkinsci/label-linked-jobs-plugin#89](https://github.com/jenkinsci/label-linked-jobs-plugin/issues/89) Support the Node parameter of the NodeLabel Parameter plugin
+- [jenkinsci/artifactdeployer-plugin#201](https://github.com/jenkinsci/artifactdeployer-plugin/issues/201) **[beginner]** Download links serve the wrong file when a build uses both the build step and the post-build action
+- [jenkinsci/artifactdeployer-plugin#205](https://github.com/jenkinsci/artifactdeployer-plugin/issues/205) **[beginner]** Missing workspace is not handled when the agent disconnects before deployment
+- [jenkinsci/artifactdeployer-plugin#207](https://github.com/jenkinsci/artifactdeployer-plugin/issues/207) **[beginner]** Invalid download links return a blank page or a server error
+- [jenkinsci/artifactdeployer-plugin#209](https://github.com/jenkinsci/artifactdeployer-plugin/issues/209) **[beginner]** Special characters in file names are double-escaped and spaces around the remote path are not trimmed
+- [jenkinsci/artifactdeployer-plugin#213](https://github.com/jenkinsci/artifactdeployer-plugin/issues/213) **[beginner]** Move hard-coded text to properties files
+- [jenkinsci/artifactdeployer-plugin#199](https://github.com/jenkinsci/artifactdeployer-plugin/issues/199) Deleting an old build deletes files deployed by a newer build
+- [jenkinsci/artifactdeployer-plugin#200](https://github.com/jenkinsci/artifactdeployer-plugin/issues/200) Clean-up empties the remote directory before the deployment is checked
+- [CircuitVerse/cv-frontend-vue#1719](https://github.com/CircuitVerse/cv-frontend-vue/issues/1719) 🐞 Bug: Invalid clock time values are accepted in the v0/v1 simulator
+- [jenkinsci/artifactdeployer-plugin#202](https://github.com/jenkinsci/artifactdeployer-plugin/issues/202) Using the same deployment step twice in a build loses the first record
+- [jenkinsci/artifactdeployer-plugin#203](https://github.com/jenkinsci/artifactdeployer-plugin/issues/203) Remote artifacts are silently kept when the agent no longer exists
+- [jenkinsci/artifactdeployer-plugin#204](https://github.com/jenkinsci/artifactdeployer-plugin/issues/204) Flatten silently overwrites files with the same name
+- [jenkinsci/artifactdeployer-plugin#206](https://github.com/jenkinsci/artifactdeployer-plugin/issues/206) Form validation still ignores the Basedir field
+- [jenkinsci/artifactdeployer-plugin#208](https://github.com/jenkinsci/artifactdeployer-plugin/issues/208) Job page links to deployed artifacts are wrong before the first success and on matrix jobs
+- [jenkinsci/artifactdeployer-plugin#210](https://github.com/jenkinsci/artifactdeployer-plugin/issues/210) Share the deployment code between the build step and the post-build action
+- [jenkinsci/artifactdeployer-plugin#211](https://github.com/jenkinsci/artifactdeployer-plugin/issues/211) Refuse dangerous clean-up targets
+- [jenkinsci/artifactdeployer-plugin#212](https://github.com/jenkinsci/artifactdeployer-plugin/issues/212) Improve the Deployed Artifacts page
+- [jenkinsci/artifactdeployer-plugin#214](https://github.com/jenkinsci/artifactdeployer-plugin/issues/214) Remove unused legacy code from ArtifactDeployerEntry
+- [CircuitVerse/cv-frontend-vue#1720](https://github.com/CircuitVerse/cv-frontend-vue/issues/1720) 🐞 Bug: Copying circuit elements clears redo history in the v0/v1 simulator
