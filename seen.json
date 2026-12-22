@@ -211,6 +211,7 @@
   "AOSSIE-Org/PictoPy#1914",
   "AOSSIE-Org/PictoPy#1915",
   "AOSSIE-Org/PictoPy#1917",
+  "AOSSIE-Org/PictoPy#1920",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -645,6 +646,7 @@
   "ML4SCI/DeepLense-AI-Scientist#753",
   "ML4SCI/DeepLense-AI-Scientist#754",
   "ML4SCI/DeepLense-AI-Scientist#758",
+  "ML4SCI/DeepLense-AI-Scientist#759",
   "ML4SCI/DeepLense-AI-Scientist#76",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
@@ -1102,6 +1104,7 @@
   "OneBusAway/wayfinder#871",
   "OneBusAway/wayfinder#872",
   "OneBusAway/wayfinder#873",
+  "OneBusAway/wayfinder#879",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -3551,8 +3554,7 @@
   "OWASP/Nest#4401": "enhancement,question"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44717",
-  "sugarlabs/musicblocks#11513"
+  "AOSSIE-Org/PictoPy#1920"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3565,6 +3567,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-22T10:00:50.335490+00:00",
- "updated": "2026-12-22T10:00:50.335490+00:00"
+ "last_scan": "2026-12-22T10:15:29.599055+00:00",
+ "updated": "2026-12-22T10:15:29.599055+00:00"
 }
