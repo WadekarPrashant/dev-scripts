@@ -3834,7 +3834,7 @@
   "OWASP/cve-lite-cli#2377": "bug,needs triage,parser",
   "OWASP/www-project-modsecurity-core-rule-set#17": "",
   "OWASP/AISVS#1294": "",
-  "OWASP/cve-lite-cli#2379": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2379": "bug,help wanted,parser",
   "OWASP/Top-10-for-Personal-Agents#19": "",
   "OWASP/Top-10-for-Personal-Agents#18": "",
   "OWASP/OpenCRE#1298": "",
@@ -3845,14 +3845,14 @@
   "OWASP/cve-lite-cli#2382": "ci,enhancement,help wanted",
   "OWASP/owasp.github.io#419": "",
   "OWASP/DecodeBox#177": "bug",
-  "OWASP/cve-lite-cli#2385": "bug,needs triage",
+  "OWASP/cve-lite-cli#2385": "bug,help wanted",
   "OWASP/mastg#4053": "",
   "OWASP/Nest#6304": "",
   "OWASP/wrongsecrets#2845": "",
-  "OWASP/cve-lite-cli#2386": "bug,needs triage,performance",
+  "OWASP/cve-lite-cli#2386": "bug,help wanted,performance",
   "OWASP/Agentic-Evidence#117": "needs-triage,research",
   "OWASP/Nest#6310": "",
-  "OWASP/cve-lite-cli#2387": "bug,needs triage",
+  "OWASP/cve-lite-cli#2387": "bug,help wanted",
   "OWASP/Nest#6311": "",
   "OWASP/Nest#6313": "bug",
   "OWASP/Nest#6315": "bug",
@@ -3862,7 +3862,9 @@
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/cve-lite-cli#2379",
+  "OWASP/cve-lite-cli#2385"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3870,6 +3872,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T09:30:39.895476+00:00",
- "updated": "2026-12-23T09:30:39.895476+00:00"
+ "last_scan": "2026-12-23T09:45:28.809336+00:00",
+ "updated": "2026-12-23T09:45:28.809336+00:00"
 }
