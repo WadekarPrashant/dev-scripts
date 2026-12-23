@@ -1064,6 +1064,9 @@
   "OneBusAway/maglev#2539",
   "OneBusAway/maglev#2541",
   "OneBusAway/maglev#2545",
+  "OneBusAway/maglev#2550",
+  "OneBusAway/maglev#2551",
+  "OneBusAway/maglev#2552",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
@@ -1172,6 +1175,8 @@
   "OneBusAway/vehicle-positions#1255",
   "OneBusAway/vehicle-positions#1257",
   "OneBusAway/vehicle-positions#1258",
+  "OneBusAway/vehicle-positions#1260",
+  "OneBusAway/vehicle-positions#1261",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1202,6 +1207,7 @@
   "OneBusAway/wayfinder#873",
   "OneBusAway/wayfinder#879",
   "OneBusAway/wayfinder#881",
+  "OneBusAway/wayfinder#883",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -1389,6 +1395,7 @@
   "apache/camel-k#7060",
   "apache/camel-k#7061",
   "apache/camel-k#7070",
+  "apache/camel-k#7073",
   "apache/datafusion-comet#7789",
   "apache/datafusion-comet#7790",
   "apache/datafusion-comet#7791",
@@ -1783,6 +1790,11 @@
   "jenkinsci/resources-ai-chatbot-plugin#608",
   "jenkinsci/resources-ai-chatbot-plugin#609",
   "jenkinsci/resources-ai-chatbot-plugin#610",
+  "jenkinsci/resources-ai-chatbot-plugin#611",
+  "jenkinsci/resources-ai-chatbot-plugin#612",
+  "jenkinsci/resources-ai-chatbot-plugin#613",
+  "jenkinsci/resources-ai-chatbot-plugin#614",
+  "jenkinsci/resources-ai-chatbot-plugin#615",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -3819,7 +3831,19 @@
   "OWASP/wrongsecrets#2845": "",
   "OWASP/cve-lite-cli#2386": "bug,needs triage,performance"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2550",
+  "OneBusAway/maglev#2551",
+  "OneBusAway/maglev#2552",
+  "OneBusAway/vehicle-positions#1260",
+  "OneBusAway/vehicle-positions#1261",
+  "apache/camel-k#7073",
+  "jenkinsci/resources-ai-chatbot-plugin#611",
+  "jenkinsci/resources-ai-chatbot-plugin#612",
+  "jenkinsci/resources-ai-chatbot-plugin#613",
+  "jenkinsci/resources-ai-chatbot-plugin#614",
+  "jenkinsci/resources-ai-chatbot-plugin#615"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3831,6 +3855,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T07:15:28.858487+00:00",
- "updated": "2026-12-23T07:15:28.858487+00:00"
+ "last_scan": "2026-12-23T07:30:38.229472+00:00",
+ "updated": "2026-12-23T07:30:38.229472+00:00"
 }
