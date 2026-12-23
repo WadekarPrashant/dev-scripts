@@ -2981,6 +2981,7 @@
   "zulip/zulip#41131",
   "zulip/zulip#41141",
   "zulip/zulip#41142",
+  "zulip/zulip#41143",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-flutter#2553",
@@ -4042,12 +4043,11 @@
   "OWASP/cve-lite-cli#2416": "bug,needs triage",
   "OWASP/cve-lite-cli#2417": "bug,needs triage",
   "OWASP/cve-lite-cli#2418": "bug,needs triage",
-  "OWASP/cve-lite-cli#2419": "bug,needs triage"
+  "OWASP/cve-lite-cli#2419": "bug,needs triage",
+  "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#856",
-  "OneBusAway/watchdog#687",
-  "zulip/zulip#41142"
+  "zulip/zulip#41143"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4060,6 +4060,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T23:00:49.911677+00:00",
- "updated": "2026-12-23T23:00:49.911677+00:00"
+ "last_scan": "2026-12-23T23:15:31.900374+00:00",
+ "updated": "2026-12-23T23:15:31.900374+00:00"
 }
