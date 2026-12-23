@@ -4020,12 +4020,10 @@
   "OWASP/Nettacker#2045": "",
   "OWASP/legacy2mcp#116": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#6332": "bug",
-  "OWASP/Nettacker#2046": ""
+  "OWASP/Nettacker#2046": "",
+  "OWASP/owasp-ctf-in-a-box#979": "area:web,bug,size:S"
  },
- "free": [
-  "jenkinsci/jmh-report-plugin#18",
-  "openfoodfacts/openfoodfacts-server#15971"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4037,6 +4035,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T20:45:40.852000+00:00",
- "updated": "2026-12-23T20:45:40.852000+00:00"
+ "last_scan": "2026-12-23T21:00:50.277564+00:00",
+ "updated": "2026-12-23T21:00:50.277564+00:00"
 }
