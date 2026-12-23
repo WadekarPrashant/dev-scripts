@@ -394,6 +394,7 @@
   "CircuitVerse/CircuitVerse#8554",
   "CircuitVerse/CircuitVerse#8561",
   "CircuitVerse/CircuitVerse#8564",
+  "CircuitVerse/CircuitVerse#8568",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -2029,6 +2030,7 @@
   "learningequality/kolibri#16443",
   "learningequality/kolibri#16447",
   "learningequality/kolibri#16448",
+  "learningequality/kolibri#16449",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2293,6 +2295,7 @@
   "openfoodfacts/open-prices-frontend#2663",
   "openfoodfacts/open-prices-frontend#2669",
   "openfoodfacts/open-prices-frontend#2683",
+  "openfoodfacts/open-prices-frontend#2704",
   "openfoodfacts/openfoodfacts-auth#480",
   "openfoodfacts/openfoodfacts-dart#1331",
   "openfoodfacts/openfoodfacts-dart#1332",
@@ -2765,6 +2768,7 @@
   "sugarlabs/musicblocks#11574",
   "sugarlabs/musicblocks#11579",
   "sugarlabs/musicblocks#11583",
+  "sugarlabs/musicblocks#11585",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3846,7 +3850,8 @@
   "OWASP/Nest#6313": "bug"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44783"
+  "openfoodfacts/open-prices-frontend#2704",
+  "sugarlabs/musicblocks#11585"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3859,6 +3864,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T08:30:41.721435+00:00",
- "updated": "2026-12-23T08:30:41.721435+00:00"
+ "last_scan": "2026-12-23T08:45:50.817494+00:00",
+ "updated": "2026-12-23T08:45:50.817494+00:00"
 }
