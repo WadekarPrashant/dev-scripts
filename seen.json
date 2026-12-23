@@ -77,6 +77,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#343",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#348",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#349",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#351",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -2845,6 +2846,7 @@
   "sugarlabs/musicblocks#11614",
   "sugarlabs/musicblocks#11615",
   "sugarlabs/musicblocks#11616",
+  "sugarlabs/musicblocks#11620",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3956,10 +3958,18 @@
   "OWASP/Nest#6328": "enhancement",
   "OWASP/cve-lite-cli#2402": "bug,needs triage",
   "OWASP/cve-lite-cli#2401": "bug,needs triage,parser",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#67": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#67": "",
+  "OWASP/CheatSheetSeries#3329": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/Nest#4844": "enhancement",
+  "OWASP/Nest#4040": "enhancement",
+  "OWASP/Nest#3970": "enhancement",
+  "OWASP/Nest#3683": "bug,enhancement",
+  "OWASP/Nest#3575": "bug",
+  "OWASP/Nest#3374": "bug,enhancement",
+  "OWASP/Nest#2987": "bug,enhancement,question"
  },
  "free": [
-  "chaoss/8Knot#1304"
+  "sugarlabs/musicblocks#11620"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3972,6 +3982,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T17:31:02.583296+00:00",
- "updated": "2026-12-23T17:31:02.583296+00:00"
+ "last_scan": "2026-12-23T17:45:51.101812+00:00",
+ "updated": "2026-12-23T17:45:51.101812+00:00"
 }
