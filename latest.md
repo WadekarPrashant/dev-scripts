@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-23 09:45 UTC  
+Last run: 2026-12-23 10:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T08:30:39Z: **124** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-23T08:45:28Z: **98** new, **1** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [sugarlabs/speak-ai#156](https://github.com/sugarlabs/speak-ai/issues/156) Add Urdu (ur) support
