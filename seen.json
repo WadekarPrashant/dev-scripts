@@ -425,6 +425,7 @@
   "CircuitVerse/cv-frontend-vue#1720",
   "CircuitVerse/cv-frontend-vue#1723",
   "CircuitVerse/cv-frontend-vue#1725",
+  "CircuitVerse/cv-frontend-vue#1728",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
@@ -2054,6 +2055,7 @@
   "learningequality/kolibri#16450",
   "learningequality/kolibri#16452",
   "learningequality/kolibri#16454",
+  "learningequality/kolibri#16455",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3897,9 +3899,13 @@
   "OWASP/Nest#6320": "bug",
   "OWASP/DecodeBox#182": "",
   "OWASP/cve-lite-cli#2393": "bug",
-  "OWASP/Nest#6322": "bug"
+  "OWASP/Nest#6322": "bug",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#63": "",
+  "OWASP/threat-dragon#1128": "AntV/X6,Usability UX & Accessibility,bug,help wanted,priority"
  },
- "free": [],
+ "free": [
+  "CircuitVerse/cv-frontend-vue#1728"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3911,6 +3917,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T13:15:34.451293+00:00",
- "updated": "2026-12-23T13:15:34.451293+00:00"
+ "last_scan": "2026-12-23T13:30:52.110237+00:00",
+ "updated": "2026-12-23T13:30:52.110237+00:00"
 }
