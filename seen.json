@@ -75,6 +75,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#339",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#341",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#343",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#348",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -723,6 +724,7 @@
   "ML4SCI/DeepLense-AI-Scientist#829",
   "ML4SCI/DeepLense-AI-Scientist#830",
   "ML4SCI/DeepLense-AI-Scientist#831",
+  "ML4SCI/DeepLense-AI-Scientist#837",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -2837,6 +2839,7 @@
   "sugarlabs/musicblocks#11607",
   "sugarlabs/musicblocks#11610",
   "sugarlabs/musicblocks#11614",
+  "sugarlabs/musicblocks#11615",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3941,9 +3944,13 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#66": "",
   "OWASP/CheatSheetSeries#3326": "",
   "OWASP/Agentic-Evidence#120": "needs-triage,scenario",
-  "OWASP/CheatSheetSeries#3327": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3327": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/cve-lite-cli#2399": "bug,needs triage",
+  "OWASP/cornucopia#3950": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#348"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3955,6 +3962,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T16:45:44.226617+00:00",
- "updated": "2026-12-23T16:45:44.226617+00:00"
+ "last_scan": "2026-12-23T17:00:54.427586+00:00",
+ "updated": "2026-12-23T17:00:54.427586+00:00"
 }
