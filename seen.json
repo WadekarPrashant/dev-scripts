@@ -74,6 +74,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#338",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#339",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#341",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#343",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -1209,6 +1210,7 @@
   "OneBusAway/wayfinder#879",
   "OneBusAway/wayfinder#881",
   "OneBusAway/wayfinder#883",
+  "OneBusAway/wayfinder#884",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -2023,6 +2025,8 @@
   "learningequality/kolibri#16436",
   "learningequality/kolibri#16442",
   "learningequality/kolibri#16443",
+  "learningequality/kolibri#16447",
+  "learningequality/kolibri#16448",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3838,7 +3842,9 @@
   "OWASP/cve-lite-cli#2387": "bug,needs triage",
   "OWASP/Nest#6311": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#343"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3850,6 +3856,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T08:00:50.969066+00:00",
- "updated": "2026-12-23T08:00:50.969066+00:00"
+ "last_scan": "2026-12-23T08:15:27.456972+00:00",
+ "updated": "2026-12-23T08:15:27.456972+00:00"
 }
