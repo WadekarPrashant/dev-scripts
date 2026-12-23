@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-23 13:30 UTC  
+Last run: 2026-12-23 13:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T12:15:34Z: **114** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T12:30:52Z: **106** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [CircuitVerse/cv-frontend-vue#1728](https://github.com/CircuitVerse/cv-frontend-vue/issues/1728) 🐞 Bug: Long circuit names are truncated in tabs with no hover tooltip
+- [RocketChat/Rocket.Chat.Houston#24](https://github.com/RocketChat/Rocket.Chat.Houston/issues/24) Browser sign-in fails on the December security releases; add proxy and push presets
