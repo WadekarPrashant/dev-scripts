@@ -223,6 +223,7 @@
   "AOSSIE-Org/PictoPy#1923",
   "AOSSIE-Org/PictoPy#1924",
   "AOSSIE-Org/PictoPy#1925",
+  "AOSSIE-Org/PictoPy#1926",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -2011,6 +2012,7 @@
   "learningequality/studio#6547",
   "learningequality/studio#6550",
   "learningequality/studio#6551",
+  "learningequality/studio#6552",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -3762,6 +3764,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T00:30:40.063685+00:00",
- "updated": "2026-12-23T00:30:40.063685+00:00"
+ "last_scan": "2026-12-23T00:45:29.402552+00:00",
+ "updated": "2026-12-23T00:45:29.402552+00:00"
 }
