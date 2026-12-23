@@ -1105,6 +1105,8 @@
   "OneBusAway/onebusaway-ios#2739",
   "OneBusAway/onebusaway-ios#2748",
   "OneBusAway/onebusaway-ios#2750",
+  "OneBusAway/onebusaway-ios#2752",
+  "OneBusAway/onebusaway-ios#2754",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1148,6 +1150,11 @@
   "OneBusAway/vehicle-positions#1234",
   "OneBusAway/vehicle-positions#1235",
   "OneBusAway/vehicle-positions#1236",
+  "OneBusAway/vehicle-positions#1241",
+  "OneBusAway/vehicle-positions#1242",
+  "OneBusAway/vehicle-positions#1243",
+  "OneBusAway/vehicle-positions#1244",
+  "OneBusAway/vehicle-positions#1245",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2299,6 +2306,7 @@
   "openfoodfacts/openfoodfacts-python#607",
   "openfoodfacts/openfoodfacts-python#608",
   "openfoodfacts/openfoodfacts-python#609",
+  "openfoodfacts/openfoodfacts-python#610",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3757,14 +3765,20 @@
   "OWASP/CheatSheetSeries#3318": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nettacker#2041": "",
   "OWASP/CheatSheetSeries#3319": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/Nest#6301": "bug"
+  "OWASP/Nest#6301": "bug",
+  "OWASP/cve-lite-cli#2382": "ci,enhancement,help wanted"
  },
- "free": [],
+ "free": [
+  "OneBusAway/vehicle-positions#1243",
+  "OneBusAway/vehicle-positions#1244",
+  "OneBusAway/vehicle-positions#1245"
+ ],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463"
+  "OWASP/cve-lite-cli#1463",
+  "OWASP/cve-lite-cli#2382"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3772,6 +3786,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T02:00:45.688897+00:00",
- "updated": "2026-12-23T02:00:45.688897+00:00"
+ "last_scan": "2026-12-23T02:15:29.677372+00:00",
+ "updated": "2026-12-23T02:15:29.677372+00:00"
 }
