@@ -728,6 +728,7 @@
   "ML4SCI/DeepLense-AI-Scientist#831",
   "ML4SCI/DeepLense-AI-Scientist#837",
   "ML4SCI/DeepLense-AI-Scientist#838",
+  "ML4SCI/DeepLense-AI-Scientist#842",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -3973,15 +3974,10 @@
   "OWASP/Nest#3683": "bug,enhancement",
   "OWASP/Nest#3575": "bug",
   "OWASP/Nest#3374": "bug,enhancement",
-  "OWASP/Nest#2987": "bug,enhancement,question"
+  "OWASP/Nest#2987": "bug,enhancement,question",
+  "OWASP/CheatSheetSeries#3330": ""
  },
- "free": [
-  "OpenMS/OpenMS-benchmarking#90",
-  "OpenMS/OpenMS-benchmarking#91",
-  "OpenMS/OpenMS-benchmarking#92",
-  "OpenMS/OpenMS-benchmarking#93",
-  "openfoodfacts/openfoodfacts-server#15967"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3993,6 +3989,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T18:00:53.359558+00:00",
- "updated": "2026-12-23T18:00:53.359558+00:00"
+ "last_scan": "2026-12-23T18:15:31.132278+00:00",
+ "updated": "2026-12-23T18:15:31.132278+00:00"
 }
