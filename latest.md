@@ -1,11 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-23 11:45 UTC  
+Last run: 2026-12-23 12:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T10:30:48Z: **118** new, **3** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-23T10:45:27Z: **121** new, **2** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/data-imports#54](https://github.com/openfoodfacts/data-imports/issues/54) [Import Proposal]
-- [OneBusAway/onebusaway-ios#2768](https://github.com/OneBusAway/onebusaway-ios/issues/2768) Watch vehicle status: loop-route lap selection with partial stop distances
+- [OneBusAway/otpkit#209](https://github.com/OneBusAway/otpkit/issues/209) Live trip times follow-ups from #207
+- [OneBusAway/vehicle-positions#1269](https://github.com/OneBusAway/vehicle-positions/issues/1269) android: tidy up after the session-flow retry fix (#1262)
