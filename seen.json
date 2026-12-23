@@ -1186,6 +1186,7 @@
   "OneBusAway/vehicle-positions#1260",
   "OneBusAway/vehicle-positions#1261",
   "OneBusAway/vehicle-positions#1265",
+  "OneBusAway/vehicle-positions#1266",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1671,6 +1672,7 @@
   "jenkinsci/chucknorris-plugin#356",
   "jenkinsci/chucknorris-plugin#357",
   "jenkinsci/chucknorris-plugin#358",
+  "jenkinsci/chucknorris-plugin#362",
   "jenkinsci/claim-plugin#539",
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
   "jenkinsci/config-file-provider-plugin#615",
@@ -2214,6 +2216,7 @@
   "meshery/meshery.io#3532",
   "meshery/meshery.io#3534",
   "meshery/meshery.io#3536",
+  "meshery/meshery.io#3541",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -2782,6 +2785,7 @@
   "sugarlabs/musicblocks#11593",
   "sugarlabs/musicblocks#11594",
   "sugarlabs/musicblocks#11597",
+  "sugarlabs/musicblocks#11598",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3866,7 +3870,11 @@
   "OWASP/Nest#6314": "bug",
   "OWASP/Nest#6316": "bug"
  },
- "free": [],
+ "free": [
+  "OneBusAway/vehicle-positions#1266",
+  "jenkinsci/chucknorris-plugin#362",
+  "meshery/meshery.io#3541"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3880,6 +3888,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T10:15:29.529885+00:00",
- "updated": "2026-12-23T10:15:29.529885+00:00"
+ "last_scan": "2026-12-23T10:30:42.722640+00:00",
+ "updated": "2026-12-23T10:30:42.722640+00:00"
 }
