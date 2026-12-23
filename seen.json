@@ -1806,6 +1806,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#613",
   "jenkinsci/resources-ai-chatbot-plugin#614",
   "jenkinsci/resources-ai-chatbot-plugin#615",
+  "jenkinsci/resources-ai-chatbot-plugin#616",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2035,6 +2036,7 @@
   "learningequality/kolibri#16447",
   "learningequality/kolibri#16448",
   "learningequality/kolibri#16449",
+  "learningequality/kolibri#16450",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3851,11 +3853,11 @@
   "OWASP/Nest#6310": "",
   "OWASP/cve-lite-cli#2387": "bug,needs triage",
   "OWASP/Nest#6311": "",
-  "OWASP/Nest#6313": "bug"
+  "OWASP/Nest#6313": "bug",
+  "OWASP/Nest#6315": "bug",
+  "OWASP/Nest#6314": "bug"
  },
- "free": [
-  "OneBusAway/vehicle-positions#1265"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3867,6 +3869,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T09:00:50.409133+00:00",
- "updated": "2026-12-23T09:00:50.409133+00:00"
+ "last_scan": "2026-12-23T09:15:49.031895+00:00",
+ "updated": "2026-12-23T09:15:49.031895+00:00"
 }
