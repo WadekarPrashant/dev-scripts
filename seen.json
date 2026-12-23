@@ -4009,11 +4009,10 @@
   "OWASP/wstg#1909": "",
   "OWASP/cve-lite-cli#2413": "bug,needs triage",
   "OWASP/Nest#6331": "",
-  "OWASP/cve-lite-cli#2415": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2415": "bug,needs triage,parser",
+  "OWASP/Nettacker#2044": ""
  },
- "free": [
-  "OneBusAway/vehicle-positions#1274"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4025,6 +4024,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T19:45:29.054276+00:00",
- "updated": "2026-12-23T19:45:29.054276+00:00"
+ "last_scan": "2026-12-23T20:00:48.809604+00:00",
+ "updated": "2026-12-23T20:00:48.809604+00:00"
 }
