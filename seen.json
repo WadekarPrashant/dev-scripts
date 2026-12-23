@@ -1112,6 +1112,7 @@
   "OneBusAway/maglev#2552",
   "OneBusAway/maglev#2559",
   "OneBusAway/maglev-validator#51",
+  "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
   "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli#8",
@@ -4021,7 +4022,9 @@
   "OWASP/legacy2mcp#116": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/Nest#6332": "bug",
   "OWASP/Nettacker#2046": "",
-  "OWASP/owasp-ctf-in-a-box#979": "area:web,bug,size:S"
+  "OWASP/owasp-ctf-in-a-box#979": "area:web,bug,size:S",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#71": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#70": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4035,6 +4038,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T21:00:50.277564+00:00",
- "updated": "2026-12-23T21:00:50.277564+00:00"
+ "last_scan": "2026-12-23T21:09:11.229882+00:00",
+ "updated": "2026-12-23T21:09:11.229882+00:00"
 }
