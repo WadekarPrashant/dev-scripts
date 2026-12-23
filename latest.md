@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-23 08:45 UTC  
+Last run: 2026-12-23 09:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T07:30:41Z: **118** new, **4** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-23T07:45:50Z: **124** new, **4** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/open-prices-frontend#2704](https://github.com/openfoodfacts/open-prices-frontend/issues/2704) Suggest quantity in product addtiion
-- [sugarlabs/musicblocks#11585](https://github.com/sugarlabs/musicblocks/issues/11585) [BUG] Undo after dropping a block onto an occupied arg-clamp slot leaves an empty slot and shifts arguments
+- [OneBusAway/vehicle-positions#1265](https://github.com/OneBusAway/vehicle-positions/issues/1265) **[beginner]** Android: a trip with no schedule says riders still see you while there is no connection

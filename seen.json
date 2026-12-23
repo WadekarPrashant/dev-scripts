@@ -306,6 +306,7 @@
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
+  "AOSSIE-Org/Resonate#933",
   "AOSSIE-Org/Resonate-Backend#195",
   "AOSSIE-Org/Resonate-Backend#196",
   "AOSSIE-Org/Resonate-Backend#198",
@@ -705,6 +706,8 @@
   "ML4SCI/DeepLense-AI-Scientist#804",
   "ML4SCI/DeepLense-AI-Scientist#805",
   "ML4SCI/DeepLense-AI-Scientist#807",
+  "ML4SCI/DeepLense-AI-Scientist#813",
+  "ML4SCI/DeepLense-AI-Scientist#814",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
   "ML4SCI/GENIE#43",
@@ -1181,6 +1184,7 @@
   "OneBusAway/vehicle-positions#1258",
   "OneBusAway/vehicle-positions#1260",
   "OneBusAway/vehicle-positions#1261",
+  "OneBusAway/vehicle-positions#1265",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -3850,8 +3854,7 @@
   "OWASP/Nest#6313": "bug"
  },
  "free": [
-  "openfoodfacts/open-prices-frontend#2704",
-  "sugarlabs/musicblocks#11585"
+  "OneBusAway/vehicle-positions#1265"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3864,6 +3867,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T08:45:50.817494+00:00",
- "updated": "2026-12-23T08:45:50.817494+00:00"
+ "last_scan": "2026-12-23T09:00:50.409133+00:00",
+ "updated": "2026-12-23T09:00:50.409133+00:00"
 }
