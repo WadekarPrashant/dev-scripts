@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-23 19:15 UTC  
+Last run: 2026-12-23 19:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T18:00:51Z: **125** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T18:15:27Z: **134** new, **3** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Rein#704](https://github.com/AOSSIE-Org/Rein/issues/704) [Bug]: Engine restart leaks WebRTCManager and GstManager when gstManager.start() throws
+- [openfoodfacts/openfoodfacts-explorer#2445](https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2445) Search: Enter and Space do not activate a focused autocomplete suggestion
+- [OneBusAway/maglev#2559](https://github.com/OneBusAway/maglev/issues/2559) A trip can show another agency's bus when both agencies use the same `block_id`

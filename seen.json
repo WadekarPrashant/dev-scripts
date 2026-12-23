@@ -738,6 +738,7 @@
   "ML4SCI/DeepLense-AI-Scientist#845",
   "ML4SCI/DeepLense-AI-Scientist#846",
   "ML4SCI/DeepLense-AI-Scientist#848",
+  "ML4SCI/DeepLense-AI-Scientist#849",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1105,6 +1106,7 @@
   "OneBusAway/maglev#2550",
   "OneBusAway/maglev#2551",
   "OneBusAway/maglev#2552",
+  "OneBusAway/maglev#2559",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
@@ -2418,6 +2420,7 @@
   "openfoodfacts/openfoodfacts-explorer#2434",
   "openfoodfacts/openfoodfacts-explorer#2437",
   "openfoodfacts/openfoodfacts-explorer#2440",
+  "openfoodfacts/openfoodfacts-explorer#2445",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -3999,10 +4002,14 @@
   "OWASP/cve-lite-cli#2411": "bug,documentation,enhancement,needs triage",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#69": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#68": "",
-  "OWASP/cornucopia#3951": ""
+  "OWASP/cornucopia#3951": "",
+  "OWASP/wstg#1909": "",
+  "OWASP/cve-lite-cli#2413": "bug,needs triage",
+  "OWASP/Nest#6331": ""
  },
  "free": [
-  "AOSSIE-Org/Rein#704"
+  "OneBusAway/maglev#2559",
+  "openfoodfacts/openfoodfacts-explorer#2445"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4015,6 +4022,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T19:15:27.535996+00:00",
- "updated": "2026-12-23T19:15:27.535996+00:00"
+ "last_scan": "2026-12-23T19:30:41.789527+00:00",
+ "updated": "2026-12-23T19:30:41.789527+00:00"
 }
