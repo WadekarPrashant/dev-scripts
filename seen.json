@@ -2053,6 +2053,7 @@
   "learningequality/kolibri#16449",
   "learningequality/kolibri#16450",
   "learningequality/kolibri#16452",
+  "learningequality/kolibri#16454",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3895,12 +3896,10 @@
   "OWASP/Nest#6319": "",
   "OWASP/Nest#6320": "bug",
   "OWASP/DecodeBox#182": "",
-  "OWASP/cve-lite-cli#2393": "bug"
+  "OWASP/cve-lite-cli#2393": "bug",
+  "OWASP/Nest#6322": "bug"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44789",
-  "jenkinsci/workflow-durable-task-step-plugin#637"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3912,6 +3911,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T13:00:51.355352+00:00",
- "updated": "2026-12-23T13:00:51.355352+00:00"
+ "last_scan": "2026-12-23T13:15:34.451293+00:00",
+ "updated": "2026-12-23T13:15:34.451293+00:00"
 }
