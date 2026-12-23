@@ -224,6 +224,7 @@
   "AOSSIE-Org/PictoPy#1924",
   "AOSSIE-Org/PictoPy#1925",
   "AOSSIE-Org/PictoPy#1926",
+  "AOSSIE-Org/PictoPy#1927",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -3795,6 +3796,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T03:45:30.957253+00:00",
- "updated": "2026-12-23T03:45:30.957253+00:00"
+ "last_scan": "2026-12-23T04:00:48.841992+00:00",
+ "updated": "2026-12-23T04:00:48.841992+00:00"
 }
