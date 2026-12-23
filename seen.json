@@ -3891,16 +3891,14 @@
   "OWASP/Nest#6318": "",
   "OWASP/Nest#6319": "",
   "OWASP/Nest#6320": "bug",
-  "OWASP/DecodeBox#182": ""
+  "OWASP/DecodeBox#182": "",
+  "OWASP/cve-lite-cli#2393": "bug"
  },
- "free": [
-  "kornia/kornia-rs#1900"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
-  "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#2385"
+  "OWASP/cve-lite-cli#1463"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -3908,6 +3906,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T12:30:58.066023+00:00",
- "updated": "2026-12-23T12:30:58.066023+00:00"
+ "last_scan": "2026-12-23T12:45:30.885954+00:00",
+ "updated": "2026-12-23T12:45:30.885954+00:00"
 }
