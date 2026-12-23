@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-23 21:15 UTC  
+Last run: 2026-12-23 21:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T20:09:11Z: **86** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T20:15:32Z: **101** new, **3** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/otpkit#215](https://github.com/OneBusAway/otpkit/issues/215) Live vehicle follow-ups from #214: loop stop ambiguity and release note
+- [OneBusAway/vehicle-positions#1276](https://github.com/OneBusAway/vehicle-positions/issues/1276) Last-stop arrival: Android shape-tail parity with iOS, and persisting arrival/Keep going across restarts

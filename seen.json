@@ -743,6 +743,7 @@
   "ML4SCI/DeepLense-AI-Scientist#850",
   "ML4SCI/DeepLense-AI-Scientist#851",
   "ML4SCI/DeepLense-AI-Scientist#852",
+  "ML4SCI/DeepLense-AI-Scientist#854",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1231,6 +1232,7 @@
   "OneBusAway/vehicle-positions#1266",
   "OneBusAway/vehicle-positions#1269",
   "OneBusAway/vehicle-positions#1274",
+  "OneBusAway/vehicle-positions#1276",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1265,6 +1267,7 @@
   "OneBusAway/wayfinder#884",
   "OneBusAway/wayfinder#885",
   "OneBusAway/wayfinder#887",
+  "OneBusAway/wayfinder#888",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -4025,10 +4028,11 @@
   "OWASP/Nettacker#2046": "",
   "OWASP/owasp-ctf-in-a-box#979": "area:web,bug,size:S",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#71": "",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#70": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#70": "",
+  "OWASP/cve-lite-cli#2416": "bug,needs triage"
  },
  "free": [
-  "OneBusAway/otpkit#215"
+  "OneBusAway/vehicle-positions#1276"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4041,6 +4045,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T21:15:32.109819+00:00",
- "updated": "2026-12-23T21:15:32.109819+00:00"
+ "last_scan": "2026-12-23T21:30:50.062197+00:00",
+ "updated": "2026-12-23T21:30:50.062197+00:00"
 }
