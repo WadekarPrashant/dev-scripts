@@ -420,6 +420,7 @@
   "CircuitVerse/cv-frontend-vue#1719",
   "CircuitVerse/cv-frontend-vue#1720",
   "CircuitVerse/cv-frontend-vue#1723",
+  "CircuitVerse/cv-frontend-vue#1725",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
@@ -1409,6 +1410,7 @@
   "apache/fineract-backoffice-ui#952",
   "apache/fineract-backoffice-ui#954",
   "apache/fineract-backoffice-ui#956",
+  "apache/fineract-backoffice-ui#968",
   "apache/gravitino#15960",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
@@ -2069,6 +2071,7 @@
   "learningequality/studio#6555",
   "learningequality/studio#6556",
   "learningequality/studio#6557",
+  "learningequality/studio#6558",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -3829,21 +3832,11 @@
   "OWASP/mastg#4053": "",
   "OWASP/Nest#6304": "",
   "OWASP/wrongsecrets#2845": "",
-  "OWASP/cve-lite-cli#2386": "bug,needs triage,performance"
+  "OWASP/cve-lite-cli#2386": "bug,needs triage,performance",
+  "OWASP/Agentic-Evidence#117": "needs-triage,research",
+  "OWASP/Nest#6310": ""
  },
- "free": [
-  "OneBusAway/maglev#2550",
-  "OneBusAway/maglev#2551",
-  "OneBusAway/maglev#2552",
-  "OneBusAway/vehicle-positions#1260",
-  "OneBusAway/vehicle-positions#1261",
-  "apache/camel-k#7073",
-  "jenkinsci/resources-ai-chatbot-plugin#611",
-  "jenkinsci/resources-ai-chatbot-plugin#612",
-  "jenkinsci/resources-ai-chatbot-plugin#613",
-  "jenkinsci/resources-ai-chatbot-plugin#614",
-  "jenkinsci/resources-ai-chatbot-plugin#615"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3855,6 +3848,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T07:30:38.229472+00:00",
- "updated": "2026-12-23T07:30:38.229472+00:00"
+ "last_scan": "2026-12-23T07:42:59.810402+00:00",
+ "updated": "2026-12-23T07:42:59.810402+00:00"
 }
