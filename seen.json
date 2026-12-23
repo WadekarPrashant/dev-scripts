@@ -73,6 +73,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#333",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#338",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#339",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#341",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -1194,6 +1195,7 @@
   "OneBusAway/wayfinder#872",
   "OneBusAway/wayfinder#873",
   "OneBusAway/wayfinder#879",
+  "OneBusAway/wayfinder#881",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -1681,6 +1683,7 @@
   "jenkinsci/gitlab-plugin#2102",
   "jenkinsci/gitlab-plugin#2106",
   "jenkinsci/gitlab-plugin#2109",
+  "jenkinsci/gitlab-plugin#2111",
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/harbor-plugin#67",
   "jenkinsci/harbor-plugin#68",
@@ -2042,6 +2045,7 @@
   "learningequality/studio#6551",
   "learningequality/studio#6552",
   "learningequality/studio#6554",
+  "learningequality/studio#6555",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -3798,7 +3802,7 @@
   "OWASP/mastg#4053": ""
  },
  "free": [
-  "OneBusAway/maglev#2545"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#341"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3811,6 +3815,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T05:45:27.594394+00:00",
- "updated": "2026-12-23T05:45:27.594394+00:00"
+ "last_scan": "2026-12-23T06:00:48.985369+00:00",
+ "updated": "2026-12-23T06:00:48.985369+00:00"
 }
