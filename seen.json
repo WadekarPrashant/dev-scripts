@@ -695,6 +695,10 @@
   "ML4SCI/DeepLense-AI-Scientist#791",
   "ML4SCI/DeepLense-AI-Scientist#794",
   "ML4SCI/DeepLense-AI-Scientist#797",
+  "ML4SCI/DeepLense-AI-Scientist#803",
+  "ML4SCI/DeepLense-AI-Scientist#804",
+  "ML4SCI/DeepLense-AI-Scientist#805",
+  "ML4SCI/DeepLense-AI-Scientist#807",
   "ML4SCI/EXXA#40",
   "ML4SCI/GENIE#41",
   "ML4SCI/GENIE#43",
@@ -2729,6 +2733,7 @@
   "sugarlabs/musicblocks#11566",
   "sugarlabs/musicblocks#11568",
   "sugarlabs/musicblocks#11572",
+  "sugarlabs/musicblocks#11574",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3799,11 +3804,10 @@
   "OWASP/owasp.github.io#419": "",
   "OWASP/DecodeBox#177": "bug",
   "OWASP/cve-lite-cli#2385": "bug,needs triage",
-  "OWASP/mastg#4053": ""
+  "OWASP/mastg#4053": "",
+  "OWASP/Nest#6304": ""
  },
- "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#341"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3815,6 +3819,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T06:00:48.985369+00:00",
- "updated": "2026-12-23T06:00:48.985369+00:00"
+ "last_scan": "2026-12-23T06:15:27.727784+00:00",
+ "updated": "2026-12-23T06:15:27.727784+00:00"
 }
