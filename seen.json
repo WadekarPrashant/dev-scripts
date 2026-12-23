@@ -1863,6 +1863,7 @@
   "jenkinsci/pipeline-utility-steps-plugin#514",
   "jenkinsci/proxmox-cloud-plugin#63",
   "jenkinsci/proxmox-cloud-plugin#64",
+  "jenkinsci/proxmox-cloud-plugin#65",
   "jenkinsci/publish-over-ssh-plugin#604",
   "jenkinsci/python-tool-plugin#8",
   "jenkinsci/rebuild-plugin#365",
@@ -4047,7 +4048,7 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS"
  },
  "free": [
-  "zulip/zulip#41143"
+  "jenkinsci/proxmox-cloud-plugin#65"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4060,6 +4061,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T23:15:31.900374+00:00",
- "updated": "2026-12-23T23:15:31.900374+00:00"
+ "last_scan": "2026-12-23T23:30:39.290395+00:00",
+ "updated": "2026-12-23T23:30:39.290395+00:00"
 }

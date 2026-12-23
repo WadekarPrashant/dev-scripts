@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-23 23:15 UTC  
+Last run: 2026-12-23 23:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T22:00:49Z: **81** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T22:15:31Z: **62** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [zulip/zulip#41143](https://github.com/zulip/zulip/issues/41143) Mobile web: Direct links to Notifications open the Settings list instead
+- [jenkinsci/proxmox-cloud-plugin#65](https://github.com/jenkinsci/proxmox-cloud-plugin/issues/65) Add opt-in no-delay provisioning per Proxmox cloud for parallel Pipeline jobs
