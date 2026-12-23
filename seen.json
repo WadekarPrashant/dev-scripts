@@ -3834,7 +3834,8 @@
   "OWASP/wrongsecrets#2845": "",
   "OWASP/cve-lite-cli#2386": "bug,needs triage,performance",
   "OWASP/Agentic-Evidence#117": "needs-triage,research",
-  "OWASP/Nest#6310": ""
+  "OWASP/Nest#6310": "",
+  "OWASP/cve-lite-cli#2387": "bug,needs triage"
  },
  "free": [],
  "claimable_seen": [
@@ -3848,6 +3849,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T07:42:59.810402+00:00",
- "updated": "2026-12-23T07:42:59.810402+00:00"
+ "last_scan": "2026-12-23T07:45:29.536488+00:00",
+ "updated": "2026-12-23T07:45:29.536488+00:00"
 }
