@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-23 07:00 UTC  
+Last run: 2026-12-23 07:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T05:45:27Z: **96** new, **3** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T06:00:50Z: **91** new, **3** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [jenkinsci/resources-ai-chatbot-plugin#610](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/610) Enhance Administrator Setup Experience

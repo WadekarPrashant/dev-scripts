@@ -2055,6 +2055,8 @@
   "learningequality/studio#6552",
   "learningequality/studio#6554",
   "learningequality/studio#6555",
+  "learningequality/studio#6556",
+  "learningequality/studio#6557",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -2741,6 +2743,7 @@
   "sugarlabs/musicblocks#11572",
   "sugarlabs/musicblocks#11574",
   "sugarlabs/musicblocks#11579",
+  "sugarlabs/musicblocks#11583",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3812,11 +3815,11 @@
   "OWASP/DecodeBox#177": "bug",
   "OWASP/cve-lite-cli#2385": "bug,needs triage",
   "OWASP/mastg#4053": "",
-  "OWASP/Nest#6304": ""
+  "OWASP/Nest#6304": "",
+  "OWASP/wrongsecrets#2845": "",
+  "OWASP/cve-lite-cli#2386": "bug,needs triage,performance"
  },
- "free": [
-  "jenkinsci/resources-ai-chatbot-plugin#610"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3828,6 +3831,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T07:00:50.459992+00:00",
- "updated": "2026-12-23T07:00:50.459992+00:00"
+ "last_scan": "2026-12-23T07:15:28.858487+00:00",
+ "updated": "2026-12-23T07:15:28.858487+00:00"
 }
