@@ -1793,6 +1793,7 @@
   "jenkinsci/jenkins-lint#170",
   "jenkinsci/jira-plugin#1258",
   "jenkinsci/jira-plugin#1259",
+  "jenkinsci/jmh-report-plugin#18",
   "jenkinsci/kubernetes-ephemeral-container-plugin#49",
   "jenkinsci/kubernetes-plugin#2905",
   "jenkinsci/kubernetes-plugin#2907",
@@ -2503,6 +2504,7 @@
   "openfoodfacts/openfoodfacts-server#15949",
   "openfoodfacts/openfoodfacts-server#15951",
   "openfoodfacts/openfoodfacts-server#15967",
+  "openfoodfacts/openfoodfacts-server#15971",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -4016,10 +4018,13 @@
   "OWASP/cve-lite-cli#2415": "bug,needs triage,parser",
   "OWASP/Nettacker#2044": "",
   "OWASP/Nettacker#2045": "",
-  "OWASP/legacy2mcp#116": "adapter,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#116": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/Nest#6332": "bug",
+  "OWASP/Nettacker#2046": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#851"
+  "jenkinsci/jmh-report-plugin#18",
+  "openfoodfacts/openfoodfacts-server#15971"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4032,6 +4037,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T20:30:40.668843+00:00",
- "updated": "2026-12-23T20:30:40.668843+00:00"
+ "last_scan": "2026-12-23T20:45:40.852000+00:00",
+ "updated": "2026-12-23T20:45:40.852000+00:00"
 }

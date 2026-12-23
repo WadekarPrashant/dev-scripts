@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-23 20:30 UTC  
+Last run: 2026-12-23 20:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-23T19:15:29Z: **110** new, **3** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-23T19:30:40Z: **106** new, **2** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/DeepLense-AI-Scientist#851](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/851) TorchTrainBackend.train unstratified early-stopping split can drop a minority class and crash depending on seed.
+- [jenkinsci/jmh-report-plugin#18](https://github.com/jenkinsci/jmh-report-plugin/issues/18) New Release or Add Maintainer?
+- [openfoodfacts/openfoodfacts-server#15971](https://github.com/openfoodfacts/openfoodfacts-server/issues/15971) Fix three broken relative links in the README and API tutorials
