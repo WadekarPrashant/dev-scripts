@@ -426,6 +426,7 @@
   "CircuitVerse/cv-frontend-vue#1723",
   "CircuitVerse/cv-frontend-vue#1725",
   "CircuitVerse/cv-frontend-vue#1728",
+  "CircuitVerse/cv-frontend-vue#1729",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
@@ -2403,6 +2404,7 @@
   "openfoodfacts/openfoodfacts-python#612",
   "openfoodfacts/openfoodfacts-python#615",
   "openfoodfacts/openfoodfacts-python#617",
+  "openfoodfacts/openfoodfacts-python#620",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -2810,6 +2812,7 @@
   "sugarlabs/musicblocks#11598",
   "sugarlabs/musicblocks#11600",
   "sugarlabs/musicblocks#11602",
+  "sugarlabs/musicblocks#11605",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3906,8 +3909,12 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#63": "",
   "OWASP/threat-dragon#1128": "AntV/X6,Usability UX & Accessibility,bug,help wanted,priority"
  },
- "free": [],
+ "free": [
+  "CircuitVerse/cv-frontend-vue#1729",
+  "openfoodfacts/openfoodfacts-python#620"
+ ],
  "claimable_seen": [
+  "CircuitVerse/cv-frontend-vue#1729",
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463"
@@ -3918,6 +3925,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T14:15:34.772507+00:00",
- "updated": "2026-12-23T14:15:34.772507+00:00"
+ "last_scan": "2026-12-23T14:30:38.409928+00:00",
+ "updated": "2026-12-23T14:30:38.409928+00:00"
 }
