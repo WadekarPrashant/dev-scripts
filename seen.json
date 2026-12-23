@@ -1244,6 +1244,7 @@
   "OneBusAway/wayfinder#883",
   "OneBusAway/wayfinder#884",
   "OneBusAway/wayfinder#885",
+  "OneBusAway/wayfinder#887",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -1524,6 +1525,7 @@
   "chaoss/8Knot#1295",
   "chaoss/8Knot#1296",
   "chaoss/8Knot#1297",
+  "chaoss/8Knot#1304",
   "chaoss/CollectOSS#592",
   "chaoss/CollectOSS#593",
   "chaoss/CollectOSS#629",
@@ -3950,11 +3952,14 @@
   "OWASP/CheatSheetSeries#3327": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#2399": "bug,needs triage",
   "OWASP/cornucopia#3950": "",
-  "OWASP/legacy2mcp#125": "adapter,enhancement,help wanted,legacy-tech"
+  "OWASP/legacy2mcp#125": "adapter,enhancement,help wanted,legacy-tech",
+  "OWASP/Nest#6328": "enhancement",
+  "OWASP/cve-lite-cli#2402": "bug,needs triage",
+  "OWASP/cve-lite-cli#2401": "bug,needs triage,parser",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#67": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#838",
-  "sugarlabs/musicblocks#11616"
+  "chaoss/8Knot#1304"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3967,6 +3972,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T17:15:27.888186+00:00",
- "updated": "2026-12-23T17:15:27.888186+00:00"
+ "last_scan": "2026-12-23T17:31:02.583296+00:00",
+ "updated": "2026-12-23T17:31:02.583296+00:00"
 }
