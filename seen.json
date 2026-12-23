@@ -1103,6 +1103,8 @@
   "OneBusAway/onebusaway-ios#2735",
   "OneBusAway/onebusaway-ios#2737",
   "OneBusAway/onebusaway-ios#2739",
+  "OneBusAway/onebusaway-ios#2748",
+  "OneBusAway/onebusaway-ios#2750",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -3757,9 +3759,7 @@
   "OWASP/CheatSheetSeries#3319": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nest#6301": "bug"
  },
- "free": [
-  "sugarlabs/musicblocks#11568"
- ],
+ "free": [],
  "claimable_seen": [
   "CircuitVerse/cv-frontend-vue#1720",
   "OWASP/cve-lite-cli#1461",
@@ -3772,6 +3772,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T01:45:26.178170+00:00",
- "updated": "2026-12-23T01:45:26.178170+00:00"
+ "last_scan": "2026-12-23T02:00:45.688897+00:00",
+ "updated": "2026-12-23T02:00:45.688897+00:00"
 }
