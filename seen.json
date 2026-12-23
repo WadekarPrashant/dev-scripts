@@ -310,6 +310,8 @@
   "AOSSIE-Org/Rein#696",
   "AOSSIE-Org/Rein#698",
   "AOSSIE-Org/Rein#701",
+  "AOSSIE-Org/Rein#703",
+  "AOSSIE-Org/Rein#704",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -3994,10 +3996,13 @@
   "OWASP/Nest#6329": "bug",
   "OWASP/Nettacker#2042": "",
   "OWASP/legacy2mcp#337": "",
-  "OWASP/cve-lite-cli#2411": "bug,documentation,enhancement,needs triage"
+  "OWASP/cve-lite-cli#2411": "bug,documentation,enhancement,needs triage",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#69": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#68": "",
+  "OWASP/cornucopia#3951": ""
  },
  "free": [
-  "sugarlabs/musicblocks#11627"
+  "AOSSIE-Org/Rein#704"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4010,6 +4015,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T19:00:51.264447+00:00",
- "updated": "2026-12-23T19:00:51.264447+00:00"
+ "last_scan": "2026-12-23T19:15:27.535996+00:00",
+ "updated": "2026-12-23T19:15:27.535996+00:00"
 }
