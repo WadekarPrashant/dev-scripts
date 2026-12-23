@@ -1153,6 +1153,7 @@
   "OneBusAway/otpkit#202",
   "OneBusAway/otpkit#204",
   "OneBusAway/otpkit#209",
+  "OneBusAway/otpkit#213",
   "OneBusAway/sidecar#224",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
@@ -3936,10 +3937,11 @@
   "OWASP/legacy2mcp#329": "",
   "OWASP/cve-lite-cli#2398": "bug,needs triage,parser",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#66": "",
-  "OWASP/CheatSheetSeries#3326": ""
+  "OWASP/CheatSheetSeries#3326": "",
+  "OWASP/Agentic-Evidence#120": "needs-triage,scenario"
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2771"
+  "OneBusAway/otpkit#213"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3952,6 +3954,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T16:15:30.278159+00:00",
- "updated": "2026-12-23T16:15:30.278159+00:00"
+ "last_scan": "2026-12-23T16:30:57.707535+00:00",
+ "updated": "2026-12-23T16:30:57.707535+00:00"
 }
