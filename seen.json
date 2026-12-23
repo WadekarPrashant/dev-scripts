@@ -731,6 +731,9 @@
   "ML4SCI/DeepLense-AI-Scientist#838",
   "ML4SCI/DeepLense-AI-Scientist#842",
   "ML4SCI/DeepLense-AI-Scientist#843",
+  "ML4SCI/DeepLense-AI-Scientist#844",
+  "ML4SCI/DeepLense-AI-Scientist#845",
+  "ML4SCI/DeepLense-AI-Scientist#846",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1835,6 +1838,8 @@
   "jenkinsci/pipeline-graph-view-plugin#1629",
   "jenkinsci/pipeline-graph-view-plugin#1632",
   "jenkinsci/pipeline-utility-steps-plugin#514",
+  "jenkinsci/proxmox-cloud-plugin#63",
+  "jenkinsci/proxmox-cloud-plugin#64",
   "jenkinsci/publish-over-ssh-plugin#604",
   "jenkinsci/python-tool-plugin#8",
   "jenkinsci/rebuild-plugin#365",
@@ -2146,6 +2151,7 @@
   "learningequality/studio#6560",
   "learningequality/studio#6561",
   "learningequality/studio#6562",
+  "learningequality/studio#6565",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -3981,11 +3987,13 @@
   "OWASP/CheatSheetSeries#3330": "",
   "OWASP/Nest#6330": "bug",
   "OWASP/cve-lite-cli#2406": "bug,needs triage",
-  "OWASP/Nest#6329": "bug"
+  "OWASP/Nest#6329": "bug",
+  "OWASP/Nettacker#2042": "",
+  "OWASP/legacy2mcp#337": ""
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#487",
-  "ohcnetwork/docs#193"
+  "jenkinsci/proxmox-cloud-plugin#63",
+  "jenkinsci/proxmox-cloud-plugin#64"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3998,6 +4006,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T18:30:54.564450+00:00",
- "updated": "2026-12-23T18:30:54.564450+00:00"
+ "last_scan": "2026-12-23T18:45:31.194604+00:00",
+ "updated": "2026-12-23T18:45:31.194604+00:00"
 }
