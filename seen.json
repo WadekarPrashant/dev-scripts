@@ -135,6 +135,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#474",
   "AOSSIE-Org/OpenVerifiableLLM#476",
   "AOSSIE-Org/OpenVerifiableLLM#477",
+  "AOSSIE-Org/OpenVerifiableLLM#482",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -2344,6 +2345,7 @@
   "openfoodfacts/openfoodfacts-dart#1344",
   "openfoodfacts/openfoodfacts-dart#1345",
   "openfoodfacts/openfoodfacts-dart#1346",
+  "openfoodfacts/openfoodfacts-dart#1353",
   "openfoodfacts/openfoodfacts-explorer#2282",
   "openfoodfacts/openfoodfacts-explorer#2286",
   "openfoodfacts/openfoodfacts-explorer#2289",
@@ -3918,12 +3920,8 @@
   "OWASP/CheatSheetSeries#3324": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "jenkinsci/pipeline-dora-metrics-plugin#100",
-  "jenkinsci/pipeline-dora-metrics-plugin#101",
-  "jenkinsci/pipeline-dora-metrics-plugin#102",
-  "jenkinsci/pipeline-dora-metrics-plugin#97",
-  "jenkinsci/pipeline-dora-metrics-plugin#98",
-  "jenkinsci/pipeline-dora-metrics-plugin#99"
+  "AOSSIE-Org/OpenVerifiableLLM#482",
+  "openfoodfacts/openfoodfacts-dart#1353"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3936,6 +3934,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T15:00:54.697105+00:00",
- "updated": "2026-12-23T15:00:54.697105+00:00"
+ "last_scan": "2026-12-23T15:15:30.520126+00:00",
+ "updated": "2026-12-23T15:15:30.520126+00:00"
 }
