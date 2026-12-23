@@ -711,6 +711,7 @@
   "ML4SCI/DeepLense-AI-Scientist#814",
   "ML4SCI/DeepLense-AI-Scientist#819",
   "ML4SCI/DeepLense-AI-Scientist#821",
+  "ML4SCI/DeepLense-AI-Scientist#824",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -3905,9 +3906,7 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#63": "",
   "OWASP/threat-dragon#1128": "AntV/X6,Usability UX & Accessibility,bug,help wanted,priority"
  },
- "free": [
-  "RocketChat/Rocket.Chat.Houston#24"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -3919,6 +3918,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T13:45:32.915121+00:00",
- "updated": "2026-12-23T13:45:32.915121+00:00"
+ "last_scan": "2026-12-23T14:00:55.871832+00:00",
+ "updated": "2026-12-23T14:00:55.871832+00:00"
 }
