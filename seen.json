@@ -1779,6 +1779,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#598",
   "jenkinsci/resources-ai-chatbot-plugin#600",
   "jenkinsci/resources-ai-chatbot-plugin#608",
+  "jenkinsci/resources-ai-chatbot-plugin#609",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2228,6 +2229,7 @@
   "ohcnetwork/care_fe#17703",
   "ohcnetwork/care_fe#17704",
   "ohcnetwork/care_fe#17705",
+  "ohcnetwork/care_fe#17706",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -3810,8 +3812,8 @@
   "OWASP/Nest#6304": ""
  },
  "free": [
-  "jenkinsci/harbor-plugin#71",
-  "sugarlabs/musicblocks#11579"
+  "jenkinsci/resources-ai-chatbot-plugin#609",
+  "ohcnetwork/care_fe#17706"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -3824,6 +3826,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-23T06:30:42.633685+00:00",
- "updated": "2026-12-23T06:30:42.633685+00:00"
+ "last_scan": "2026-12-23T06:45:27.047289+00:00",
+ "updated": "2026-12-23T06:45:27.047289+00:00"
 }
