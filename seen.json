@@ -783,6 +783,7 @@
   "ML4SCI/DeepLense-AI-Scientist#881",
   "ML4SCI/DeepLense-AI-Scientist#882",
   "ML4SCI/DeepLense-AI-Scientist#885",
+  "ML4SCI/DeepLense-AI-Scientist#890",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1227,6 +1228,7 @@
   "OneBusAway/onebusaway-ios#2778",
   "OneBusAway/onebusaway-ios#2780",
   "OneBusAway/onebusaway-ios#2784",
+  "OneBusAway/onebusaway-ios#2787",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2608,6 +2610,7 @@
   "openfoodfacts/openfoodfacts-server#15975",
   "openfoodfacts/openfoodfacts-server#15976",
   "openfoodfacts/openfoodfacts-server#15977",
+  "openfoodfacts/openfoodfacts-server#15979",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -4188,8 +4191,8 @@
   "OWASP/legacy2mcp#348": "analyzer,enhancement,legacy-tech"
  },
  "free": [
-  "AOSSIE-Org/Website#769",
-  "learningequality/le-skills#208"
+  "ML4SCI/DeepLense-AI-Scientist#890",
+  "openfoodfacts/openfoodfacts-server#15979"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4202,6 +4205,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T11:00:51.099038+00:00",
- "updated": "2026-12-24T11:00:51.099038+00:00"
+ "last_scan": "2026-12-24T11:15:42.449028+00:00",
+ "updated": "2026-12-24T11:15:42.449028+00:00"
 }
