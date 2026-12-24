@@ -749,6 +749,7 @@
   "ML4SCI/DeepLense-AI-Scientist#854",
   "ML4SCI/DeepLense-AI-Scientist#855",
   "ML4SCI/DeepLense-AI-Scientist#856",
+  "ML4SCI/DeepLense-AI-Scientist#857",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -2148,6 +2149,7 @@
   "learningequality/kolibri#16455",
   "learningequality/kolibri#16458",
   "learningequality/kolibri#16460",
+  "learningequality/kolibri#16461",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -4077,9 +4079,7 @@
   "OWASP/cve-lite-cli#2422": "bug,needs triage",
   "OWASP/www-project-non-human-identities-top-10#50": ""
  },
- "free": [
-  "ML4SCI/DeepLense#318"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4091,6 +4091,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T03:30:59.066487+00:00",
- "updated": "2026-12-24T03:30:59.066487+00:00"
+ "last_scan": "2026-12-24T03:45:30.133188+00:00",
+ "updated": "2026-12-24T03:45:30.133188+00:00"
 }
