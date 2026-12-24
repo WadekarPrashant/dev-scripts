@@ -4089,11 +4089,10 @@
   "OWASP/Nest#6334": "bug",
   "OWASP/DecodeBox#187": "bug",
   "OWASP/cve-lite-cli#2423": "bug,needs triage",
-  "OWASP/Nest#6335": "bug"
+  "OWASP/Nest#6335": "bug",
+  "OWASP/Agentic-Threat-Auditor#33": ""
  },
- "free": [
-  "AOSSIE-Org/Rein#706"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4105,6 +4104,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T05:15:30.353731+00:00",
- "updated": "2026-12-24T05:15:30.353731+00:00"
+ "last_scan": "2026-12-24T05:30:41.006085+00:00",
+ "updated": "2026-12-24T05:30:41.006085+00:00"
 }
