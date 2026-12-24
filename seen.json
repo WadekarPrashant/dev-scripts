@@ -458,6 +458,7 @@
   "ML4SCI/DeepLense#309",
   "ML4SCI/DeepLense#314",
   "ML4SCI/DeepLense#315",
+  "ML4SCI/DeepLense#318",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -4073,9 +4074,12 @@
   "OWASP/cve-lite-cli#2418": "bug,needs triage",
   "OWASP/cve-lite-cli#2419": "bug,needs triage",
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
-  "OWASP/cve-lite-cli#2422": "bug,needs triage"
+  "OWASP/cve-lite-cli#2422": "bug,needs triage",
+  "OWASP/www-project-non-human-identities-top-10#50": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense#318"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4087,6 +4091,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T03:15:45.761842+00:00",
- "updated": "2026-12-24T03:15:45.761842+00:00"
+ "last_scan": "2026-12-24T03:30:59.066487+00:00",
+ "updated": "2026-12-24T03:30:59.066487+00:00"
 }
