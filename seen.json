@@ -775,6 +775,7 @@
   "ML4SCI/DeepLense-AI-Scientist#879",
   "ML4SCI/DeepLense-AI-Scientist#881",
   "ML4SCI/DeepLense-AI-Scientist#882",
+  "ML4SCI/DeepLense-AI-Scientist#885",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -4155,7 +4156,9 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#73": "",
   "OWASP/Nest#6341": "",
   "OWASP/Nest#6342": "bug",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#75": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#75": "",
+  "OWASP/www-project-ai-security-and-privacy-guide#350": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#76": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4169,6 +4172,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T09:15:47.318006+00:00",
- "updated": "2026-12-24T09:15:47.318006+00:00"
+ "last_scan": "2026-12-24T09:30:41.177364+00:00",
+ "updated": "2026-12-24T09:30:41.177364+00:00"
 }
