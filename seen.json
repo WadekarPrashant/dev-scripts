@@ -4342,9 +4342,7 @@
   "OWASP/OpenCRE#1301": "",
   "OWASP/Nettacker#2053": ""
  },
- "free": [
-  "OneBusAway/maglev#2597"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4356,6 +4354,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T21:45:30.612048+00:00",
- "updated": "2026-12-24T21:45:30.612048+00:00"
+ "last_scan": "2026-12-24T22:00:49.300471+00:00",
+ "updated": "2026-12-24T22:00:49.300471+00:00"
 }
