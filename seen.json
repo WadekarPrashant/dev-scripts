@@ -1349,6 +1349,7 @@
   "OneBusAway/vehicle-positions#1294",
   "OneBusAway/vehicle-positions#1295",
   "OneBusAway/vehicle-positions#1297",
+  "OneBusAway/vehicle-positions#1301",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1939,6 +1940,7 @@
   "jenkinsci/jenkins#28234",
   "jenkinsci/jenkins#28242",
   "jenkinsci/jenkins#28243",
+  "jenkinsci/jenkins#28245",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -2291,6 +2293,7 @@
   "learningequality/kolibri-design-system#1457",
   "learningequality/kolibri-design-system#1460",
   "learningequality/kolibri-design-system#1464",
+  "learningequality/kolibri-design-system#1470",
   "learningequality/le-skills#199",
   "learningequality/le-skills#208",
   "learningequality/le-utils#267",
@@ -4335,7 +4338,7 @@
   "OWASP/OpenCRE#1301": ""
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2792"
+  "OneBusAway/vehicle-positions#1301"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4348,6 +4351,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T20:30:38.814595+00:00",
- "updated": "2026-12-24T20:30:38.814595+00:00"
+ "last_scan": "2026-12-24T20:45:28.519788+00:00",
+ "updated": "2026-12-24T20:45:28.519788+00:00"
 }
