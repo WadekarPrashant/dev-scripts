@@ -143,6 +143,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#483",
   "AOSSIE-Org/OpenVerifiableLLM#487",
   "AOSSIE-Org/OpenVerifiableLLM#489",
+  "AOSSIE-Org/OpenVerifiableLLM#491",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -240,6 +241,8 @@
   "AOSSIE-Org/PictoPy#1929",
   "AOSSIE-Org/PictoPy#1930",
   "AOSSIE-Org/PictoPy#1931",
+  "AOSSIE-Org/PictoPy#1933",
+  "AOSSIE-Org/PictoPy#1934",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -2014,6 +2017,7 @@
   "konflux-ci/konflux-ci#10675",
   "konflux-ci/konflux-ci#10704",
   "konflux-ci/konflux-ci#10706",
+  "konflux-ci/konflux-ci#10776",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -2596,6 +2600,7 @@
   "openfoodfacts/openfoodfacts-server#15974",
   "openfoodfacts/openfoodfacts-server#15975",
   "openfoodfacts/openfoodfacts-server#15976",
+  "openfoodfacts/openfoodfacts-server#15977",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -2982,6 +2987,7 @@
   "sugarlabs/musicblocks#11643",
   "sugarlabs/musicblocks#11649",
   "sugarlabs/musicblocks#11651",
+  "sugarlabs/musicblocks#11653",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4160,7 +4166,14 @@
   "OWASP/www-project-ai-security-and-privacy-guide#350": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#76": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#491",
+  "AOSSIE-Org/PictoPy#1933",
+  "AOSSIE-Org/PictoPy#1934",
+  "konflux-ci/konflux-ci#10776",
+  "openfoodfacts/openfoodfacts-server#15977",
+  "sugarlabs/musicblocks#11653"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4172,6 +4185,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T09:30:41.177364+00:00",
- "updated": "2026-12-24T09:30:41.177364+00:00"
+ "last_scan": "2026-12-24T09:45:32.885830+00:00",
+ "updated": "2026-12-24T09:45:32.885830+00:00"
 }
