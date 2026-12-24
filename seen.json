@@ -2387,6 +2387,7 @@
   "meshery/meshery#26322",
   "meshery/meshery#26382",
   "meshery/meshery#26548",
+  "meshery/meshery#26783",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -3064,6 +3065,10 @@
   "sugarlabs/musicblocks#11680",
   "sugarlabs/musicblocks#11683",
   "sugarlabs/musicblocks#11685",
+  "sugarlabs/musicblocks#11689",
+  "sugarlabs/musicblocks#11690",
+  "sugarlabs/musicblocks#11693",
+  "sugarlabs/musicblocks#11695",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4282,9 +4287,14 @@
   "OWASP/Nest#6353": "enhancement",
   "OWASP/Nest#5662": "bug",
   "OWASP/SecurityShepherd#1163": "Bug,Platform",
-  "OWASP/Nest#5661": "bug"
+  "OWASP/Nest#5661": "bug",
+  "OWASP/Nest#6354": "",
+  "OWASP/SecurityShepherd#1073": "Platform,Test Automation"
  },
- "free": [],
+ "free": [
+  "meshery/meshery#26783",
+  "sugarlabs/musicblocks#11695"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4296,6 +4306,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T17:15:44.324159+00:00",
- "updated": "2026-12-24T17:15:44.324159+00:00"
+ "last_scan": "2026-12-24T17:30:39.645479+00:00",
+ "updated": "2026-12-24T17:30:39.645479+00:00"
 }
