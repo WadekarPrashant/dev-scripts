@@ -1175,6 +1175,9 @@
   "OneBusAway/onebusaway-ios#2758",
   "OneBusAway/onebusaway-ios#2768",
   "OneBusAway/onebusaway-ios#2771",
+  "OneBusAway/onebusaway-ios#2777",
+  "OneBusAway/onebusaway-ios#2778",
+  "OneBusAway/onebusaway-ios#2780",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1241,6 +1244,10 @@
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
   "OneBusAway/watchdog#687",
+  "OneBusAway/watchdog#688",
+  "OneBusAway/watchdog#689",
+  "OneBusAway/watchdog#690",
+  "OneBusAway/watchdog#691",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "OneBusAway/wayfinder#836",
@@ -1273,6 +1280,7 @@
   "OneBusAway/wayfinder#885",
   "OneBusAway/wayfinder#887",
   "OneBusAway/wayfinder#888",
+  "OneBusAway/wayfinder#889",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -2705,6 +2713,7 @@
   "stdlib-js/stdlib#17222",
   "stdlib-js/stdlib#17650",
   "stdlib-js/stdlib#17828",
+  "stdlib-js/stdlib#17883",
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/Sugar-activity-on-Demand#32",
   "sugarlabs/Sugar-activity-on-Demand#35",
@@ -2896,6 +2905,7 @@
   "sugarlabs/musicblocks#11620",
   "sugarlabs/musicblocks#11623",
   "sugarlabs/musicblocks#11627",
+  "sugarlabs/musicblocks#11637",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4048,7 +4058,14 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage"
  },
- "free": [],
+ "free": [
+  "OneBusAway/watchdog#688",
+  "OneBusAway/watchdog#689",
+  "OneBusAway/watchdog#690",
+  "OneBusAway/watchdog#691",
+  "OneBusAway/wayfinder#889",
+  "sugarlabs/musicblocks#11637"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4060,6 +4077,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T00:01:01.462874+00:00",
- "updated": "2026-12-24T00:01:01.462874+00:00"
+ "last_scan": "2026-12-24T00:15:28.538734+00:00",
+ "updated": "2026-12-24T00:15:28.538734+00:00"
 }
