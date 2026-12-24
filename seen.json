@@ -4198,7 +4198,9 @@
   "OWASP/legacy2mcp#348": "analyzer,enhancement,legacy-tech",
   "OWASP/MCP-Security-Testing-Guide#76": "",
   "OWASP/Nest#6344": "bug",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#78": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#78": "",
+  "OWASP/CheatSheetSeries#3338": "INTERNAL,WEBSITE",
+  "OWASP/DecodeBox#193": "enhancement"
  },
  "free": [],
  "claimable_seen": [
@@ -4212,6 +4214,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T12:00:52.563952+00:00",
- "updated": "2026-12-24T12:00:52.563952+00:00"
+ "last_scan": "2026-12-24T12:15:32.149979+00:00",
+ "updated": "2026-12-24T12:15:32.149979+00:00"
 }
