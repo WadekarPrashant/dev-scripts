@@ -329,6 +329,7 @@
   "AOSSIE-Org/Rein#704",
   "AOSSIE-Org/Rein#706",
   "AOSSIE-Org/Rein#712",
+  "AOSSIE-Org/Rein#720",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -2702,6 +2703,7 @@
   "openfoodfacts/openfoodfacts-web#1222",
   "openfoodfacts/openfoodfacts-web#1224",
   "openfoodfacts/openfoodfacts-web#1226",
+  "openfoodfacts/openfoodfacts-webcomponents#872",
   "openfoodfacts/products-catalog#11",
   "openfoodfacts/products-catalog#12",
   "openfoodfacts/products-catalog#13",
@@ -4289,11 +4291,12 @@
   "OWASP/SecurityShepherd#1163": "Bug,Platform",
   "OWASP/Nest#5661": "bug",
   "OWASP/Nest#6354": "",
-  "OWASP/SecurityShepherd#1073": "Platform,Test Automation"
+  "OWASP/SecurityShepherd#1073": "Platform,Test Automation",
+  "OWASP/cve-lite-cli#2450": "bug,needs triage"
  },
  "free": [
-  "meshery/meshery#26783",
-  "sugarlabs/musicblocks#11695"
+  "AOSSIE-Org/Rein#720",
+  "openfoodfacts/openfoodfacts-webcomponents#872"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4306,6 +4309,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T17:30:39.645479+00:00",
- "updated": "2026-12-24T17:30:39.645479+00:00"
+ "last_scan": "2026-12-24T17:45:37.790080+00:00",
+ "updated": "2026-12-24T17:45:37.790080+00:00"
 }
