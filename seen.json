@@ -4213,11 +4213,13 @@
   "OWASP/CheatSheetSeries#3338": "INTERNAL,WEBSITE",
   "OWASP/DecodeBox#193": "enhancement",
   "OWASP/Agent-Security-Regression-Harness#237": "good first issue,scenario",
-  "OWASP/Agent-Security-Regression-Harness#236": "good first issue,scenario"
+  "OWASP/Agent-Security-Regression-Harness#236": "good first issue,scenario",
+  "OWASP/Nest#6345": "",
+  "OWASP/Nettacker#2050": "",
+  "OWASP/Nettacker#2049": "",
+  "OWASP/cve-lite-cli#2435": "bug,enhancement,needs triage"
  },
- "free": [
-  "OneBusAway/vehicle-positions#1293"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4229,6 +4231,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T13:01:06.665890+00:00",
- "updated": "2026-12-24T13:01:06.665890+00:00"
+ "last_scan": "2026-12-24T13:15:29.075558+00:00",
+ "updated": "2026-12-24T13:15:29.075558+00:00"
 }
