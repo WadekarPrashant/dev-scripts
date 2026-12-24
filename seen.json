@@ -1877,6 +1877,7 @@
   "jenkinsci/jenkins#28186",
   "jenkinsci/jenkins#28197",
   "jenkinsci/jenkins#28210",
+  "jenkinsci/jenkins#28234",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -4211,6 +4212,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T11:45:54.180877+00:00",
- "updated": "2026-12-24T11:45:54.180877+00:00"
+ "last_scan": "2026-12-24T12:00:52.563952+00:00",
+ "updated": "2026-12-24T12:00:52.563952+00:00"
 }
