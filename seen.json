@@ -4062,11 +4062,7 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage"
  },
- "free": [
-  "OneBusAway/otpkit#216",
-  "OneBusAway/otpkit#217",
-  "OneBusAway/otpkit#218"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4078,6 +4074,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T01:00:49.776631+00:00",
- "updated": "2026-12-24T01:00:49.776631+00:00"
+ "last_scan": "2026-12-24T01:15:29.220729+00:00",
+ "updated": "2026-12-24T01:15:29.220729+00:00"
 }
