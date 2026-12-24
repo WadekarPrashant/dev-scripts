@@ -79,6 +79,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#349",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#351",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#354",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#355",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -788,6 +789,7 @@
   "ML4SCI/DeepLense-AI-Scientist#882",
   "ML4SCI/DeepLense-AI-Scientist#885",
   "ML4SCI/DeepLense-AI-Scientist#890",
+  "ML4SCI/DeepLense-AI-Scientist#893",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -4204,11 +4206,13 @@
   "OWASP/Nest#6344": "bug",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#78": "",
   "OWASP/CheatSheetSeries#3338": "INTERNAL,WEBSITE",
-  "OWASP/DecodeBox#193": "enhancement"
+  "OWASP/DecodeBox#193": "enhancement",
+  "OWASP/Agent-Security-Regression-Harness#237": "good first issue,scenario",
+  "OWASP/Agent-Security-Regression-Harness#236": "good first issue,scenario"
  },
  "free": [
-  "OneBusAway/maglev#2577",
-  "sugarlabs/musicblocks#11671"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#355",
+  "ML4SCI/DeepLense-AI-Scientist#893"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4221,6 +4225,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T12:30:45.889846+00:00",
- "updated": "2026-12-24T12:30:45.889846+00:00"
+ "last_scan": "2026-12-24T12:45:28.490923+00:00",
+ "updated": "2026-12-24T12:45:28.490923+00:00"
 }
