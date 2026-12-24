@@ -2146,6 +2146,7 @@
   "learningequality/kolibri#16454",
   "learningequality/kolibri#16455",
   "learningequality/kolibri#16458",
+  "learningequality/kolibri#16460",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -4074,9 +4075,7 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage"
  },
- "free": [
-  "ML4SCI/SYMBA#31"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4088,6 +4087,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T03:00:51.561351+00:00",
- "updated": "2026-12-24T03:00:51.561351+00:00"
+ "last_scan": "2026-12-24T03:15:45.761842+00:00",
+ "updated": "2026-12-24T03:15:45.761842+00:00"
 }
