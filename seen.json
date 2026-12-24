@@ -237,6 +237,7 @@
   "AOSSIE-Org/PictoPy#1927",
   "AOSSIE-Org/PictoPy#1928",
   "AOSSIE-Org/PictoPy#1929",
+  "AOSSIE-Org/PictoPy#1930",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -446,6 +447,7 @@
   "CircuitVerse/cv-frontend-vue#1729",
   "CircuitVerse/cv-frontend-vue#1730",
   "CircuitVerse/cv-frontend-vue#1736",
+  "CircuitVerse/cv-frontend-vue#1737",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
@@ -767,6 +769,7 @@
   "ML4SCI/DeepLense-AI-Scientist#870",
   "ML4SCI/DeepLense-AI-Scientist#873",
   "ML4SCI/DeepLense-AI-Scientist#874",
+  "ML4SCI/DeepLense-AI-Scientist#879",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -2183,6 +2186,8 @@
   "learningequality/kolibri#16458",
   "learningequality/kolibri#16460",
   "learningequality/kolibri#16461",
+  "learningequality/kolibri#16464",
+  "learningequality/kolibri#16465",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2364,6 +2369,7 @@
   "meshery/meshery.io#3536",
   "meshery/meshery.io#3541",
   "meshery/meshery.io#3551",
+  "meshery/meshery.io#3553",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -4140,10 +4146,11 @@
   "OWASP/cve-lite-cli#2426": "bug,needs triage",
   "OWASP/cve-lite-cli#2425": "bug,needs triage",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#73": "",
-  "OWASP/Nest#6341": ""
+  "OWASP/Nest#6341": "",
+  "OWASP/Nest#6342": "bug"
  },
  "free": [
-  "OneBusAway/maglev#2574"
+  "CircuitVerse/cv-frontend-vue#1737"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4156,6 +4163,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T08:15:30.902272+00:00",
- "updated": "2026-12-24T08:15:30.902272+00:00"
+ "last_scan": "2026-12-24T08:30:42.518398+00:00",
+ "updated": "2026-12-24T08:30:42.518398+00:00"
 }
