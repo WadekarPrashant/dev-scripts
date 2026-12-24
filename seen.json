@@ -809,6 +809,7 @@
   "ML4SCI/DeepLense-AI-Scientist#906",
   "ML4SCI/DeepLense-AI-Scientist#907",
   "ML4SCI/DeepLense-AI-Scientist#908",
+  "ML4SCI/DeepLense-AI-Scientist#912",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1273,6 +1274,7 @@
   "OneBusAway/onebusaway-ios#2784",
   "OneBusAway/onebusaway-ios#2787",
   "OneBusAway/onebusaway-ios#2790",
+  "OneBusAway/onebusaway-ios#2792",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -4329,12 +4331,11 @@
   "OWASP/Nettacker#2051": "",
   "OWASP/cornucopia#3956": "",
   "OWASP/www-project-mcp-top-10#86": "",
-  "OWASP/www-project-mcp-top-10#44": ""
+  "OWASP/www-project-mcp-top-10#44": "",
+  "OWASP/OpenCRE#1301": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1940",
-  "OneBusAway/go-gtfs#140",
-  "chaoss/CollectOSS#667"
+  "OneBusAway/onebusaway-ios#2792"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4347,6 +4348,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T20:15:33.144059+00:00",
- "updated": "2026-12-24T20:15:33.144059+00:00"
+ "last_scan": "2026-12-24T20:30:38.814595+00:00",
+ "updated": "2026-12-24T20:30:38.814595+00:00"
 }
