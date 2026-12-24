@@ -4072,9 +4072,7 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage"
  },
- "free": [
-  "ML4SCI/SYMBA#30"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4086,6 +4084,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T02:30:38.919128+00:00",
- "updated": "2026-12-24T02:30:38.919128+00:00"
+ "last_scan": "2026-12-24T02:45:45.864422+00:00",
+ "updated": "2026-12-24T02:45:45.864422+00:00"
 }
