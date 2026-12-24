@@ -4271,12 +4271,7 @@
   "OWASP/Nest#6351": "bug",
   "OWASP/cve-lite-cli#2445": "documentation,enhancement,in-house"
  },
- "free": [
-  "OneBusAway/go-gtfs#133",
-  "OneBusAway/go-gtfs#134",
-  "OneBusAway/go-gtfs#135",
-  "jenkinsci/resources-ai-chatbot-plugin#623"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4288,6 +4283,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T16:14:03.475511+00:00",
- "updated": "2026-12-24T16:14:03.475511+00:00"
+ "last_scan": "2026-12-24T16:15:28.044680+00:00",
+ "updated": "2026-12-24T16:15:28.044680+00:00"
 }
