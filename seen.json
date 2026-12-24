@@ -144,6 +144,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#487",
   "AOSSIE-Org/OpenVerifiableLLM#489",
   "AOSSIE-Org/OpenVerifiableLLM#491",
+  "AOSSIE-Org/OpenVerifiableLLM#493",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -2991,6 +2992,7 @@
   "sugarlabs/musicblocks#11651",
   "sugarlabs/musicblocks#11653",
   "sugarlabs/musicblocks#11654",
+  "sugarlabs/musicblocks#11656",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4169,9 +4171,12 @@
   "OWASP/www-project-ai-security-and-privacy-guide#350": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#76": "",
   "OWASP/Agentic-Evidence#122": "",
-  "OWASP/Agent-Security-Regression-Harness#235": ""
+  "OWASP/Agent-Security-Regression-Harness#235": "",
+  "OWASP/Nettacker#2047": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#493"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4183,6 +4188,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T10:15:36.890551+00:00",
- "updated": "2026-12-24T10:15:36.890551+00:00"
+ "last_scan": "2026-12-24T10:30:43.793890+00:00",
+ "updated": "2026-12-24T10:30:43.793890+00:00"
 }
