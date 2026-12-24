@@ -252,6 +252,7 @@
   "AOSSIE-Org/PictoPy#1936",
   "AOSSIE-Org/PictoPy#1937",
   "AOSSIE-Org/PictoPy#1938",
+  "AOSSIE-Org/PictoPy#1940",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1129,6 +1130,7 @@
   "OneBusAway/go-gtfs#134",
   "OneBusAway/go-gtfs#135",
   "OneBusAway/go-gtfs#139",
+  "OneBusAway/go-gtfs#140",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1713,6 +1715,7 @@
   "chaoss/CollectOSS#659",
   "chaoss/CollectOSS#660",
   "chaoss/CollectOSS#663",
+  "chaoss/CollectOSS#667",
   "chaoss/community#839",
   "chaoss/grimoirelab-core#228",
   "cncf/endusers#2167",
@@ -4329,7 +4332,9 @@
   "OWASP/www-project-mcp-top-10#44": ""
  },
  "free": [
-  "AOSSIE-Org/Resonate#938"
+  "AOSSIE-Org/PictoPy#1940",
+  "OneBusAway/go-gtfs#140",
+  "chaoss/CollectOSS#667"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4342,6 +4347,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T20:00:47.062709+00:00",
- "updated": "2026-12-24T20:00:47.062709+00:00"
+ "last_scan": "2026-12-24T20:15:33.144059+00:00",
+ "updated": "2026-12-24T20:15:33.144059+00:00"
 }
