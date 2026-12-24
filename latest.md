@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-24 19:30 UTC  
+Last run: 2026-12-24 19:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-24T18:15:43Z: **78** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-24T18:30:39Z: **76** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/openfoodfacts-server#15988](https://github.com/openfoodfacts/openfoodfacts-server/issues/15988) Cached product-list URLs can retain the hostname of the request that populated the cache
+- [OneBusAway/go-gtfs#139](https://github.com/OneBusAway/go-gtfs/issues/139) Interpolation can leave an untimed stop with arrival 0 and a filled departure

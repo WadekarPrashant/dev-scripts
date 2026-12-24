@@ -1127,6 +1127,7 @@
   "OneBusAway/go-gtfs#133",
   "OneBusAway/go-gtfs#134",
   "OneBusAway/go-gtfs#135",
+  "OneBusAway/go-gtfs#139",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -4317,10 +4318,14 @@
   "OWASP/DecodeBox#196": "enhancement",
   "OWASP/DecodeBox#195": "bug",
   "OWASP/Agentic-Evidence#124": "bug,needs-triage",
-  "OWASP/Agentic-Evidence#123": "bug,needs-triage"
+  "OWASP/Agentic-Evidence#123": "bug,needs-triage",
+  "OWASP/Nettacker#2052": "",
+  "OWASP/CheatSheetSeries#3341": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/Nettacker#2051": "",
+  "OWASP/cornucopia#3956": ""
  },
  "free": [
-  "openfoodfacts/openfoodfacts-server#15988"
+  "OneBusAway/go-gtfs#139"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4333,6 +4338,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T19:30:39.723999+00:00",
- "updated": "2026-12-24T19:30:39.723999+00:00"
+ "last_scan": "2026-12-24T19:45:28.719648+00:00",
+ "updated": "2026-12-24T19:45:28.719648+00:00"
 }
