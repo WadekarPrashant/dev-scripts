@@ -797,6 +797,7 @@
   "ML4SCI/DeepLense-AI-Scientist#893",
   "ML4SCI/DeepLense-AI-Scientist#895",
   "ML4SCI/DeepLense-AI-Scientist#898",
+  "ML4SCI/DeepLense-AI-Scientist#901",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1416,6 +1417,7 @@
   "RocketChat/EmbeddedChat#1507",
   "RocketChat/EmbeddedChat#1515",
   "RocketChat/EmbeddedChat#1524",
+  "RocketChat/EmbeddedChat#1525",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -4278,12 +4280,11 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#80": "",
   "OWASP/cve-lite-cli#2447": "bug,documentation",
   "OWASP/Nest#6353": "enhancement",
-  "OWASP/Nest#5662": "bug"
+  "OWASP/Nest#5662": "bug",
+  "OWASP/SecurityShepherd#1163": "Bug,Platform",
+  "OWASP/Nest#5661": "bug"
  },
- "free": [
-  "RocketChat/Rocket.Chat#44822",
-  "RocketChat/Rocket.Chat#44823"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4295,6 +4296,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T17:00:49.208811+00:00",
- "updated": "2026-12-24T17:00:49.208811+00:00"
+ "last_scan": "2026-12-24T17:15:44.324159+00:00",
+ "updated": "2026-12-24T17:15:44.324159+00:00"
 }
