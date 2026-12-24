@@ -1169,6 +1169,8 @@
   "OneBusAway/maglev#2570",
   "OneBusAway/maglev#2571",
   "OneBusAway/maglev#2574",
+  "OneBusAway/maglev#2577",
+  "OneBusAway/maglev#2578",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1346,6 +1348,7 @@
   "OneBusAway/wayfinder#889",
   "OneBusAway/wayfinder#890",
   "OneBusAway/wayfinder#892",
+  "OneBusAway/wayfinder#894",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -3010,6 +3013,7 @@
   "sugarlabs/musicblocks#11658",
   "sugarlabs/musicblocks#11660",
   "sugarlabs/musicblocks#11664",
+  "sugarlabs/musicblocks#11671",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4202,7 +4206,10 @@
   "OWASP/CheatSheetSeries#3338": "INTERNAL,WEBSITE",
   "OWASP/DecodeBox#193": "enhancement"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2577",
+  "sugarlabs/musicblocks#11671"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4214,6 +4221,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T12:15:32.149979+00:00",
- "updated": "2026-12-24T12:15:32.149979+00:00"
+ "last_scan": "2026-12-24T12:30:45.889846+00:00",
+ "updated": "2026-12-24T12:30:45.889846+00:00"
 }
