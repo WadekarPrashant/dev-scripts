@@ -147,6 +147,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#489",
   "AOSSIE-Org/OpenVerifiableLLM#491",
   "AOSSIE-Org/OpenVerifiableLLM#493",
+  "AOSSIE-Org/OpenVerifiableLLM#496",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -1421,6 +1422,7 @@
   "RocketChat/EmbeddedChat#1515",
   "RocketChat/EmbeddedChat#1524",
   "RocketChat/EmbeddedChat#1525",
+  "RocketChat/EmbeddedChat#1529",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -2271,6 +2273,7 @@
   "learningequality/kolibri-design-system#1451",
   "learningequality/kolibri-design-system#1457",
   "learningequality/kolibri-design-system#1460",
+  "learningequality/kolibri-design-system#1464",
   "learningequality/le-skills#199",
   "learningequality/le-skills#208",
   "learningequality/le-utils#267",
@@ -4301,9 +4304,7 @@
   "OWASP/cve-lite-cli#2451": "bug,needs triage,parser",
   "OWASP/legacy2mcp#70": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#15987"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4315,6 +4316,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T18:15:47.348949+00:00",
- "updated": "2026-12-24T18:15:47.348949+00:00"
+ "last_scan": "2026-12-24T18:31:01.171658+00:00",
+ "updated": "2026-12-24T18:31:01.171658+00:00"
 }
