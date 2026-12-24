@@ -757,6 +757,8 @@
   "ML4SCI/DeepLense-AI-Scientist#859",
   "ML4SCI/DeepLense-AI-Scientist#861",
   "ML4SCI/DeepLense-AI-Scientist#864",
+  "ML4SCI/DeepLense-AI-Scientist#865",
+  "ML4SCI/DeepLense-AI-Scientist#866",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -4127,8 +4129,7 @@
   "OWASP/cve-lite-cli#2425": "bug,needs triage"
  },
  "free": [
-  "CCExtractor/ccextractor#2600",
-  "CCExtractor/ccextractor#2601"
+  "ML4SCI/DeepLense-AI-Scientist#866"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4141,6 +4142,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T07:00:54.718731+00:00",
- "updated": "2026-12-24T07:00:54.718731+00:00"
+ "last_scan": "2026-12-24T07:15:29.772938+00:00",
+ "updated": "2026-12-24T07:15:29.772938+00:00"
 }
