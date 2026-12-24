@@ -1110,6 +1110,7 @@
   "OneBusAway/go-gtfs#125",
   "OneBusAway/go-gtfs#127",
   "OneBusAway/go-gtfs#128",
+  "OneBusAway/go-gtfs#131",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1182,6 +1183,9 @@
   "OneBusAway/maglev#2582",
   "OneBusAway/maglev#2583",
   "OneBusAway/maglev#2586",
+  "OneBusAway/maglev#2587",
+  "OneBusAway/maglev#2588",
+  "OneBusAway/maglev#2589",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -3042,6 +3046,8 @@
   "sugarlabs/musicblocks#11664",
   "sugarlabs/musicblocks#11671",
   "sugarlabs/musicblocks#11674",
+  "sugarlabs/musicblocks#11678",
+  "sugarlabs/musicblocks#11680",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4254,7 +4260,11 @@
   "OWASP/CheatSheetSeries#3339": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "openfoodfacts/openfoodfacts-server#15986"
+  "OneBusAway/go-gtfs#131",
+  "OneBusAway/maglev#2587",
+  "OneBusAway/maglev#2588",
+  "OneBusAway/maglev#2589",
+  "sugarlabs/musicblocks#11680"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4267,6 +4277,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T15:30:43.061944+00:00",
- "updated": "2026-12-24T15:30:43.061944+00:00"
+ "last_scan": "2026-12-24T15:45:28.603096+00:00",
+ "updated": "2026-12-24T15:45:28.603096+00:00"
 }
