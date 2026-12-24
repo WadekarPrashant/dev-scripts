@@ -483,6 +483,7 @@
   "ML4SCI/DeepLense#314",
   "ML4SCI/DeepLense#315",
   "ML4SCI/DeepLense#318",
+  "ML4SCI/DeepLense#319",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -1176,6 +1177,8 @@
   "OneBusAway/maglev#2577",
   "OneBusAway/maglev#2578",
   "OneBusAway/maglev#2580",
+  "OneBusAway/maglev#2582",
+  "OneBusAway/maglev#2583",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -4235,12 +4238,7 @@
   "OWASP/cve-lite-cli#2436": "enhancement,needs triage",
   "OWASP/Nest#6346": "bug"
  },
- "free": [
-  "OneBusAway/maglev#2580",
-  "RocketChat/EmbeddedChat#1524",
-  "kornia/kornia-rs#1928",
-  "sugarlabs/musicblocks-v4#1209"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4252,6 +4250,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T14:15:33.428385+00:00",
- "updated": "2026-12-24T14:15:33.428385+00:00"
+ "last_scan": "2026-12-24T14:30:42.484558+00:00",
+ "updated": "2026-12-24T14:30:42.484558+00:00"
 }
