@@ -2561,6 +2561,7 @@
   "openfoodfacts/openfoodfacts-web#1219",
   "openfoodfacts/openfoodfacts-web#1222",
   "openfoodfacts/openfoodfacts-web#1224",
+  "openfoodfacts/openfoodfacts-web#1226",
   "openfoodfacts/products-catalog#11",
   "openfoodfacts/products-catalog#12",
   "openfoodfacts/products-catalog#13",
@@ -4058,14 +4059,7 @@
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage"
  },
- "free": [
-  "OneBusAway/watchdog#688",
-  "OneBusAway/watchdog#689",
-  "OneBusAway/watchdog#690",
-  "OneBusAway/watchdog#691",
-  "OneBusAway/wayfinder#889",
-  "sugarlabs/musicblocks#11637"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4077,6 +4071,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T00:15:28.538734+00:00",
- "updated": "2026-12-24T00:15:28.538734+00:00"
+ "last_scan": "2026-12-24T00:30:43.287640+00:00",
+ "updated": "2026-12-24T00:30:43.287640+00:00"
 }
