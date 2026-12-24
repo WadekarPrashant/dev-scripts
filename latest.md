@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-24 08:30 UTC  
+Last run: 2026-12-24 08:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-24T07:15:30Z: **95** new, **6** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-24T07:30:42Z: **91** new, **3** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [CircuitVerse/cv-frontend-vue#1737](https://github.com/CircuitVerse/cv-frontend-vue/issues/1737) Bug: Vue simulator mounts more than once due to dynamic webfontloader import
+- [CircuitVerse/CircuitVerse#8575](https://github.com/CircuitVerse/CircuitVerse/issues/8575) 🐞 Bug: PendingInvitationMailer crashes with ActionView::Template::Error for organization invitations
