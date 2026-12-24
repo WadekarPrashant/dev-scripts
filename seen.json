@@ -1855,6 +1855,7 @@
   "jenkinsci/docker-workflow-plugin#814",
   "jenkinsci/docker-workflow-plugin#816",
   "jenkinsci/docker-workflow-plugin#818",
+  "jenkinsci/docker-workflow-plugin#824",
   "jenkinsci/dockerhub-notification-plugin#112",
   "jenkinsci/ec2-fleet-plugin#610",
   "jenkinsci/ec2-fleet-plugin#612",
@@ -1964,6 +1965,7 @@
   "jenkinsci/pipeline-graph-view-plugin#1629",
   "jenkinsci/pipeline-graph-view-plugin#1632",
   "jenkinsci/pipeline-utility-steps-plugin#514",
+  "jenkinsci/pollscm-plugin#98",
   "jenkinsci/proxmox-cloud-plugin#63",
   "jenkinsci/proxmox-cloud-plugin#64",
   "jenkinsci/proxmox-cloud-plugin#65",
@@ -4249,7 +4251,10 @@
   "OWASP/Nest#6349": "bug",
   "OWASP/CheatSheetSeries#3339": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
- "free": [],
+ "free": [
+  "jenkinsci/docker-workflow-plugin#824",
+  "jenkinsci/pollscm-plugin#98"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4261,6 +4266,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T15:00:51.908256+00:00",
- "updated": "2026-12-24T15:00:51.908256+00:00"
+ "last_scan": "2026-12-24T15:15:44.418005+00:00",
+ "updated": "2026-12-24T15:15:44.418005+00:00"
 }
