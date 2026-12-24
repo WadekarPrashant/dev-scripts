@@ -1125,6 +1125,7 @@
   "OneBusAway/maglev#2563",
   "OneBusAway/maglev#2564",
   "OneBusAway/maglev#2567",
+  "OneBusAway/maglev#2570",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -4077,7 +4078,8 @@
   "OWASP/cve-lite-cli#2419": "bug,needs triage",
   "OWASP/CheatSheetSeries#3333": "ACK_WAITING,HELP_WANTED,NEW_CS",
   "OWASP/cve-lite-cli#2422": "bug,needs triage",
-  "OWASP/www-project-non-human-identities-top-10#50": ""
+  "OWASP/www-project-non-human-identities-top-10#50": "",
+  "OWASP/Nest#6333": "bug,frontend,gsoc2027:pre"
  },
  "free": [],
  "claimable_seen": [
@@ -4091,6 +4093,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T03:45:30.133188+00:00",
- "updated": "2026-12-24T03:45:30.133188+00:00"
+ "last_scan": "2026-12-24T04:00:46.376975+00:00",
+ "updated": "2026-12-24T04:00:46.376975+00:00"
 }
