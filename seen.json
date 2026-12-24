@@ -1175,6 +1175,7 @@
   "OneBusAway/maglev#2574",
   "OneBusAway/maglev#2577",
   "OneBusAway/maglev#2578",
+  "OneBusAway/maglev#2580",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1394,6 +1395,7 @@
   "RocketChat/EmbeddedChat#1505",
   "RocketChat/EmbeddedChat#1507",
   "RocketChat/EmbeddedChat#1515",
+  "RocketChat/EmbeddedChat#1524",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -2066,6 +2068,7 @@
   "kornia/kornia-rs#1879",
   "kornia/kornia-rs#1900",
   "kornia/kornia-rs#1908",
+  "kornia/kornia-rs#1928",
   "kornia/kornia-slam#327",
   "kornia/kornia-slam#333",
   "kornia/kornia-slam#334",
@@ -3047,6 +3050,7 @@
   "sugarlabs/musicblocks-v4#1193",
   "sugarlabs/musicblocks-v4#1196",
   "sugarlabs/musicblocks-v4#1200",
+  "sugarlabs/musicblocks-v4#1209",
   "sugarlabs/speak-ai#156",
   "sugarlabs/www-v2#1141",
   "sugarlabs/www-v2#1143",
@@ -4228,13 +4232,14 @@
   "OWASP/legacy2mcp#138": "documentation,help wanted,legacy-tech",
   "OWASP/legacy2mcp#137": "documentation,help wanted,legacy-tech",
   "OWASP/cve-lite-cli#2437": "bug,needs triage",
-  "OWASP/cve-lite-cli#2436": "enhancement,needs triage"
+  "OWASP/cve-lite-cli#2436": "enhancement,needs triage",
+  "OWASP/Nest#6346": "bug"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1294",
-  "apache/gravitino#16055",
-  "openfoodfacts/openfoodfacts-server#15982",
-  "sugarlabs/musicblocks#11674"
+  "OneBusAway/maglev#2580",
+  "RocketChat/EmbeddedChat#1524",
+  "kornia/kornia-rs#1928",
+  "sugarlabs/musicblocks-v4#1209"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4247,6 +4252,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T14:00:56.602369+00:00",
- "updated": "2026-12-24T14:00:56.602369+00:00"
+ "last_scan": "2026-12-24T14:15:33.428385+00:00",
+ "updated": "2026-12-24T14:15:33.428385+00:00"
 }
