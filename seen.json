@@ -4085,7 +4085,9 @@
   "OWASP/Nest#6333": "bug,frontend,gsoc2027:pre",
   "OWASP/Agentic-Evidence#121": "",
   "OWASP/Nest#6334": "bug",
-  "OWASP/DecodeBox#187": "bug"
+  "OWASP/DecodeBox#187": "bug",
+  "OWASP/cve-lite-cli#2423": "bug,needs triage",
+  "OWASP/Nest#6335": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -4099,6 +4101,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T04:45:28.178802+00:00",
- "updated": "2026-12-24T04:45:28.178802+00:00"
+ "last_scan": "2026-12-24T05:00:53.710824+00:00",
+ "updated": "2026-12-24T05:00:53.710824+00:00"
 }
