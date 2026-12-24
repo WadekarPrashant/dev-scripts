@@ -409,6 +409,7 @@
   "CircuitVerse/CircuitVerse#8568",
   "CircuitVerse/CircuitVerse#8570",
   "CircuitVerse/CircuitVerse#8571",
+  "CircuitVerse/CircuitVerse#8572",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -1206,6 +1207,7 @@
   "OneBusAway/otpkit#216",
   "OneBusAway/otpkit#217",
   "OneBusAway/otpkit#218",
+  "OneBusAway/otpkit#224",
   "OneBusAway/sidecar#224",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
@@ -1262,6 +1264,7 @@
   "OneBusAway/vehicle-positions#1274",
   "OneBusAway/vehicle-positions#1276",
   "OneBusAway/vehicle-positions#1279",
+  "OneBusAway/vehicle-positions#1286",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -4113,12 +4116,12 @@
   "OWASP/CheatSheetSeries#3334": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/legacy2mcp#109": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/legacy2mcp#106": "adapter,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/Nest#5909": "bug"
+  "OWASP/Nest#5909": "bug",
+  "OWASP/CTEM-Blueprint#11": ""
  },
  "free": [
-  "OneBusAway/go-gtfs#127",
-  "OneBusAway/onebusaway-ios#2784",
-  "openfoodfacts/openfoodfacts-server#15975"
+  "OneBusAway/otpkit#224",
+  "OneBusAway/vehicle-positions#1286"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4131,6 +4134,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T06:30:42.741220+00:00",
- "updated": "2026-12-24T06:30:42.741220+00:00"
+ "last_scan": "2026-12-24T06:45:28.885217+00:00",
+ "updated": "2026-12-24T06:45:28.885217+00:00"
 }
