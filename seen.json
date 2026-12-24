@@ -4343,7 +4343,19 @@
   "OWASP/OpenCRE#1301": "",
   "OWASP/Nettacker#2053": "",
   "OWASP/cornucopia#3957": "",
-  "OWASP/cornucopia#3958": ""
+  "OWASP/cornucopia#3958": "",
+  "OWASP/SecurityShepherd#1177": "Enhancement,Platform",
+  "OWASP/SecurityShepherd#1176": "Enhancement,Platform",
+  "OWASP/SecurityShepherd#1172": "Levels,Platform",
+  "OWASP/SecurityShepherd#1171": "Platform",
+  "OWASP/SecurityShepherd#1170": "Platform",
+  "OWASP/SecurityShepherd#1169": "Platform",
+  "OWASP/SecurityShepherd#1168": "Platform",
+  "OWASP/SecurityShepherd#1167": "Platform",
+  "OWASP/SecurityShepherd#1166": "Platform",
+  "OWASP/SecurityShepherd#1165": "Bug,Platform",
+  "OWASP/SecurityShepherd#839": "Platform",
+  "OWASP/SecurityShepherd#815": "Platform"
  },
  "free": [],
  "claimable_seen": [
@@ -4357,6 +4369,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T23:30:37.141366+00:00",
- "updated": "2026-12-24T23:30:37.141366+00:00"
+ "last_scan": "2026-12-24T23:45:44.515952+00:00",
+ "updated": "2026-12-24T23:45:44.515952+00:00"
 }
