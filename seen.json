@@ -1067,6 +1067,7 @@
   "OneBusAway/go-gtfs#119",
   "OneBusAway/go-gtfs#121",
   "OneBusAway/go-gtfs#125",
+  "OneBusAway/go-gtfs#127",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1131,6 +1132,7 @@
   "OneBusAway/maglev#2564",
   "OneBusAway/maglev#2567",
   "OneBusAway/maglev#2570",
+  "OneBusAway/maglev#2571",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1193,6 +1195,7 @@
   "OneBusAway/onebusaway-ios#2777",
   "OneBusAway/onebusaway-ios#2778",
   "OneBusAway/onebusaway-ios#2780",
+  "OneBusAway/onebusaway-ios#2784",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1572,6 +1575,7 @@
   "apache/polaris#6497",
   "apache/seatunnel#14177",
   "apache/seatunnel#14192",
+  "apache/seatunnel#14249",
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/stormcrawler#2353",
@@ -2558,6 +2562,7 @@
   "openfoodfacts/openfoodfacts-server#15967",
   "openfoodfacts/openfoodfacts-server#15971",
   "openfoodfacts/openfoodfacts-server#15974",
+  "openfoodfacts/openfoodfacts-server#15975",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -4105,16 +4110,15 @@
   "OWASP/DecodeBox#189": "bug",
   "OWASP/DecodeBox#192": "enhancement",
   "OWASP/DecodeBox#191": "enhancement",
-  "OWASP/CheatSheetSeries#3334": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3334": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/legacy2mcp#109": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/legacy2mcp#106": "adapter,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/Nest#5909": "bug"
  },
  "free": [
-  "apache/hudi-rs#1439",
-  "apache/hudi-rs#1440",
-  "apache/hudi-rs#1441",
-  "apache/hudi-rs#1442",
-  "apache/hudi-rs#1443",
-  "apache/hudi-rs#1444",
-  "openfoodfacts/openfoodfacts-server#15974"
+  "OneBusAway/go-gtfs#127",
+  "OneBusAway/onebusaway-ios#2784",
+  "openfoodfacts/openfoodfacts-server#15975"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4127,6 +4131,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-24T06:15:51.104658+00:00",
- "updated": "2026-12-24T06:15:51.104658+00:00"
+ "last_scan": "2026-12-24T06:30:42.741220+00:00",
+ "updated": "2026-12-24T06:30:42.741220+00:00"
 }
