@@ -160,12 +160,14 @@
   "AOSSIE-Org/OpenVerifiableLLM#498",
   "AOSSIE-Org/OpenVerifiableLLM#499",
   "AOSSIE-Org/OpenVerifiableLLM#500",
+  "AOSSIE-Org/OpenVerifiableLLM#503",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
   "AOSSIE-Org/Perspective#201",
   "AOSSIE-Org/Perspective#203",
   "AOSSIE-Org/Perspective#205",
+  "AOSSIE-Org/Perspective#206",
   "AOSSIE-Org/PictoPy#1786",
   "AOSSIE-Org/PictoPy#1787",
   "AOSSIE-Org/PictoPy#1788",
@@ -2628,6 +2630,7 @@
   "ohcnetwork/care#3936",
   "ohcnetwork/care#3940",
   "ohcnetwork/care#3942",
+  "ohcnetwork/care#3946",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -4559,7 +4562,10 @@
   "OWASP/Nest#6366": "bug",
   "OWASP/Nest#6367": "",
   "OWASP/cornucopia#3969": "",
-  "OWASP/Nest#2845": "enhancement"
+  "OWASP/Nest#2845": "enhancement",
+  "OWASP/cve-lite-cli#2465": "bug,needs triage,parser",
+  "OWASP/cornucopia#3972": "",
+  "OWASP/cornucopia#3971": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4573,6 +4579,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T11:00:50.075344+00:00",
- "updated": "2026-12-25T11:00:50.075344+00:00"
+ "last_scan": "2026-12-25T11:15:26.796319+00:00",
+ "updated": "2026-12-25T11:15:26.796319+00:00"
 }
