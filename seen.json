@@ -1715,6 +1715,8 @@
   "apache/hudi-rs#1501",
   "apache/hudi-rs#1504",
   "apache/hudi-rs#1506",
+  "apache/hudi-rs#1510",
+  "apache/hudi-rs#1513",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -3226,6 +3228,8 @@
   "sugarlabs/musicblocks#11717",
   "sugarlabs/musicblocks#11719",
   "sugarlabs/musicblocks#11721",
+  "sugarlabs/musicblocks#11723",
+  "sugarlabs/musicblocks#11724",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4539,10 +4543,11 @@
   "OWASP/Nettacker#2055": "",
   "OWASP/Nest#6363": "",
   "OWASP/cve-lite-cli#2462": "bug,needs triage",
-  "OWASP/www-project-mcp-top-10#87": ""
+  "OWASP/www-project-mcp-top-10#87": "",
+  "OWASP/cve-lite-cli#2463": "bug,needs triage,parser"
  },
  "free": [
-  "AOSSIE-Org/Template-Repo#182"
+  "apache/hudi-rs#1513"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4555,6 +4560,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T09:30:40.546454+00:00",
- "updated": "2026-12-25T09:30:40.546454+00:00"
+ "last_scan": "2026-12-25T09:45:27.188120+00:00",
+ "updated": "2026-12-25T09:45:27.188120+00:00"
 }
