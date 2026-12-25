@@ -353,6 +353,7 @@
   "AOSSIE-Org/Rein#720",
   "AOSSIE-Org/Rein#724",
   "AOSSIE-Org/Rein#726",
+  "AOSSIE-Org/Rein#727",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -849,6 +850,7 @@
   "ML4SCI/DeepLense-AI-Scientist#940",
   "ML4SCI/DeepLense-AI-Scientist#941",
   "ML4SCI/DeepLense-AI-Scientist#942",
+  "ML4SCI/DeepLense-AI-Scientist#943",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1510,6 +1512,7 @@
   "RocketChat/EmbeddedChat#1525",
   "RocketChat/EmbeddedChat#1529",
   "RocketChat/EmbeddedChat#1530",
+  "RocketChat/EmbeddedChat#1535",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1832,6 +1835,7 @@
   "elastic/isomer#693",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
+  "gc-os-ai/pyaptamer#869",
   "git/git-scm.com#2269",
   "godotengine/godot#125868",
   "godotengine/godot#125872",
@@ -2229,6 +2233,7 @@
   "konflux-ci/tekton-integration-catalog#372",
   "konflux-ci/tekton-integration-catalog#376",
   "konflux-ci/tekton-integration-catalog#379",
+  "kornia/kornia#7145",
   "kornia/kornia-rs#1488",
   "kornia/kornia-rs#1649",
   "kornia/kornia-rs#1798",
@@ -2651,6 +2656,7 @@
   "ohcnetwork/care_fe#17706",
   "ohcnetwork/care_fe#17711",
   "ohcnetwork/care_fe#17715",
+  "ohcnetwork/care_fe#17716",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -4565,9 +4571,13 @@
   "OWASP/Nest#2845": "enhancement",
   "OWASP/cve-lite-cli#2465": "bug,needs triage,parser",
   "OWASP/cornucopia#3972": "",
-  "OWASP/cornucopia#3971": ""
+  "OWASP/cornucopia#3971": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#95": "",
+  "OWASP/Nest#6369": "bug"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Rein#727"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4579,6 +4589,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T11:15:26.796319+00:00",
- "updated": "2026-12-25T11:15:26.796319+00:00"
+ "last_scan": "2026-12-25T11:30:38.554100+00:00",
+ "updated": "2026-12-25T11:30:38.554100+00:00"
 }
