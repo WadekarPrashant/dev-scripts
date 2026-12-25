@@ -267,6 +267,7 @@
   "AOSSIE-Org/PictoPy#1941",
   "AOSSIE-Org/PictoPy#1942",
   "AOSSIE-Org/PictoPy#1943",
+  "AOSSIE-Org/PictoPy#1944",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -4516,7 +4517,7 @@
   "OWASP/DockSec#248": "difficulty: easy,documentation,good first issue,triaged",
   "OWASP/DockSec#247": "core,difficulty: easy,enhancement,good first issue,reports,triaged",
   "OWASP/Nest#6362": "bug",
-  "OWASP/cve-lite-cli#2461": "bug,needs triage",
+  "OWASP/cve-lite-cli#2461": "bug",
   "OWASP/Nettacker#1436": "",
   "OWASP/DockSec#295": "core,difficulty: medium,enhancement,help wanted,triaged",
   "OWASP/DockSec#294": "core,difficulty: medium,enhancement,help wanted,triaged",
@@ -4548,14 +4549,14 @@
   "OWASP/Nest#6363": "",
   "OWASP/cve-lite-cli#2462": "bug,needs triage",
   "OWASP/www-project-mcp-top-10#87": "",
-  "OWASP/cve-lite-cli#2463": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2463": "bug,parser",
   "OWASP/cornucopia#3967": "",
   "OWASP/Nest#6365": "bug",
-  "OWASP/Nest#6364": "bug"
+  "OWASP/Nest#6364": "bug",
+  "OWASP/Nest#6366": "bug"
  },
  "free": [
-  "apache/hudi-rs#1516",
-  "apache/hudi-rs#1517"
+  "AOSSIE-Org/PictoPy#1944"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4568,6 +4569,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T10:15:40.584624+00:00",
- "updated": "2026-12-25T10:15:40.584624+00:00"
+ "last_scan": "2026-12-25T10:30:56.721028+00:00",
+ "updated": "2026-12-25T10:30:56.721028+00:00"
 }
