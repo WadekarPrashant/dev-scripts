@@ -875,6 +875,7 @@
   "ML4SCI/DeepLense-AI-Scientist#954",
   "ML4SCI/DeepLense-AI-Scientist#955",
   "ML4SCI/DeepLense-AI-Scientist#957",
+  "ML4SCI/DeepLense-AI-Scientist#962",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -4730,10 +4731,7 @@
   "OWASP/Nest#3175": "bug,enhancement",
   "OWASP/wstg#1915": "bug,good first issue,revise"
  },
- "free": [
-  "sugarlabs/Sugar-activity-on-Demand#51",
-  "sugarlabs/musicblocks#11772"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4745,6 +4743,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T19:15:26.684743+00:00",
- "updated": "2026-12-25T19:15:26.684743+00:00"
+ "last_scan": "2026-12-25T19:30:46.600436+00:00",
+ "updated": "2026-12-25T19:30:46.600436+00:00"
 }
