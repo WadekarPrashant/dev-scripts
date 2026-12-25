@@ -1400,6 +1400,7 @@
   "OneBusAway/wayfinder#890",
   "OneBusAway/wayfinder#892",
   "OneBusAway/wayfinder#894",
+  "OneBusAway/wayfinder#896",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -4378,6 +4379,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T02:30:39.059873+00:00",
- "updated": "2026-12-25T02:30:39.059873+00:00"
+ "last_scan": "2026-12-25T02:45:28.587518+00:00",
+ "updated": "2026-12-25T02:45:28.587518+00:00"
 }
