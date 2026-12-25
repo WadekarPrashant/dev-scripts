@@ -864,6 +864,7 @@
   "ML4SCI/DeepLense-AI-Scientist#952",
   "ML4SCI/DeepLense-AI-Scientist#953",
   "ML4SCI/DeepLense-AI-Scientist#954",
+  "ML4SCI/DeepLense-AI-Scientist#955",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1205,6 +1206,24 @@
   "OneBusAway/go-gtfs#178",
   "OneBusAway/go-gtfs#183",
   "OneBusAway/go-gtfs#196",
+  "OneBusAway/go-gtfs#197",
+  "OneBusAway/go-gtfs#198",
+  "OneBusAway/go-gtfs#199",
+  "OneBusAway/go-gtfs#200",
+  "OneBusAway/go-gtfs#201",
+  "OneBusAway/go-gtfs#202",
+  "OneBusAway/go-gtfs#203",
+  "OneBusAway/go-gtfs#212",
+  "OneBusAway/go-gtfs#213",
+  "OneBusAway/go-gtfs#214",
+  "OneBusAway/go-gtfs#215",
+  "OneBusAway/go-gtfs#220",
+  "OneBusAway/go-gtfs#221",
+  "OneBusAway/go-gtfs#222",
+  "OneBusAway/go-gtfs#223",
+  "OneBusAway/go-gtfs#224",
+  "OneBusAway/go-gtfs#225",
+  "OneBusAway/go-gtfs#233",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1495,6 +1514,7 @@
   "OneBusAway/wayfinder#894",
   "OneBusAway/wayfinder#896",
   "OneBusAway/wayfinder#898",
+  "OneBusAway/wayfinder#899",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -4638,11 +4658,10 @@
   "OWASP/Nest#6371": "",
   "OWASP/OpenCRE#1164": "",
   "OWASP/OpenCRE#815": "",
-  "OWASP/AISVS#1295": ""
+  "OWASP/AISVS#1295": "",
+  "OWASP/AISVS#1296": ""
  },
- "free": [
-  "RocketChat/Rocket.Chat#44841"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4654,6 +4673,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T15:45:28.851012+00:00",
- "updated": "2026-12-25T15:45:28.851012+00:00"
+ "last_scan": "2026-12-25T16:00:47.841706+00:00",
+ "updated": "2026-12-25T16:00:47.841706+00:00"
 }
