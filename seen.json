@@ -1630,6 +1630,10 @@
   "apache/hudi-rs#1442",
   "apache/hudi-rs#1443",
   "apache/hudi-rs#1444",
+  "apache/hudi-rs#1461",
+  "apache/hudi-rs#1462",
+  "apache/hudi-rs#1463",
+  "apache/hudi-rs#1464",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4361,7 +4365,12 @@
   "OWASP/SecurityShepherd#839": "Platform",
   "OWASP/SecurityShepherd#815": "Platform"
  },
- "free": [],
+ "free": [
+  "apache/hudi-rs#1461",
+  "apache/hudi-rs#1462",
+  "apache/hudi-rs#1463",
+  "apache/hudi-rs#1464"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4373,6 +4382,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T01:15:28.155570+00:00",
- "updated": "2026-12-25T01:15:28.155570+00:00"
+ "last_scan": "2026-12-25T01:30:40.233623+00:00",
+ "updated": "2026-12-25T01:30:40.233623+00:00"
 }
