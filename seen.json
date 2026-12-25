@@ -368,6 +368,7 @@
   "AOSSIE-Org/SkillBot#74",
   "AOSSIE-Org/SkillBot#76",
   "AOSSIE-Org/SkillBot#81",
+  "AOSSIE-Org/SkillBot#91",
   "AOSSIE-Org/SocialShareButton#274",
   "AOSSIE-Org/SupportUsButton#51",
   "AOSSIE-Org/Template-Repo#182",
@@ -1194,6 +1195,13 @@
   "OneBusAway/go-gtfs#151",
   "OneBusAway/go-gtfs#162",
   "OneBusAway/go-gtfs#165",
+  "OneBusAway/go-gtfs#167",
+  "OneBusAway/go-gtfs#168",
+  "OneBusAway/go-gtfs#169",
+  "OneBusAway/go-gtfs#170",
+  "OneBusAway/go-gtfs#178",
+  "OneBusAway/go-gtfs#183",
+  "OneBusAway/go-gtfs#196",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1276,6 +1284,8 @@
   "OneBusAway/maglev#2600",
   "OneBusAway/maglev#2601",
   "OneBusAway/maglev#2602",
+  "OneBusAway/maglev#2603",
+  "OneBusAway/maglev#2605",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2660,6 +2670,7 @@
   "ohcnetwork/care#3942",
   "ohcnetwork/care#3946",
   "ohcnetwork/care#3948",
+  "ohcnetwork/care#3950",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -4618,7 +4629,8 @@
   "OWASP/OpenCRE#815": ""
  },
  "free": [
-  "apache/hudi-rs#1543"
+  "OneBusAway/go-gtfs#170",
+  "OneBusAway/maglev#2605"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4631,6 +4643,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T14:30:39.927020+00:00",
- "updated": "2026-12-25T14:30:39.927020+00:00"
+ "last_scan": "2026-12-25T14:45:29.158678+00:00",
+ "updated": "2026-12-25T14:45:29.158678+00:00"
 }
