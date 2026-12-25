@@ -361,6 +361,7 @@
   "AOSSIE-Org/SkillBot#81",
   "AOSSIE-Org/SocialShareButton#274",
   "AOSSIE-Org/SupportUsButton#51",
+  "AOSSIE-Org/Template-Repo#182",
   "AOSSIE-Org/ThruBox-Client#90",
   "AOSSIE-Org/ThruBox-Server#88",
   "AOSSIE-Org/ThruBox-Server#90",
@@ -4540,7 +4541,9 @@
   "OWASP/cve-lite-cli#2462": "bug,needs triage",
   "OWASP/www-project-mcp-top-10#87": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Template-Repo#182"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4552,6 +4555,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T09:15:38.571540+00:00",
- "updated": "2026-12-25T09:15:38.571540+00:00"
+ "last_scan": "2026-12-25T09:30:40.546454+00:00",
+ "updated": "2026-12-25T09:30:40.546454+00:00"
 }
