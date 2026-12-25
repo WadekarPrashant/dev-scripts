@@ -268,6 +268,7 @@
   "AOSSIE-Org/PictoPy#1942",
   "AOSSIE-Org/PictoPy#1943",
   "AOSSIE-Org/PictoPy#1944",
+  "AOSSIE-Org/PictoPy#1945",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1619,6 +1620,7 @@
   "RocketChat/Rocket.Chat#44822",
   "RocketChat/Rocket.Chat#44823",
   "RocketChat/Rocket.Chat#44835",
+  "RocketChat/Rocket.Chat#44838",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -4553,11 +4555,11 @@
   "OWASP/cornucopia#3967": "",
   "OWASP/Nest#6365": "bug",
   "OWASP/Nest#6364": "bug",
-  "OWASP/Nest#6366": "bug"
+  "OWASP/Nest#6366": "bug",
+  "OWASP/Nest#6367": "",
+  "OWASP/cornucopia#3969": ""
  },
- "free": [
-  "AOSSIE-Org/PictoPy#1944"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4569,6 +4571,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T10:30:56.721028+00:00",
- "updated": "2026-12-25T10:30:56.721028+00:00"
+ "last_scan": "2026-12-25T10:45:29.187213+00:00",
+ "updated": "2026-12-25T10:45:29.187213+00:00"
 }
