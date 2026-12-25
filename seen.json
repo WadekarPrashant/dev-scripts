@@ -878,6 +878,7 @@
   "ML4SCI/DeepLense-AI-Scientist#955",
   "ML4SCI/DeepLense-AI-Scientist#957",
   "ML4SCI/DeepLense-AI-Scientist#962",
+  "ML4SCI/DeepLense-AI-Scientist#963",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1747,6 +1748,8 @@
   "Submitty/Submitty#13819",
   "apache/airflow-site#1768",
   "apache/beam#41764",
+  "apache/caldera#3490",
+  "apache/caldera#3491",
   "apache/camel-k#7009",
   "apache/camel-k#7023",
   "apache/camel-k#7024",
@@ -4749,7 +4752,8 @@
   "OWASP/cve-lite-cli#2485": "bug,needs triage,question"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1320"
+  "apache/caldera#3490",
+  "apache/caldera#3491"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4762,6 +4766,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T20:30:39.013726+00:00",
- "updated": "2026-12-25T20:30:39.013726+00:00"
+ "last_scan": "2026-12-25T20:45:25.813446+00:00",
+ "updated": "2026-12-25T20:45:25.813446+00:00"
 }
