@@ -853,6 +853,8 @@
   "ML4SCI/DeepLense-AI-Scientist#941",
   "ML4SCI/DeepLense-AI-Scientist#942",
   "ML4SCI/DeepLense-AI-Scientist#943",
+  "ML4SCI/DeepLense-AI-Scientist#947",
+  "ML4SCI/DeepLense-AI-Scientist#948",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -2192,6 +2194,7 @@
   "jenkinsci/swarm-agents-cloud-plugin#46",
   "jenkinsci/templating-engine-plugin#357",
   "jenkinsci/test-results-analyzer-plugin#298",
+  "jenkinsci/test-results-analyzer-plugin#299",
   "jenkinsci/user-guide-ai-chatbot-plugin#166",
   "jenkinsci/user-guide-ai-chatbot-plugin#167",
   "jenkinsci/user-guide-ai-chatbot-plugin#170",
@@ -3257,6 +3260,7 @@
   "sugarlabs/musicblocks#11729",
   "sugarlabs/musicblocks#11732",
   "sugarlabs/musicblocks#11733",
+  "sugarlabs/musicblocks#11737",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4589,7 +4593,7 @@
   "OWASP/cornucopia#3977": ""
  },
  "free": [
-  "kornia/kornia-slam#428"
+  "sugarlabs/musicblocks#11737"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4602,6 +4606,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T12:30:41.385392+00:00",
- "updated": "2026-12-25T12:30:41.385392+00:00"
+ "last_scan": "2026-12-25T12:45:29.643900+00:00",
+ "updated": "2026-12-25T12:45:29.643900+00:00"
 }
