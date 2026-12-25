@@ -1490,6 +1490,7 @@
   "OneBusAway/vehicle-positions#1315",
   "OneBusAway/vehicle-positions#1316",
   "OneBusAway/vehicle-positions#1317",
+  "OneBusAway/vehicle-positions#1320",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -3377,6 +3378,7 @@
   "sugarlabs/musicblocks#11765",
   "sugarlabs/musicblocks#11766",
   "sugarlabs/musicblocks#11772",
+  "sugarlabs/musicblocks#11777",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4742,10 +4744,12 @@
   "OWASP/cve-lite-cli#2484": "bug,needs triage,parser",
   "OWASP/www-project-agentic-skills-top-10#71": "",
   "OWASP/Nest#3249": "bug,enhancement",
-  "OWASP/ASVS#3490": ""
+  "OWASP/ASVS#3490": "",
+  "OWASP/Nettacker#2063": "",
+  "OWASP/cve-lite-cli#2485": "bug,needs triage,question"
  },
  "free": [
-  "apache/hudi-rs#1577"
+  "OneBusAway/vehicle-positions#1320"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4758,6 +4762,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T20:15:33.933497+00:00",
- "updated": "2026-12-25T20:15:33.933497+00:00"
+ "last_scan": "2026-12-25T20:30:39.013726+00:00",
+ "updated": "2026-12-25T20:30:39.013726+00:00"
 }

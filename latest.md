@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-25 20:15 UTC  
+Last run: 2026-12-25 20:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-25T19:00:49Z: **65** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-25T19:15:33Z: **67** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [apache/hudi-rs#1577](https://github.com/apache/hudi-rs/issues/1577) **[beginner]** IGNORE_DEFAULTS partial updates return an old value or null when log records have fewer columns than the table
+- [OneBusAway/vehicle-positions#1320](https://github.com/OneBusAway/vehicle-positions/issues/1320) admin: keep alert search text across the auto-refresh; drop unused cleared-alert queries
