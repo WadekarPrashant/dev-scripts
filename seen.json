@@ -254,6 +254,7 @@
   "AOSSIE-Org/PictoPy#1937",
   "AOSSIE-Org/PictoPy#1938",
   "AOSSIE-Org/PictoPy#1940",
+  "AOSSIE-Org/PictoPy#1941",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -1304,6 +1305,7 @@
   "OneBusAway/sidecar#227",
   "OneBusAway/sidecar#228",
   "OneBusAway/sidecar#229",
+  "OneBusAway/sidecar#233",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -4389,10 +4391,14 @@
   "OWASP/www-project-devsecops-automation-matrix#2": "",
   "OWASP/www-project-explainable-AI#2": "",
   "OWASP/www-project-explainable-AI#1": "",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#94": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#94": "",
+  "OWASP/Nest#6357": "bug",
+  "OWASP/Agentic-Evidence#126": "needs-adr,schema",
+  "OWASP/Agentic-Evidence#125": "research"
  },
  "free": [
-  "AOSSIE-Org/Rein#724"
+  "AOSSIE-Org/PictoPy#1941",
+  "OneBusAway/sidecar#233"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4405,6 +4411,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T05:15:27.106243+00:00",
- "updated": "2026-12-25T05:15:27.106243+00:00"
+ "last_scan": "2026-12-25T05:30:39.727996+00:00",
+ "updated": "2026-12-25T05:30:39.727996+00:00"
 }
