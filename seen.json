@@ -843,6 +843,7 @@
   "ML4SCI/DeepLense-AI-Scientist#939",
   "ML4SCI/DeepLense-AI-Scientist#940",
   "ML4SCI/DeepLense-AI-Scientist#941",
+  "ML4SCI/DeepLense-AI-Scientist#942",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1718,6 +1719,8 @@
   "apache/hudi-rs#1506",
   "apache/hudi-rs#1510",
   "apache/hudi-rs#1513",
+  "apache/hudi-rs#1516",
+  "apache/hudi-rs#1517",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4546,10 +4549,13 @@
   "OWASP/cve-lite-cli#2462": "bug,needs triage",
   "OWASP/www-project-mcp-top-10#87": "",
   "OWASP/cve-lite-cli#2463": "bug,needs triage,parser",
-  "OWASP/cornucopia#3967": ""
+  "OWASP/cornucopia#3967": "",
+  "OWASP/Nest#6365": "bug",
+  "OWASP/Nest#6364": "bug"
  },
  "free": [
-  "OneBusAway/go-gtfs#162"
+  "apache/hudi-rs#1516",
+  "apache/hudi-rs#1517"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4562,6 +4568,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T10:00:53.629361+00:00",
- "updated": "2026-12-25T10:00:53.629361+00:00"
+ "last_scan": "2026-12-25T10:15:40.584624+00:00",
+ "updated": "2026-12-25T10:15:40.584624+00:00"
 }
