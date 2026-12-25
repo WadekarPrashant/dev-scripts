@@ -1271,6 +1271,7 @@
   "OneBusAway/maglev#2599",
   "OneBusAway/maglev#2600",
   "OneBusAway/maglev#2601",
+  "OneBusAway/maglev#2602",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1738,6 +1739,8 @@
   "apache/hudi-rs#1516",
   "apache/hudi-rs#1517",
   "apache/hudi-rs#1528",
+  "apache/hudi-rs#1535",
+  "apache/hudi-rs#1537",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -2684,6 +2687,7 @@
   "openfoodfacts/folksonomy_api#443",
   "openfoodfacts/folksonomy_api#445",
   "openfoodfacts/folksonomy_api#448",
+  "openfoodfacts/folksonomy_api#451",
   "openfoodfacts/hunger-games#1789",
   "openfoodfacts/hunger-games#1791",
   "openfoodfacts/hunger-games#1792",
@@ -3265,6 +3269,7 @@
   "sugarlabs/musicblocks#11733",
   "sugarlabs/musicblocks#11737",
   "sugarlabs/musicblocks#11739",
+  "sugarlabs/musicblocks#11742",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4596,7 +4601,12 @@
   "OWASP/Nest#6370": "bug",
   "OWASP/cornucopia#3977": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2602",
+  "apache/hudi-rs#1535",
+  "apache/hudi-rs#1537",
+  "sugarlabs/musicblocks#11742"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4608,6 +4618,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T13:00:50.050798+00:00",
- "updated": "2026-12-25T13:00:50.050798+00:00"
+ "last_scan": "2026-12-25T13:15:27.227534+00:00",
+ "updated": "2026-12-25T13:15:27.227534+00:00"
 }
