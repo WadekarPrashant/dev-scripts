@@ -1,11 +1,13 @@
 # GSoC watcher
 
-Last run: 2026-12-25 08:15 UTC  
+Last run: 2026-12-25 08:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-25T07:01:05Z: **160** new, **17** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-25T07:15:40Z: **159** new, **6** passed the noise/interest filter, **4** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/DeepLense-AI-Scientist#938](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/938) Rounded bin boundaries can underestimate ECE for custom bin counts
-- [sugarlabs/musicblocks#11719](https://github.com/sugarlabs/musicblocks/issues/11719) [Bug] Instrument wheel extends below the workspace on short landscape screens
+- [kornia/kornia-rs#1950](https://github.com/kornia/kornia-rs/issues/1950) **[big]** kornia-vlm: Qwen3.5-0.8B with cuda-oxide kernels, faster than every other engine on a Jetson Orin
+- [openfoodfacts/smooth-app#8253](https://github.com/openfoodfacts/smooth-app/issues/8253) Lists: "Undo" after removing a product can overwrite another list
+- [openfoodfacts/smooth-app#8254](https://github.com/openfoodfacts/smooth-app/issues/8254) Nutrition facts: "Extract now" changes "per serving" to "per 100 g", but keeps the numbers
+- [openfoodfacts/smooth-app#8255](https://github.com/openfoodfacts/smooth-app/issues/8255) Unwanted ingredients have no effect: they are never sent to the server
