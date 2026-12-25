@@ -1175,6 +1175,7 @@
   "OneBusAway/go-gtfs#149",
   "OneBusAway/go-gtfs#150",
   "OneBusAway/go-gtfs#151",
+  "OneBusAway/go-gtfs#162",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -4544,10 +4545,11 @@
   "OWASP/Nest#6363": "",
   "OWASP/cve-lite-cli#2462": "bug,needs triage",
   "OWASP/www-project-mcp-top-10#87": "",
-  "OWASP/cve-lite-cli#2463": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2463": "bug,needs triage,parser",
+  "OWASP/cornucopia#3967": ""
  },
  "free": [
-  "apache/hudi-rs#1513"
+  "OneBusAway/go-gtfs#162"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4560,6 +4562,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T09:45:27.188120+00:00",
- "updated": "2026-12-25T09:45:27.188120+00:00"
+ "last_scan": "2026-12-25T10:00:53.629361+00:00",
+ "updated": "2026-12-25T10:00:53.629361+00:00"
 }

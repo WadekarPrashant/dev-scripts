@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-25 09:45 UTC  
+Last run: 2026-12-25 10:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-25T08:30:40Z: **81** new, **4** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-25T08:45:27Z: **82** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [apache/hudi-rs#1513](https://github.com/apache/hudi-rs/issues/1513) **[beginner]** Reads and deletes by record key find nothing on tables without meta fields that have a record index
+- [OneBusAway/go-gtfs#162](https://github.com/OneBusAway/go-gtfs/issues/162) Realtime shapes/stops/trip modifications drop entity ID and is_deleted
