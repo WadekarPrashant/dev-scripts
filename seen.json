@@ -1784,6 +1784,7 @@
   "apache/fineract-backoffice-ui#954",
   "apache/fineract-backoffice-ui#956",
   "apache/fineract-backoffice-ui#968",
+  "apache/fineract-backoffice-ui#973",
   "apache/gravitino#15960",
   "apache/gravitino#16055",
   "apache/hudi-rs#1439",
@@ -4776,6 +4777,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T23:30:41.900688+00:00",
- "updated": "2026-12-25T23:30:41.900688+00:00"
+ "last_scan": "2026-12-25T23:45:32.435949+00:00",
+ "updated": "2026-12-25T23:45:32.435949+00:00"
 }
