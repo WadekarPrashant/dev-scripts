@@ -2497,6 +2497,7 @@
   "meshery/meshery.io#3551",
   "meshery/meshery.io#3553",
   "meshery/meshery.io#3563",
+  "meshery/meshery.io#3572",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -4387,7 +4388,9 @@
   "OWASP/www-project-explainable-AI#1": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#94": ""
  },
- "free": [],
+ "free": [
+  "meshery/meshery.io#3572"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4399,6 +4402,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T04:45:29.150496+00:00",
- "updated": "2026-12-25T04:45:29.150496+00:00"
+ "last_scan": "2026-12-25T05:01:00.473365+00:00",
+ "updated": "2026-12-25T05:01:00.473365+00:00"
 }
