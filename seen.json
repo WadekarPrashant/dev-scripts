@@ -2248,6 +2248,7 @@
   "kornia/kornia-rs#1928",
   "kornia/kornia-rs#1949",
   "kornia/kornia-rs#1950",
+  "kornia/kornia-rs#1964",
   "kornia/kornia-slam#327",
   "kornia/kornia-slam#333",
   "kornia/kornia-slam#334",
@@ -4573,10 +4574,12 @@
   "OWASP/cornucopia#3972": "",
   "OWASP/cornucopia#3971": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#95": "",
-  "OWASP/Nest#6369": "bug"
+  "OWASP/Nest#6369": "bug",
+  "OWASP/cornucopia#3975": "",
+  "OWASP/Nest#6370": "bug"
  },
  "free": [
-  "AOSSIE-Org/Rein#727"
+  "kornia/kornia-rs#1964"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4589,6 +4592,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T11:30:38.554100+00:00",
- "updated": "2026-12-25T11:30:38.554100+00:00"
+ "last_scan": "2026-12-25T11:45:41.748992+00:00",
+ "updated": "2026-12-25T11:45:41.748992+00:00"
 }
