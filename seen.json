@@ -168,6 +168,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#509",
   "AOSSIE-Org/OpenVerifiableLLM#510",
   "AOSSIE-Org/OpenVerifiableLLM#511",
+  "AOSSIE-Org/OpenVerifiableLLM#513",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -1483,6 +1484,7 @@
   "OneBusAway/vehicle-positions#1312",
   "OneBusAway/vehicle-positions#1315",
   "OneBusAway/vehicle-positions#1316",
+  "OneBusAway/vehicle-positions#1317",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2779,6 +2781,7 @@
   "openfoodfacts/open-prices#1705",
   "openfoodfacts/open-prices#1740",
   "openfoodfacts/open-prices#1793",
+  "openfoodfacts/open-prices#1796",
   "openfoodfacts/open-prices-frontend#2627",
   "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/open-prices-frontend#2632",
@@ -4721,10 +4724,12 @@
   "OWASP/Nettacker#2062": "",
   "OWASP/cve-lite-cli#2482": "bug,needs triage",
   "OWASP/Nest#6377": "bug",
-  "OWASP/Nest#3175": "bug,enhancement"
+  "OWASP/Nest#3175": "bug,enhancement",
+  "OWASP/wstg#1915": "bug,good first issue,revise"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1316"
+  "AOSSIE-Org/OpenVerifiableLLM#513",
+  "OneBusAway/vehicle-positions#1317"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4737,6 +4742,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T18:45:28.633452+00:00",
- "updated": "2026-12-25T18:45:28.633452+00:00"
+ "last_scan": "2026-12-25T19:00:49.839451+00:00",
+ "updated": "2026-12-25T19:00:49.839451+00:00"
 }
