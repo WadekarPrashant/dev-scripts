@@ -2761,6 +2761,7 @@
   "omegaup/omegaup#10747",
   "openemr/openemr#16622",
   "openfoodfacts/data-imports#54",
+  "openfoodfacts/facets-knowledge-panels#215",
   "openfoodfacts/folksonomy_api#435",
   "openfoodfacts/folksonomy_api#437",
   "openfoodfacts/folksonomy_api#440",
@@ -3130,6 +3131,7 @@
   "sugarlabs/Sugar-activity-on-Demand#36",
   "sugarlabs/Sugar-activity-on-Demand#44",
   "sugarlabs/Sugar-activity-on-Demand#49",
+  "sugarlabs/Sugar-activity-on-Demand#51",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
   "sugarlabs/musicblocks#11091",
@@ -3364,6 +3366,7 @@
   "sugarlabs/musicblocks#11764",
   "sugarlabs/musicblocks#11765",
   "sugarlabs/musicblocks#11766",
+  "sugarlabs/musicblocks#11772",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4728,8 +4731,8 @@
   "OWASP/wstg#1915": "bug,good first issue,revise"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#513",
-  "OneBusAway/vehicle-positions#1317"
+  "sugarlabs/Sugar-activity-on-Demand#51",
+  "sugarlabs/musicblocks#11772"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4742,6 +4745,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T19:00:49.839451+00:00",
- "updated": "2026-12-25T19:00:49.839451+00:00"
+ "last_scan": "2026-12-25T19:15:26.684743+00:00",
+ "updated": "2026-12-25T19:15:26.684743+00:00"
 }
