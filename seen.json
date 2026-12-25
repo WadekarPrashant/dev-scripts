@@ -1297,6 +1297,10 @@
   "OneBusAway/otpkit#218",
   "OneBusAway/otpkit#224",
   "OneBusAway/sidecar#224",
+  "OneBusAway/sidecar#226",
+  "OneBusAway/sidecar#227",
+  "OneBusAway/sidecar#228",
+  "OneBusAway/sidecar#229",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -4374,14 +4378,10 @@
   "OWASP/SecurityShepherd#1165": "Bug,Platform",
   "OWASP/SecurityShepherd#839": "Platform",
   "OWASP/SecurityShepherd#815": "Platform",
-  "OWASP/Honeypot-Project#117": ""
+  "OWASP/Honeypot-Project#117": "",
+  "OWASP/www-project-solana-programs-top-10#4": ""
  },
- "free": [
-  "OneBusAway/vehicle-positions#1302",
-  "OneBusAway/vehicle-positions#1303",
-  "OneBusAway/vehicle-positions#1304",
-  "OneBusAway/vehicle-positions#1305"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4393,6 +4393,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T03:15:28.234981+00:00",
- "updated": "2026-12-25T03:15:28.234981+00:00"
+ "last_scan": "2026-12-25T03:30:41.116041+00:00",
+ "updated": "2026-12-25T03:30:41.116041+00:00"
 }
