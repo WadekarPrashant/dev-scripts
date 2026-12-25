@@ -468,6 +468,7 @@
   "CircuitVerse/CircuitVerse#8573",
   "CircuitVerse/CircuitVerse#8575",
   "CircuitVerse/CircuitVerse#8578",
+  "CircuitVerse/CircuitVerse#8583",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -2682,6 +2683,7 @@
   "meshery/meshery.io#3574",
   "meshery/meshery.io#3576",
   "meshery/meshery.io#3583",
+  "meshery/meshery.io#3584",
   "meshery/meshsync#782",
   "meshery/meshsync#794",
   "mozilla/ai-dev#7782",
@@ -4699,12 +4701,17 @@
   "OWASP/Nettacker#2060": "",
   "OWASP/cve-lite-cli#2478": "bug,needs triage",
   "OWASP/Nettacker#2061": "",
-  "OWASP/DockSec#208": ""
+  "OWASP/DockSec#208": "",
+  "OWASP/DockSec#314": "difficulty: medium,documentation,help wanted,triaged",
+  "OWASP/DockSec#313": "difficulty: medium,documentation,help wanted,triaged",
+  "OWASP/DockSec#312": "difficulty: medium,documentation,help wanted,triaged",
+  "OWASP/DockSec#311": "difficulty: easy,documentation,good first issue,triaged",
+  "OWASP/DockSec#310": "difficulty: easy,documentation,good first issue,triaged",
+  "OWASP/DockSec#309": "difficulty: easy,documentation,good first issue,triaged",
+  "OWASP/Nettacker#2062": "",
+  "OWASP/cve-lite-cli#2482": "bug,needs triage"
  },
- "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#511",
-  "AOSSIE-Org/Rein#731"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4716,6 +4723,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T18:00:50.243959+00:00",
- "updated": "2026-12-25T18:00:50.243959+00:00"
+ "last_scan": "2026-12-25T18:15:26.893049+00:00",
+ "updated": "2026-12-25T18:15:26.893049+00:00"
 }
