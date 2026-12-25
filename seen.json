@@ -282,6 +282,7 @@
   "AOSSIE-Org/PictoPy#1943",
   "AOSSIE-Org/PictoPy#1944",
   "AOSSIE-Org/PictoPy#1945",
+  "AOSSIE-Org/PictoPy#1946",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -4752,7 +4753,7 @@
   "OWASP/Nest#6377": "bug",
   "OWASP/Nest#3175": "bug,enhancement",
   "OWASP/wstg#1915": "bug,good first issue,revise",
-  "OWASP/cve-lite-cli#2484": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2484": "bug,in-house,parser",
   "OWASP/www-project-agentic-skills-top-10#71": "",
   "OWASP/Nest#3249": "bug,enhancement",
   "OWASP/ASVS#3490": "",
@@ -4773,6 +4774,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T22:00:59.291949+00:00",
- "updated": "2026-12-25T22:00:59.291949+00:00"
+ "last_scan": "2026-12-25T22:15:46.368000+00:00",
+ "updated": "2026-12-25T22:15:46.368000+00:00"
 }
