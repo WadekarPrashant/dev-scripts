@@ -1391,6 +1391,7 @@
   "OneBusAway/onebusaway-ios#2808",
   "OneBusAway/onebusaway-ios#2810",
   "OneBusAway/onebusaway-ios#2812",
+  "OneBusAway/onebusaway-ios#2814",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1476,6 +1477,7 @@
   "OneBusAway/vehicle-positions#1304",
   "OneBusAway/vehicle-positions#1305",
   "OneBusAway/vehicle-positions#1312",
+  "OneBusAway/vehicle-positions#1315",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1527,6 +1529,7 @@
   "OneBusAway/wayfinder#900",
   "OneBusAway/wayfinder#901",
   "OneBusAway/wayfinder#905",
+  "OneBusAway/wayfinder#908",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -1797,6 +1800,7 @@
   "apache/hudi-rs#1539",
   "apache/hudi-rs#1543",
   "apache/hudi-rs#1550",
+  "apache/hudi-rs#1561",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -2736,6 +2740,7 @@
   "ohcnetwork/care_fe#17711",
   "ohcnetwork/care_fe#17715",
   "ohcnetwork/care_fe#17716",
+  "ohcnetwork/care_fe#17719",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -3339,6 +3344,9 @@
   "sugarlabs/musicblocks#11749",
   "sugarlabs/musicblocks#11753",
   "sugarlabs/musicblocks#11756",
+  "sugarlabs/musicblocks#11758",
+  "sugarlabs/musicblocks#11759",
+  "sugarlabs/musicblocks#11760",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4686,10 +4694,13 @@
   "OWASP/cve-lite-cli#2477": "bug,needs triage",
   "OWASP/Nest#6376": "",
   "OWASP/cornucopia#3983": "",
-  "OWASP/Nettacker#2060": ""
+  "OWASP/Nettacker#2060": "",
+  "OWASP/cve-lite-cli#2478": "bug,needs triage",
+  "OWASP/Nettacker#2061": ""
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2812"
+  "OneBusAway/vehicle-positions#1315",
+  "apache/hudi-rs#1561"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4702,6 +4713,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T17:30:43.456733+00:00",
- "updated": "2026-12-25T17:30:43.456733+00:00"
+ "last_scan": "2026-12-25T17:45:27.377306+00:00",
+ "updated": "2026-12-25T17:45:27.377306+00:00"
 }
