@@ -1390,6 +1390,7 @@
   "OneBusAway/onebusaway-ios#2806",
   "OneBusAway/onebusaway-ios#2808",
   "OneBusAway/onebusaway-ios#2810",
+  "OneBusAway/onebusaway-ios#2812",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2132,6 +2133,7 @@
   "jenkinsci/jenkins#28250",
   "jenkinsci/jenkins#28254",
   "jenkinsci/jenkins#28256",
+  "jenkinsci/jenkins#28259",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -3336,6 +3338,7 @@
   "sugarlabs/musicblocks#11747",
   "sugarlabs/musicblocks#11749",
   "sugarlabs/musicblocks#11753",
+  "sugarlabs/musicblocks#11756",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4680,10 +4683,13 @@
   "OWASP/cve-lite-cli#2474": "bug,needs triage,parser",
   "OWASP/cornucopia#3979": "",
   "OWASP/mastg#4052": "",
-  "OWASP/cve-lite-cli#2477": "bug,needs triage"
+  "OWASP/cve-lite-cli#2477": "bug,needs triage",
+  "OWASP/Nest#6376": "",
+  "OWASP/cornucopia#3983": "",
+  "OWASP/Nettacker#2060": ""
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2810"
+  "OneBusAway/onebusaway-ios#2812"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4696,6 +4702,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T17:15:29.525010+00:00",
- "updated": "2026-12-25T17:15:29.525010+00:00"
+ "last_scan": "2026-12-25T17:30:43.456733+00:00",
+ "updated": "2026-12-25T17:30:43.456733+00:00"
 }
