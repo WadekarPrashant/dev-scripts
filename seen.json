@@ -90,6 +90,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#360",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#362",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#364",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#366",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -1819,6 +1820,7 @@
   "apache/hudi-rs#1550",
   "apache/hudi-rs#1561",
   "apache/hudi-rs#1575",
+  "apache/hudi-rs#1577",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4739,10 +4741,11 @@
   "OWASP/wstg#1915": "bug,good first issue,revise",
   "OWASP/cve-lite-cli#2484": "bug,needs triage,parser",
   "OWASP/www-project-agentic-skills-top-10#71": "",
-  "OWASP/Nest#3249": "bug,enhancement"
+  "OWASP/Nest#3249": "bug,enhancement",
+  "OWASP/ASVS#3490": ""
  },
  "free": [
-  "OneBusAway/onebusaway-ios#2816"
+  "apache/hudi-rs#1577"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4755,6 +4758,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T20:00:49.853088+00:00",
- "updated": "2026-12-25T20:00:49.853088+00:00"
+ "last_scan": "2026-12-25T20:15:33.933497+00:00",
+ "updated": "2026-12-25T20:15:33.933497+00:00"
 }
