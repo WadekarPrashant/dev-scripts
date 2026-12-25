@@ -33,6 +33,7 @@
   "AOSSIE-Org/Devr.AI#318",
   "AOSSIE-Org/EduAid#687",
   "AOSSIE-Org/EduAid#688",
+  "AOSSIE-Org/EduAid#689",
   "AOSSIE-Org/Ell-ena#365",
   "AOSSIE-Org/Ell-ena#366",
   "AOSSIE-Org/Ell-ena#368",
@@ -4557,7 +4558,8 @@
   "OWASP/Nest#6364": "bug",
   "OWASP/Nest#6366": "bug",
   "OWASP/Nest#6367": "",
-  "OWASP/cornucopia#3969": ""
+  "OWASP/cornucopia#3969": "",
+  "OWASP/Nest#2845": "enhancement"
  },
  "free": [],
  "claimable_seen": [
@@ -4571,6 +4573,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T10:45:29.187213+00:00",
- "updated": "2026-12-25T10:45:29.187213+00:00"
+ "last_scan": "2026-12-25T11:00:50.075344+00:00",
+ "updated": "2026-12-25T11:00:50.075344+00:00"
 }
