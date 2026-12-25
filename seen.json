@@ -170,6 +170,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#510",
   "AOSSIE-Org/OpenVerifiableLLM#511",
   "AOSSIE-Org/OpenVerifiableLLM#513",
+  "AOSSIE-Org/OpenVerifiableLLM#514",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -879,6 +880,7 @@
   "ML4SCI/DeepLense-AI-Scientist#957",
   "ML4SCI/DeepLense-AI-Scientist#962",
   "ML4SCI/DeepLense-AI-Scientist#963",
+  "ML4SCI/DeepLense-AI-Scientist#964",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1825,6 +1827,9 @@
   "apache/hudi-rs#1561",
   "apache/hudi-rs#1575",
   "apache/hudi-rs#1577",
+  "apache/hudi-rs#1584",
+  "apache/hudi-rs#1585",
+  "apache/hudi-rs#1589",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4752,9 +4757,15 @@
   "OWASP/ASVS#3490": "",
   "OWASP/Nettacker#2063": "",
   "OWASP/cve-lite-cli#2485": "bug,needs triage,question",
-  "OWASP/cve-lite-cli#2486": "bug,needs triage"
+  "OWASP/cve-lite-cli#2486": "bug,needs triage",
+  "OWASP/www-project-agentic-skills-top-10#119": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#514",
+  "apache/hudi-rs#1584",
+  "apache/hudi-rs#1585",
+  "apache/hudi-rs#1589"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4766,6 +4777,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T21:30:38.035586+00:00",
- "updated": "2026-12-25T21:30:38.035586+00:00"
+ "last_scan": "2026-12-25T21:45:41.346796+00:00",
+ "updated": "2026-12-25T21:45:41.346796+00:00"
 }
