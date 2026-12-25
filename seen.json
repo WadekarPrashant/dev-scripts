@@ -1494,6 +1494,7 @@
   "OneBusAway/wayfinder#892",
   "OneBusAway/wayfinder#894",
   "OneBusAway/wayfinder#896",
+  "OneBusAway/wayfinder#898",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -1761,6 +1762,7 @@
   "apache/hudi-rs#1537",
   "apache/hudi-rs#1539",
   "apache/hudi-rs#1543",
+  "apache/hudi-rs#1550",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4635,7 +4637,7 @@
   "OWASP/OpenCRE#815": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#954"
+  "OneBusAway/wayfinder#898"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4648,6 +4650,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T15:01:06.241391+00:00",
- "updated": "2026-12-25T15:01:06.241391+00:00"
+ "last_scan": "2026-12-25T15:15:29.742334+00:00",
+ "updated": "2026-12-25T15:15:29.742334+00:00"
 }
