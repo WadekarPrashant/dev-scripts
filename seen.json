@@ -3300,6 +3300,7 @@
   "sugarlabs/musicblocks#11742",
   "sugarlabs/musicblocks#11744",
   "sugarlabs/musicblocks#11747",
+  "sugarlabs/musicblocks#11749",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3389,6 +3390,7 @@
   "zulip/zulip#41142",
   "zulip/zulip#41143",
   "zulip/zulip#41144",
+  "zulip/zulip#41152",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-flutter#2553",
@@ -4634,10 +4636,11 @@
   "OWASP/cve-lite-cli#2468": "documentation",
   "OWASP/Nest#6371": "",
   "OWASP/OpenCRE#1164": "",
-  "OWASP/OpenCRE#815": ""
+  "OWASP/OpenCRE#815": "",
+  "OWASP/AISVS#1295": ""
  },
  "free": [
-  "OneBusAway/wayfinder#898"
+  "zulip/zulip#41152"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4650,6 +4653,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T15:15:29.742334+00:00",
- "updated": "2026-12-25T15:15:29.742334+00:00"
+ "last_scan": "2026-12-25T15:30:46.907401+00:00",
+ "updated": "2026-12-25T15:30:46.907401+00:00"
 }
