@@ -4379,7 +4379,8 @@
   "OWASP/SecurityShepherd#839": "Platform",
   "OWASP/SecurityShepherd#815": "Platform",
   "OWASP/Honeypot-Project#117": "",
-  "OWASP/www-project-solana-programs-top-10#4": ""
+  "OWASP/www-project-solana-programs-top-10#4": "",
+  "OWASP/www-project-devsecops-automation-matrix#2": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4393,6 +4394,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-25T03:30:41.116041+00:00",
- "updated": "2026-12-25T03:30:41.116041+00:00"
+ "last_scan": "2026-12-25T03:45:30.562042+00:00",
+ "updated": "2026-12-25T03:45:30.562042+00:00"
 }
