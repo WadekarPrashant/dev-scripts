@@ -367,6 +367,7 @@
   "AOSSIE-Org/Rein#727",
   "AOSSIE-Org/Rein#730",
   "AOSSIE-Org/Rein#731",
+  "AOSSIE-Org/Rein#735",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -4786,6 +4787,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T02:15:29.682187+00:00",
- "updated": "2026-12-26T02:15:29.682187+00:00"
+ "last_scan": "2026-12-26T02:30:54.613451+00:00",
+ "updated": "2026-12-26T02:30:54.613451+00:00"
 }
