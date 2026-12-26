@@ -1582,6 +1582,7 @@
   "OneBusAway/vehicle-positions#1329",
   "OneBusAway/vehicle-positions#1330",
   "OneBusAway/vehicle-positions#1335",
+  "OneBusAway/vehicle-positions#1337",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -4922,7 +4923,9 @@
   "OWASP/mas-website#127": "",
   "OWASP/DockSec#340": "bug,cli,core,triaged"
  },
- "free": [],
+ "free": [
+  "OneBusAway/vehicle-positions#1337"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4935,6 +4938,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T10:30:38.088659+00:00",
- "updated": "2026-12-26T10:30:38.088659+00:00"
+ "last_scan": "2026-12-26T10:45:27.644155+00:00",
+ "updated": "2026-12-26T10:45:27.644155+00:00"
 }
