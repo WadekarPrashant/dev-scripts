@@ -2293,6 +2293,7 @@
   "chaoss/CollectOSS#660",
   "chaoss/CollectOSS#663",
   "chaoss/CollectOSS#667",
+  "chaoss/CollectOSS#670",
   "chaoss/community#839",
   "chaoss/grimoirelab-core#228",
   "cncf/endusers#2167",
@@ -3795,6 +3796,7 @@
   "sugarlabs/musicblocks#11806",
   "sugarlabs/musicblocks#11822",
   "sugarlabs/musicblocks#11826",
+  "sugarlabs/musicblocks#11830",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5218,9 +5220,13 @@
   "OWASP/CheatSheetSeries#3363": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nest#6394": "bug",
   "OWASP/Agentic-Threat-Auditor#34": "bug",
-  "OWASP/Nest#6395": "bug"
+  "OWASP/Nest#6395": "bug",
+  "OWASP/CheatSheetSeries#3366": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/legacy2mcp#367": ""
  },
- "free": [],
+ "free": [
+  "chaoss/CollectOSS#670"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5233,6 +5239,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T17:30:50.050029+00:00",
- "updated": "2026-12-26T17:30:50.050029+00:00"
+ "last_scan": "2026-12-26T17:45:27.424536+00:00",
+ "updated": "2026-12-26T17:45:27.424536+00:00"
 }
