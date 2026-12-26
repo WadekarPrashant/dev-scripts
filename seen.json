@@ -2678,6 +2678,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#642",
   "jenkinsci/resources-ai-chatbot-plugin#643",
   "jenkinsci/resources-ai-chatbot-plugin#645",
+  "jenkinsci/resources-ai-chatbot-plugin#647",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -5283,10 +5284,7 @@
   "OWASP/CheatSheetSeries#3374": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "OneBusAway/sidecar#365",
-  "OneBusAway/sidecar#366",
-  "jenkinsci/job-dsl-plugin#2699",
-  "openfoodfacts/openfoodfacts-explorer#2472"
+  "jenkinsci/resources-ai-chatbot-plugin#647"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5300,6 +5298,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T20:45:40.730230+00:00",
- "updated": "2026-12-26T20:45:40.730230+00:00"
+ "last_scan": "2026-12-26T21:00:57.720279+00:00",
+ "updated": "2026-12-26T21:00:57.720279+00:00"
 }
