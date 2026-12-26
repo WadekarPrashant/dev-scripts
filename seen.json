@@ -902,6 +902,8 @@
   "ML4SCI/DeepLense-AI-Scientist#976",
   "ML4SCI/DeepLense-AI-Scientist#977",
   "ML4SCI/DeepLense-AI-Scientist#983",
+  "ML4SCI/DeepLense-AI-Scientist#986",
+  "ML4SCI/DeepLense-AI-Scientist#987",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1441,6 +1443,9 @@
   "OneBusAway/onebusaway-ios#2840",
   "OneBusAway/onebusaway-ios#2842",
   "OneBusAway/onebusaway-ios#2844",
+  "OneBusAway/onebusaway-ios#2846",
+  "OneBusAway/onebusaway-ios#2848",
+  "OneBusAway/onebusaway-ios#2850",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1894,6 +1899,14 @@
   "apache/hudi-rs#1607",
   "apache/hudi-rs#1609",
   "apache/hudi-rs#1610",
+  "apache/hudi-rs#1627",
+  "apache/hudi-rs#1628",
+  "apache/hudi-rs#1629",
+  "apache/hudi-rs#1630",
+  "apache/hudi-rs#1631",
+  "apache/hudi-rs#1632",
+  "apache/hudi-rs#1633",
+  "apache/hudi-rs#1634",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4841,9 +4854,20 @@
   "OWASP/cornucopia#3985": "",
   "OWASP/Nest#6383": "bug",
   "OWASP/cornucopia#3989": "",
-  "OWASP/OWASP-MCP-Governance-and-Risk-Project#14": ""
+  "OWASP/OWASP-MCP-Governance-and-Risk-Project#14": "",
+  "OWASP/DecodeBox#200": "bug"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#986",
+  "apache/hudi-rs#1627",
+  "apache/hudi-rs#1628",
+  "apache/hudi-rs#1629",
+  "apache/hudi-rs#1630",
+  "apache/hudi-rs#1631",
+  "apache/hudi-rs#1632",
+  "apache/hudi-rs#1633",
+  "apache/hudi-rs#1634"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4855,6 +4879,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T07:30:40.880288+00:00",
- "updated": "2026-12-26T07:30:40.880288+00:00"
+ "last_scan": "2026-12-26T07:45:33.049347+00:00",
+ "updated": "2026-12-26T07:45:33.049347+00:00"
 }
