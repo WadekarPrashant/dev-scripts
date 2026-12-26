@@ -4773,10 +4773,7 @@
   "OWASP/www-project-ai-testing-guide#104": "",
   "OWASP/Nest#6381": ""
  },
- "free": [
-  "OneBusAway/vehicle-positions#1322",
-  "OneBusAway/vehicle-positions#1323"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4788,6 +4785,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T01:00:50.789292+00:00",
- "updated": "2026-12-26T01:00:50.789292+00:00"
+ "last_scan": "2026-12-26T01:15:31.074419+00:00",
+ "updated": "2026-12-26T01:15:31.074419+00:00"
 }
