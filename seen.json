@@ -1355,6 +1355,10 @@
   "OneBusAway/go-gtfs#327",
   "OneBusAway/go-gtfs#329",
   "OneBusAway/go-gtfs#331",
+  "OneBusAway/go-gtfs#334",
+  "OneBusAway/go-gtfs#336",
+  "OneBusAway/go-gtfs#338",
+  "OneBusAway/go-gtfs#340",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1583,6 +1587,10 @@
   "OneBusAway/onebusaway-ios#2938",
   "OneBusAway/onebusaway-ios#2940",
   "OneBusAway/onebusaway-ios#2942",
+  "OneBusAway/onebusaway-ios#2944",
+  "OneBusAway/onebusaway-ios#2946",
+  "OneBusAway/onebusaway-ios#2948",
+  "OneBusAway/onebusaway-ios#2950",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1650,6 +1658,7 @@
   "OneBusAway/sidecar#326",
   "OneBusAway/sidecar#327",
   "OneBusAway/sidecar#328",
+  "OneBusAway/sidecar#331",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1764,6 +1773,11 @@
   "OneBusAway/vehicle-positions#1405",
   "OneBusAway/vehicle-positions#1407",
   "OneBusAway/vehicle-positions#1409",
+  "OneBusAway/vehicle-positions#1412",
+  "OneBusAway/vehicle-positions#1414",
+  "OneBusAway/vehicle-positions#1416",
+  "OneBusAway/vehicle-positions#1418",
+  "OneBusAway/vehicle-positions#1420",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1996,6 +2010,7 @@
   "RocketChat/Rocket.Chat#44858",
   "RocketChat/Rocket.Chat#44860",
   "RocketChat/Rocket.Chat#44862",
+  "RocketChat/Rocket.Chat#44863",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -5149,9 +5164,12 @@
   "OWASP/DecodeBox#208": "enhancement",
   "OWASP/DockSec#347": "bug,config,core,good first issue,triaged",
   "OWASP/wstg#1919": "revise",
-  "OWASP/CheatSheetSeries#3363": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3363": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/Nest#6394": "bug"
  },
- "free": [],
+ "free": [
+  "RocketChat/Rocket.Chat#44863"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5164,6 +5182,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T16:30:39.320003+00:00",
- "updated": "2026-12-26T16:30:39.320003+00:00"
+ "last_scan": "2026-12-26T16:45:33.570968+00:00",
+ "updated": "2026-12-26T16:45:33.570968+00:00"
 }
