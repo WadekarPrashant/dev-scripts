@@ -4771,7 +4771,8 @@
   "OWASP/Nest#6379": "bug",
   "OWASP/Reusable-Security-Pipelines#8": "",
   "OWASP/www-project-ai-testing-guide#104": "",
-  "OWASP/Nest#6381": ""
+  "OWASP/Nest#6381": "",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4785,6 +4786,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T01:30:41.072183+00:00",
- "updated": "2026-12-26T01:30:41.072183+00:00"
+ "last_scan": "2026-12-26T01:37:59.043973+00:00",
+ "updated": "2026-12-26T01:37:59.043973+00:00"
 }
