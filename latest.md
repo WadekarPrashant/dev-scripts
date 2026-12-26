@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-26 03:45 UTC  
+Last run: 2026-12-26 04:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T02:30:39Z: **70** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-26T02:45:28Z: **43** new, **0** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [CircuitVerse/disposable_email#38](https://github.com/CircuitVerse/disposable_email/issues/38) xmail.com is wrongly listed as a disposable email domain

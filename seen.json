@@ -4792,11 +4792,10 @@
   "OWASP/Reusable-Security-Pipelines#8": "",
   "OWASP/www-project-ai-testing-guide#104": "",
   "OWASP/Nest#6381": "",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": "",
+  "OWASP/cve-lite-cli#2487": "enhancement,needs triage"
  },
- "free": [
-  "CircuitVerse/disposable_email#38"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4808,6 +4807,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T03:45:28.350684+00:00",
- "updated": "2026-12-26T03:45:28.350684+00:00"
+ "last_scan": "2026-12-26T04:00:48.176461+00:00",
+ "updated": "2026-12-26T04:00:48.176461+00:00"
 }
