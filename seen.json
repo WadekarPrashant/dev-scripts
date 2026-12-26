@@ -5148,7 +5148,8 @@
   "OWASP/Nettacker#2065": "",
   "OWASP/DecodeBox#208": "enhancement",
   "OWASP/DockSec#347": "bug,config,core,good first issue,triaged",
-  "OWASP/wstg#1919": "revise"
+  "OWASP/wstg#1919": "revise",
+  "OWASP/CheatSheetSeries#3363": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [],
  "claimable_seen": [
@@ -5163,6 +5164,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T16:15:32.637098+00:00",
- "updated": "2026-12-26T16:15:32.637098+00:00"
+ "last_scan": "2026-12-26T16:30:39.320003+00:00",
+ "updated": "2026-12-26T16:30:39.320003+00:00"
 }
