@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-26 19:15 UTC  
+Last run: 2026-12-26 19:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T18:00:49Z: **83** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-26T18:15:29Z: **77** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/maglev#2628](https://github.com/OneBusAway/maglev/issues/2628) gtfsdb: a refresh whose calendar_dates remove every date is admitted and leaves no active service
+- [OneBusAway/onebusaway-ios#2970](https://github.com/OneBusAway/onebusaway-ios/issues/2970) App test slice reports an unanchored popover during classic map route-panel test
