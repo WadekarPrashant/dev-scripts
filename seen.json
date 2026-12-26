@@ -1686,6 +1686,14 @@
   "OneBusAway/sidecar#341",
   "OneBusAway/sidecar#344",
   "OneBusAway/sidecar#346",
+  "OneBusAway/sidecar#348",
+  "OneBusAway/sidecar#350",
+  "OneBusAway/sidecar#352",
+  "OneBusAway/sidecar#354",
+  "OneBusAway/sidecar#356",
+  "OneBusAway/sidecar#358",
+  "OneBusAway/sidecar#360",
+  "OneBusAway/sidecar#362",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1813,6 +1821,10 @@
   "OneBusAway/vehicle-positions#1432",
   "OneBusAway/vehicle-positions#1434",
   "OneBusAway/vehicle-positions#1435",
+  "OneBusAway/vehicle-positions#1437",
+  "OneBusAway/vehicle-positions#1439",
+  "OneBusAway/vehicle-positions#1441",
+  "OneBusAway/vehicle-positions#1443",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2675,6 +2687,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#189",
   "jenkinsci/user-guide-ai-chatbot-plugin#190",
   "jenkinsci/user-guide-ai-chatbot-plugin#191",
+  "jenkinsci/user-guide-ai-chatbot-plugin#192",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -5204,11 +5217,10 @@
   "OWASP/wstg#1919": "revise",
   "OWASP/CheatSheetSeries#3363": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nest#6394": "bug",
-  "OWASP/Agentic-Threat-Auditor#34": "bug"
+  "OWASP/Agentic-Threat-Auditor#34": "bug",
+  "OWASP/Nest#6395": "bug"
  },
- "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#393"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5221,6 +5233,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T17:15:30.896054+00:00",
- "updated": "2026-12-26T17:15:30.896054+00:00"
+ "last_scan": "2026-12-26T17:30:50.050029+00:00",
+ "updated": "2026-12-26T17:30:50.050029+00:00"
 }
