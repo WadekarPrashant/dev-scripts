@@ -4778,11 +4778,7 @@
   "OWASP/Nest#6381": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": ""
  },
- "free": [
-  "OpenMS/pyopenms_viz#253",
-  "OpenMS/pyopenms_viz#254",
-  "apache/hudi-rs#1601"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4794,6 +4790,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T02:45:27.405986+00:00",
- "updated": "2026-12-26T02:45:27.405986+00:00"
+ "last_scan": "2026-12-26T03:00:54.323898+00:00",
+ "updated": "2026-12-26T03:00:54.323898+00:00"
 }
