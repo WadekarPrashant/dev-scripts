@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-26 16:45 UTC  
+Last run: 2026-12-26 17:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T15:30:39Z: **123** new, **15** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-26T15:45:33Z: **132** new, **16** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [RocketChat/Rocket.Chat#44863](https://github.com/RocketChat/Rocket.Chat/issues/44863) Omnichannel business hours are an hour off for the whole Sunday when the clocks change
+- [kornia/kornia-rs#2013](https://github.com/kornia/kornia-rs/issues/2013) **[big]** feat(metal): Metal images, dispatch and gray_from_rgb u8 (rest of P1 and CL01 of #1586)
+- [AOSSIE-Org/Rein#751](https://github.com/AOSSIE-Org/Rein/issues/751) [Bug]: Rein doesn't free network ports after a device disconnects, so a second device eventually can't connect

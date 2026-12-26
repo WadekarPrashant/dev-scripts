@@ -103,6 +103,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#383",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#386",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#387",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#391",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -394,6 +395,7 @@
   "AOSSIE-Org/Rein#744",
   "AOSSIE-Org/Rein#746",
   "AOSSIE-Org/Rein#749",
+  "AOSSIE-Org/Rein#751",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -1359,6 +1361,10 @@
   "OneBusAway/go-gtfs#336",
   "OneBusAway/go-gtfs#338",
   "OneBusAway/go-gtfs#340",
+  "OneBusAway/go-gtfs#342",
+  "OneBusAway/go-gtfs#344",
+  "OneBusAway/go-gtfs#346",
+  "OneBusAway/go-gtfs#348",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1591,6 +1597,9 @@
   "OneBusAway/onebusaway-ios#2946",
   "OneBusAway/onebusaway-ios#2948",
   "OneBusAway/onebusaway-ios#2950",
+  "OneBusAway/onebusaway-ios#2952",
+  "OneBusAway/onebusaway-ios#2954",
+  "OneBusAway/onebusaway-ios#2956",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1659,6 +1668,8 @@
   "OneBusAway/sidecar#327",
   "OneBusAway/sidecar#328",
   "OneBusAway/sidecar#331",
+  "OneBusAway/sidecar#333",
+  "OneBusAway/sidecar#335",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1778,6 +1789,10 @@
   "OneBusAway/vehicle-positions#1416",
   "OneBusAway/vehicle-positions#1418",
   "OneBusAway/vehicle-positions#1420",
+  "OneBusAway/vehicle-positions#1422",
+  "OneBusAway/vehicle-positions#1424",
+  "OneBusAway/vehicle-positions#1426",
+  "OneBusAway/vehicle-positions#1428",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2692,6 +2707,7 @@
   "kornia/kornia-rs#1964",
   "kornia/kornia-rs#1987",
   "kornia/kornia-rs#2010",
+  "kornia/kornia-rs#2013",
   "kornia/kornia-slam#327",
   "kornia/kornia-slam#333",
   "kornia/kornia-slam#334",
@@ -5168,7 +5184,8 @@
   "OWASP/Nest#6394": "bug"
  },
  "free": [
-  "RocketChat/Rocket.Chat#44863"
+  "AOSSIE-Org/Rein#751",
+  "kornia/kornia-rs#2013"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5182,6 +5199,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T16:45:33.570968+00:00",
- "updated": "2026-12-26T16:45:33.570968+00:00"
+ "last_scan": "2026-12-26T17:00:50.955250+00:00",
+ "updated": "2026-12-26T17:00:50.955250+00:00"
 }
