@@ -435,6 +435,7 @@
   "CCExtractor/ccsync#491",
   "CCExtractor/ccsync#493",
   "CCExtractor/ccsync#497",
+  "CCExtractor/ccsync#500",
   "CCExtractor/sample-platform#1295",
   "CCExtractor/sample-platform#1310",
   "CCExtractor/sample-platform#1312",
@@ -904,6 +905,8 @@
   "ML4SCI/DeepLense-AI-Scientist#983",
   "ML4SCI/DeepLense-AI-Scientist#986",
   "ML4SCI/DeepLense-AI-Scientist#987",
+  "ML4SCI/DeepLense-AI-Scientist#988",
+  "ML4SCI/DeepLense-AI-Scientist#990",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -1446,6 +1449,11 @@
   "OneBusAway/onebusaway-ios#2846",
   "OneBusAway/onebusaway-ios#2848",
   "OneBusAway/onebusaway-ios#2850",
+  "OneBusAway/onebusaway-ios#2852",
+  "OneBusAway/onebusaway-ios#2854",
+  "OneBusAway/onebusaway-ios#2856",
+  "OneBusAway/onebusaway-ios#2858",
+  "OneBusAway/onebusaway-ios#2860",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2830,6 +2838,7 @@
   "ohcnetwork/care#3946",
   "ohcnetwork/care#3948",
   "ohcnetwork/care#3950",
+  "ohcnetwork/care#3953",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3472,6 +3481,7 @@
   "sugarlabs/musicblocks#11781",
   "sugarlabs/musicblocks#11787",
   "sugarlabs/musicblocks#11789",
+  "sugarlabs/musicblocks#11791",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4858,15 +4868,9 @@
   "OWASP/DecodeBox#200": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#986",
-  "apache/hudi-rs#1627",
-  "apache/hudi-rs#1628",
-  "apache/hudi-rs#1629",
-  "apache/hudi-rs#1630",
-  "apache/hudi-rs#1631",
-  "apache/hudi-rs#1632",
-  "apache/hudi-rs#1633",
-  "apache/hudi-rs#1634"
+  "CCExtractor/ccsync#500",
+  "ML4SCI/DeepLense-AI-Scientist#990",
+  "sugarlabs/musicblocks#11791"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4879,6 +4883,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T07:45:33.049347+00:00",
- "updated": "2026-12-26T07:45:33.049347+00:00"
+ "last_scan": "2026-12-26T08:00:50.140527+00:00",
+ "updated": "2026-12-26T08:00:50.140527+00:00"
 }
