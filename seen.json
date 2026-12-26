@@ -509,6 +509,7 @@
   "CircuitVerse/CircuitVerse#8583",
   "CircuitVerse/CircuitVerse#8587",
   "CircuitVerse/CircuitVerse#8592",
+  "CircuitVerse/CircuitVerse#8595",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -1333,6 +1334,7 @@
   "OneBusAway/go-gtfs#293",
   "OneBusAway/go-gtfs#295",
   "OneBusAway/go-gtfs#297",
+  "OneBusAway/go-gtfs#301",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1544,6 +1546,11 @@
   "OneBusAway/onebusaway-ios#2904",
   "OneBusAway/onebusaway-ios#2906",
   "OneBusAway/onebusaway-ios#2907",
+  "OneBusAway/onebusaway-ios#2910",
+  "OneBusAway/onebusaway-ios#2912",
+  "OneBusAway/onebusaway-ios#2914",
+  "OneBusAway/onebusaway-ios#2916",
+  "OneBusAway/onebusaway-ios#2918",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1593,6 +1600,13 @@
   "OneBusAway/sidecar#289",
   "OneBusAway/sidecar#292",
   "OneBusAway/sidecar#294",
+  "OneBusAway/sidecar#296",
+  "OneBusAway/sidecar#298",
+  "OneBusAway/sidecar#300",
+  "OneBusAway/sidecar#302",
+  "OneBusAway/sidecar#304",
+  "OneBusAway/sidecar#305",
+  "OneBusAway/sidecar#308",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1692,6 +1706,12 @@
   "OneBusAway/vehicle-positions#1374",
   "OneBusAway/vehicle-positions#1376",
   "OneBusAway/vehicle-positions#1377",
+  "OneBusAway/vehicle-positions#1380",
+  "OneBusAway/vehicle-positions#1382",
+  "OneBusAway/vehicle-positions#1383",
+  "OneBusAway/vehicle-positions#1384",
+  "OneBusAway/vehicle-positions#1388",
+  "OneBusAway/vehicle-positions#1390",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1750,6 +1770,7 @@
   "OneBusAway/wayfinder#919",
   "OneBusAway/wayfinder#920",
   "OneBusAway/wayfinder#921",
+  "OneBusAway/wayfinder#922",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#77",
@@ -5063,9 +5084,7 @@
   "OWASP/legacy2mcp#364": "",
   "OWASP/OpenCRE#1084": "P2,enhancement,not ready for development,untriaged"
  },
- "free": [
-  "jenkinsci/user-guide-ai-chatbot-plugin#190"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5078,6 +5097,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T14:15:27.890557+00:00",
- "updated": "2026-12-26T14:15:27.890557+00:00"
+ "last_scan": "2026-12-26T14:30:37.938442+00:00",
+ "updated": "2026-12-26T14:30:37.938442+00:00"
 }
