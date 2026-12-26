@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-26 11:30 UTC  
+Last run: 2026-12-26 11:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T10:15:30Z: **89** new, **5** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-26T10:30:42Z: **91** new, **5** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Gitcord-GithubDiscordBot#383](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/383) [BUG]: No DM when a mentor requests changes a second time on a PR
-- [AOSSIE-Org/Rein#749](https://github.com/AOSSIE-Org/Rein/issues/749) [Bug]: Pinch-to-zoom direction is inverted (zooming in zooms out and vice versa)
+- [jenkinsci/resources-ai-chatbot-plugin#640](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/640) Bug: BM25 index is never built, so hybrid search only uses FAISS
