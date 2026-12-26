@@ -1407,6 +1407,7 @@
   "OneBusAway/onebusaway-ios#2812",
   "OneBusAway/onebusaway-ios#2814",
   "OneBusAway/onebusaway-ios#2816",
+  "OneBusAway/onebusaway-ios#2817",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -4771,7 +4772,7 @@
   "OWASP/Nest#6381": ""
  },
  "free": [
-  "apache/caldera#3499"
+  "OneBusAway/onebusaway-ios#2817"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4784,6 +4785,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T00:30:38.036907+00:00",
- "updated": "2026-12-26T00:30:38.036907+00:00"
+ "last_scan": "2026-12-26T00:45:30.190922+00:00",
+ "updated": "2026-12-26T00:45:30.190922+00:00"
 }
