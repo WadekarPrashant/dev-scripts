@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-26 08:23 UTC  
+Last run: 2026-12-26 08:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T07:15:28Z: **101** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-26T07:23:58Z: **102** new, **1** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [openfoodfacts/smooth-app#8260](https://github.com/openfoodfacts/smooth-app/issues/8260) Add a price: the tick on the map of the shop closes the whole form
+- [openfoodfacts/smooth-app#8261](https://github.com/openfoodfacts/smooth-app/issues/8261) Prices of a product: the last prices are never displayed
