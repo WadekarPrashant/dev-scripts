@@ -284,6 +284,7 @@
   "AOSSIE-Org/PictoPy#1944",
   "AOSSIE-Org/PictoPy#1945",
   "AOSSIE-Org/PictoPy#1946",
+  "AOSSIE-Org/PictoPy#1947",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -4814,11 +4815,12 @@
   "OWASP/Nest#6381": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": "",
   "OWASP/cve-lite-cli#2487": "enhancement,needs triage",
-  "OWASP/cve-lite-cli#2488": "bug,ci,needs triage"
+  "OWASP/cve-lite-cli#2488": "bug,ci,needs triage",
+  "OWASP/Nest#6382": "",
+  "OWASP/cornucopia#3987": "",
+  "OWASP/cornucopia#3985": ""
  },
- "free": [
-  "OneBusAway/vehicle-positions#1335"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4830,6 +4832,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T06:15:27.252260+00:00",
- "updated": "2026-12-26T06:15:27.252260+00:00"
+ "last_scan": "2026-12-26T06:30:45.495423+00:00",
+ "updated": "2026-12-26T06:30:45.495423+00:00"
 }
