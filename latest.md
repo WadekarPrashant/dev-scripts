@@ -1,7 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-26 21:30 UTC  
+Last run: 2026-12-26 21:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T20:15:37Z: **65** new, **2** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-26T20:30:35Z: **60** new, **3** passed the noise/interest filter, **0** genuinely free.
 

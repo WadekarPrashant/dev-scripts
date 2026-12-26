@@ -608,6 +608,8 @@
   "ML4SCI/DeepLense-AI-Scientist#1026",
   "ML4SCI/DeepLense-AI-Scientist#1029",
   "ML4SCI/DeepLense-AI-Scientist#103",
+  "ML4SCI/DeepLense-AI-Scientist#1030",
+  "ML4SCI/DeepLense-AI-Scientist#1031",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
@@ -3005,6 +3007,7 @@
   "learningequality/studio#6562",
   "learningequality/studio#6565",
   "learningequality/studio#6568",
+  "learningequality/studio#6569",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -5300,6 +5303,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T21:30:35.792184+00:00",
- "updated": "2026-12-26T21:30:35.792184+00:00"
+ "last_scan": "2026-12-26T21:45:30.278791+00:00",
+ "updated": "2026-12-26T21:45:30.278791+00:00"
 }
