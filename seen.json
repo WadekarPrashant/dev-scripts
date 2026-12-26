@@ -601,6 +601,8 @@
   "ML4SCI/DeepLense-AI-Scientist#1021",
   "ML4SCI/DeepLense-AI-Scientist#1022",
   "ML4SCI/DeepLense-AI-Scientist#1024",
+  "ML4SCI/DeepLense-AI-Scientist#1025",
+  "ML4SCI/DeepLense-AI-Scientist#1026",
   "ML4SCI/DeepLense-AI-Scientist#103",
   "ML4SCI/DeepLense-AI-Scientist#104",
   "ML4SCI/DeepLense-AI-Scientist#119",
@@ -3829,6 +3831,7 @@
   "sugarlabs/musicblocks#11822",
   "sugarlabs/musicblocks#11826",
   "sugarlabs/musicblocks#11830",
+  "sugarlabs/musicblocks#11834",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5267,11 +5270,12 @@
   "OWASP/OpenCRE#1305": "",
   "OWASP/ASVS#3491": "",
   "OWASP/legacy2mcp#83": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
-  "OWASP/OWASP-Model-Card-Security-Standard#3": ""
+  "OWASP/OWASP-Model-Card-Security-Standard#3": "",
+  "OWASP/cornucopia#3996": "",
+  "OWASP/cornucopia#3994": ""
  },
  "free": [
-  "OneBusAway/go-gtfs#357",
-  "kornia/kornia-rs#2021"
+  "ML4SCI/DeepLense-AI-Scientist#1026"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5285,6 +5289,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T20:00:47.151556+00:00",
- "updated": "2026-12-26T20:00:47.151556+00:00"
+ "last_scan": "2026-12-26T20:15:26.953372+00:00",
+ "updated": "2026-12-26T20:15:26.953372+00:00"
 }
