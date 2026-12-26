@@ -1428,6 +1428,7 @@
   "OneBusAway/onebusaway-ios#2818",
   "OneBusAway/onebusaway-ios#2819",
   "OneBusAway/onebusaway-ios#2820",
+  "OneBusAway/onebusaway-ios#2826",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1439,6 +1440,7 @@
   "OneBusAway/otpkit#217",
   "OneBusAway/otpkit#218",
   "OneBusAway/otpkit#224",
+  "OneBusAway/otpkit#226",
   "OneBusAway/sidecar#224",
   "OneBusAway/sidecar#226",
   "OneBusAway/sidecar#227",
@@ -4824,10 +4826,7 @@
   "OWASP/cornucopia#3987": "",
   "OWASP/cornucopia#3985": ""
  },
- "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#369",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#370"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4839,6 +4838,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T06:45:30.461936+00:00",
- "updated": "2026-12-26T06:45:30.461936+00:00"
+ "last_scan": "2026-12-26T07:00:49.954542+00:00",
+ "updated": "2026-12-26T07:00:49.954542+00:00"
 }
