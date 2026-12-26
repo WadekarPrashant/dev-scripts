@@ -409,6 +409,7 @@
   "AOSSIE-Org/SkillBot#76",
   "AOSSIE-Org/SkillBot#81",
   "AOSSIE-Org/SkillBot#91",
+  "AOSSIE-Org/Skills#15",
   "AOSSIE-Org/SocialShareButton#274",
   "AOSSIE-Org/SupportUsButton#51",
   "AOSSIE-Org/Template-Repo#182",
@@ -1353,6 +1354,7 @@
   "OneBusAway/go-gtfs#325",
   "OneBusAway/go-gtfs#327",
   "OneBusAway/go-gtfs#329",
+  "OneBusAway/go-gtfs#331",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -1580,6 +1582,7 @@
   "OneBusAway/onebusaway-ios#2936",
   "OneBusAway/onebusaway-ios#2938",
   "OneBusAway/onebusaway-ios#2940",
+  "OneBusAway/onebusaway-ios#2942",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1646,6 +1649,7 @@
   "OneBusAway/sidecar#324",
   "OneBusAway/sidecar#326",
   "OneBusAway/sidecar#327",
+  "OneBusAway/sidecar#328",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1759,6 +1763,7 @@
   "OneBusAway/vehicle-positions#1403",
   "OneBusAway/vehicle-positions#1405",
   "OneBusAway/vehicle-positions#1407",
+  "OneBusAway/vehicle-positions#1409",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2573,6 +2578,8 @@
   "jenkinsci/resources-ai-chatbot-plugin#636",
   "jenkinsci/resources-ai-chatbot-plugin#640",
   "jenkinsci/resources-ai-chatbot-plugin#642",
+  "jenkinsci/resources-ai-chatbot-plugin#643",
+  "jenkinsci/resources-ai-chatbot-plugin#645",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -2669,6 +2676,7 @@
   "kornia/kornia-rs#1950",
   "kornia/kornia-rs#1964",
   "kornia/kornia-rs#1987",
+  "kornia/kornia-rs#2010",
   "kornia/kornia-slam#327",
   "kornia/kornia-slam#333",
   "kornia/kornia-slam#334",
@@ -5138,10 +5146,12 @@
   "OWASP/OpenCRE#1084": "P2,enhancement,not ready for development,untriaged",
   "OWASP/cve-lite-cli#2489": "bug,needs triage",
   "OWASP/Nettacker#2065": "",
-  "OWASP/DecodeBox#208": "enhancement"
+  "OWASP/DecodeBox#208": "enhancement",
+  "OWASP/DockSec#347": "bug,config,core,good first issue,triaged"
  },
  "free": [
-  "OneBusAway/sidecar#327"
+  "jenkinsci/resources-ai-chatbot-plugin#645",
+  "kornia/kornia-rs#2010"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5155,6 +5165,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T15:45:28.608163+00:00",
- "updated": "2026-12-26T15:45:28.608163+00:00"
+ "last_scan": "2026-12-26T16:00:47.596595+00:00",
+ "updated": "2026-12-26T16:00:47.596595+00:00"
 }
