@@ -2011,6 +2011,7 @@
   "apache/seatunnel#14192",
   "apache/seatunnel#14249",
   "apache/seatunnel#14285",
+  "apache/seatunnel#14340",
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/stormcrawler#2353",
@@ -4937,10 +4938,11 @@
   "OWASP/SecurityShepherd#1086": "Documentation,Enhancement",
   "OWASP/mas-website#127": "",
   "OWASP/DockSec#340": "bug,cli,core,triaged",
-  "OWASP/DockSec#342": "bug,core,duplicate,triaged"
+  "OWASP/DockSec#342": "bug,core,duplicate,triaged",
+  "OWASP/Nettacker#1377": ""
  },
  "free": [
-  "jenkinsci/resources-ai-chatbot-plugin#640"
+  "apache/seatunnel#14340"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4954,6 +4956,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T11:45:43.657733+00:00",
- "updated": "2026-12-26T11:45:43.657733+00:00"
+ "last_scan": "2026-12-26T12:00:49.382776+00:00",
+ "updated": "2026-12-26T12:00:49.382776+00:00"
 }
