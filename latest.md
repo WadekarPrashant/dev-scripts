@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-26 13:15 UTC  
+Last run: 2026-12-26 13:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-26T12:00:52Z: **85** new, **1** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-26T12:15:34Z: **100** new, **8** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [RocketChat/EmbeddedChat#1540](https://github.com/RocketChat/EmbeddedChat/issues/1540) bug(ai-adapter): GeminiAdapter sends the API key in the URL query string
+- [RocketChat/Rocket.Chat#44860](https://github.com/RocketChat/Rocket.Chat/issues/44860) [BUG] useLocalStorage returns stale values when the storage key changes
+- [OneBusAway/vehicle-positions#1342](https://github.com/OneBusAway/vehicle-positions/issues/1342) alerting: durably schedule retries for transient webhook failures
