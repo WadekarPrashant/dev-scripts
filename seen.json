@@ -1755,6 +1755,8 @@
   "apache/beam#41764",
   "apache/caldera#3490",
   "apache/caldera#3491",
+  "apache/caldera#3498",
+  "apache/caldera#3499",
   "apache/camel-k#7009",
   "apache/camel-k#7023",
   "apache/camel-k#7024",
@@ -4768,7 +4770,9 @@
   "OWASP/www-project-ai-testing-guide#104": "",
   "OWASP/Nest#6381": ""
  },
- "free": [],
+ "free": [
+  "apache/caldera#3499"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4780,6 +4784,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T00:15:27.513987+00:00",
- "updated": "2026-12-26T00:15:27.513987+00:00"
+ "last_scan": "2026-12-26T00:30:38.036907+00:00",
+ "updated": "2026-12-26T00:30:38.036907+00:00"
 }
