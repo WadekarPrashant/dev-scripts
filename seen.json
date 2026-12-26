@@ -374,6 +374,7 @@
   "AOSSIE-Org/Rein#731",
   "AOSSIE-Org/Rein#735",
   "AOSSIE-Org/Rein#737",
+  "AOSSIE-Org/Rein#740",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -907,6 +908,7 @@
   "ML4SCI/DeepLense-AI-Scientist#987",
   "ML4SCI/DeepLense-AI-Scientist#988",
   "ML4SCI/DeepLense-AI-Scientist#990",
+  "ML4SCI/DeepLense-AI-Scientist#991",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -2254,6 +2256,7 @@
   "jenkinsci/jenkins#28254",
   "jenkinsci/jenkins#28256",
   "jenkinsci/jenkins#28259",
+  "jenkinsci/jenkins#28267",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -3156,6 +3159,7 @@
   "openfoodfacts/smooth-app#8253",
   "openfoodfacts/smooth-app#8254",
   "openfoodfacts/smooth-app#8255",
+  "openfoodfacts/smooth-app#8259",
   "openfoodfacts/taxonomy-editor#800",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
@@ -3482,6 +3486,7 @@
   "sugarlabs/musicblocks#11787",
   "sugarlabs/musicblocks#11789",
   "sugarlabs/musicblocks#11791",
+  "sugarlabs/musicblocks#11792",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -4868,9 +4873,9 @@
   "OWASP/DecodeBox#200": "bug"
  },
  "free": [
-  "CCExtractor/ccsync#500",
-  "ML4SCI/DeepLense-AI-Scientist#990",
-  "sugarlabs/musicblocks#11791"
+  "AOSSIE-Org/Rein#740",
+  "ML4SCI/DeepLense-AI-Scientist#991",
+  "openfoodfacts/smooth-app#8259"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4883,6 +4888,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T08:00:50.140527+00:00",
- "updated": "2026-12-26T08:00:50.140527+00:00"
+ "last_scan": "2026-12-26T08:15:28.713054+00:00",
+ "updated": "2026-12-26T08:15:28.713054+00:00"
 }
