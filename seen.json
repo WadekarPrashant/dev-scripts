@@ -2332,6 +2332,7 @@
   "chaoss/CollectOSS#667",
   "chaoss/CollectOSS#670",
   "chaoss/CollectOSS#671",
+  "chaoss/CollectOSS#674",
   "chaoss/community#839",
   "chaoss/grimoirelab-core#228",
   "cncf/endusers#2167",
@@ -2733,6 +2734,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#196",
   "jenkinsci/user-guide-ai-chatbot-plugin#199",
   "jenkinsci/user-guide-ai-chatbot-plugin#200",
+  "jenkinsci/user-guide-ai-chatbot-plugin#201",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -5289,9 +5291,13 @@
   "OWASP/cornucopia#3996": "",
   "OWASP/cornucopia#3994": "",
   "OWASP/CheatSheetSeries#3374": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
-  "OWASP/DockSec#351": "bug,ci,ci-failure,triaged"
+  "OWASP/DockSec#351": "bug,ci,ci-failure,triaged",
+  "OWASP/SecurityShepherd#1180": "Documentation,Enhancement,WebApp",
+  "OWASP/DockSec#352": "bug,ci,ci-failure,triaged"
  },
- "free": [],
+ "free": [
+  "chaoss/CollectOSS#674"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5304,6 +5310,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T22:30:38.716060+00:00",
- "updated": "2026-12-26T22:30:38.716060+00:00"
+ "last_scan": "2026-12-26T22:45:41.982979+00:00",
+ "updated": "2026-12-26T22:45:41.982979+00:00"
 }
