@@ -96,6 +96,9 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#369",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#370",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#376",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#378",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#379",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#381",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -4921,10 +4924,11 @@
   "OWASP/legacy2mcp#130": "documentation,help wanted,legacy-tech",
   "OWASP/SecurityShepherd#1086": "Documentation,Enhancement",
   "OWASP/mas-website#127": "",
-  "OWASP/DockSec#340": "bug,cli,core,triaged"
+  "OWASP/DockSec#340": "bug,cli,core,triaged",
+  "OWASP/DockSec#342": "bug,core,duplicate,triaged"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1337"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#378"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4938,6 +4942,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T10:45:27.644155+00:00",
- "updated": "2026-12-26T10:45:27.644155+00:00"
+ "last_scan": "2026-12-26T11:00:49.866141+00:00",
+ "updated": "2026-12-26T11:00:49.866141+00:00"
 }
