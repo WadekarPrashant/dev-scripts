@@ -1708,6 +1708,7 @@
   "RocketChat/EmbeddedChat#1535",
   "RocketChat/EmbeddedChat#1536",
   "RocketChat/EmbeddedChat#1538",
+  "RocketChat/EmbeddedChat#1540",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -4966,10 +4967,12 @@
   "OWASP/Nest#6392": "bug",
   "OWASP/Nest#6391": "bug",
   "OWASP/Nest#6390": "bug",
-  "OWASP/DockSec#345": "bug,cli,core,triaged"
+  "OWASP/DockSec#345": "bug,cli,core,triaged",
+  "OWASP/legacy2mcp#364": "",
+  "OWASP/OpenCRE#1084": "P2,enhancement,not ready for development,untriaged"
  },
  "free": [
-  "jenkinsci/user-guide-ai-chatbot-plugin#189"
+  "RocketChat/EmbeddedChat#1540"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4983,6 +4986,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T13:00:52.860373+00:00",
- "updated": "2026-12-26T13:00:52.860373+00:00"
+ "last_scan": "2026-12-26T13:15:34.851137+00:00",
+ "updated": "2026-12-26T13:15:34.851137+00:00"
 }
