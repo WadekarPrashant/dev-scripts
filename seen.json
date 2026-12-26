@@ -426,6 +426,8 @@
   "CCExtractor/ccextractor#2600",
   "CCExtractor/ccextractor#2601",
   "CCExtractor/ccextractor#2615",
+  "CCExtractor/ccextractor#2616",
+  "CCExtractor/ccextractor#2617",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -482,6 +484,7 @@
   "CircuitVerse/CircuitVerse#8578",
   "CircuitVerse/CircuitVerse#8583",
   "CircuitVerse/CircuitVerse#8587",
+  "CircuitVerse/CircuitVerse#8592",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
@@ -1429,6 +1432,10 @@
   "OneBusAway/onebusaway-ios#2819",
   "OneBusAway/onebusaway-ios#2820",
   "OneBusAway/onebusaway-ios#2826",
+  "OneBusAway/onebusaway-ios#2828",
+  "OneBusAway/onebusaway-ios#2829",
+  "OneBusAway/onebusaway-ios#2832",
+  "OneBusAway/onebusaway-ios#2833",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1441,6 +1448,7 @@
   "OneBusAway/otpkit#218",
   "OneBusAway/otpkit#224",
   "OneBusAway/otpkit#226",
+  "OneBusAway/otpkit#228",
   "OneBusAway/sidecar#224",
   "OneBusAway/sidecar#226",
   "OneBusAway/sidecar#227",
@@ -4824,7 +4832,9 @@
   "OWASP/cve-lite-cli#2488": "bug,ci,needs triage",
   "OWASP/Nest#6382": "",
   "OWASP/cornucopia#3987": "",
-  "OWASP/cornucopia#3985": ""
+  "OWASP/cornucopia#3985": "",
+  "OWASP/Nest#6383": "bug",
+  "OWASP/cornucopia#3989": ""
  },
  "free": [],
  "claimable_seen": [
@@ -4838,6 +4848,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T07:00:49.954542+00:00",
- "updated": "2026-12-26T07:00:49.954542+00:00"
+ "last_scan": "2026-12-26T07:15:44.841009+00:00",
+ "updated": "2026-12-26T07:15:44.841009+00:00"
 }
