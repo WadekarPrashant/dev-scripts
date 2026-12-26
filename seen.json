@@ -1426,6 +1426,7 @@
   "OneBusAway/sidecar#228",
   "OneBusAway/sidecar#229",
   "OneBusAway/sidecar#233",
+  "OneBusAway/sidecar#237",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1500,6 +1501,9 @@
   "OneBusAway/vehicle-positions#1320",
   "OneBusAway/vehicle-positions#1322",
   "OneBusAway/vehicle-positions#1323",
+  "OneBusAway/vehicle-positions#1328",
+  "OneBusAway/vehicle-positions#1329",
+  "OneBusAway/vehicle-positions#1330",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1843,6 +1847,13 @@
   "apache/hudi-rs#1585",
   "apache/hudi-rs#1589",
   "apache/hudi-rs#1601",
+  "apache/hudi-rs#1603",
+  "apache/hudi-rs#1604",
+  "apache/hudi-rs#1605",
+  "apache/hudi-rs#1606",
+  "apache/hudi-rs#1607",
+  "apache/hudi-rs#1609",
+  "apache/hudi-rs#1610",
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/kyuubi#7890",
@@ -4778,7 +4789,15 @@
   "OWASP/Nest#6381": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": ""
  },
- "free": [],
+ "free": [
+  "apache/hudi-rs#1603",
+  "apache/hudi-rs#1604",
+  "apache/hudi-rs#1605",
+  "apache/hudi-rs#1606",
+  "apache/hudi-rs#1607",
+  "apache/hudi-rs#1609",
+  "apache/hudi-rs#1610"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4790,6 +4809,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T03:00:54.323898+00:00",
- "updated": "2026-12-26T03:00:54.323898+00:00"
+ "last_scan": "2026-12-26T03:15:30.763133+00:00",
+ "updated": "2026-12-26T03:15:30.763133+00:00"
 }
