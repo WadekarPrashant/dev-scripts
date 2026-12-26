@@ -368,6 +368,7 @@
   "AOSSIE-Org/Rein#730",
   "AOSSIE-Org/Rein#731",
   "AOSSIE-Org/Rein#735",
+  "AOSSIE-Org/Rein#737",
   "AOSSIE-Org/Resonate#924",
   "AOSSIE-Org/Resonate#927",
   "AOSSIE-Org/Resonate#930",
@@ -885,6 +886,11 @@
   "ML4SCI/DeepLense-AI-Scientist#962",
   "ML4SCI/DeepLense-AI-Scientist#963",
   "ML4SCI/DeepLense-AI-Scientist#964",
+  "ML4SCI/DeepLense-AI-Scientist#969",
+  "ML4SCI/DeepLense-AI-Scientist#971",
+  "ML4SCI/DeepLense-AI-Scientist#972",
+  "ML4SCI/DeepLense-AI-Scientist#973",
+  "ML4SCI/DeepLense-AI-Scientist#974",
   "ML4SCI/EXXA#40",
   "ML4SCI/EXXA#45",
   "ML4SCI/GENIE#41",
@@ -4793,7 +4799,8 @@
   "OWASP/www-project-ai-testing-guide#104": "",
   "OWASP/Nest#6381": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": "",
-  "OWASP/cve-lite-cli#2487": "enhancement,needs triage"
+  "OWASP/cve-lite-cli#2487": "enhancement,needs triage",
+  "OWASP/cve-lite-cli#2488": "bug,ci,needs triage"
  },
  "free": [],
  "claimable_seen": [
@@ -4807,6 +4814,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T04:15:28.059723+00:00",
- "updated": "2026-12-26T04:15:28.059723+00:00"
+ "last_scan": "2026-12-26T04:30:38.455138+00:00",
+ "updated": "2026-12-26T04:30:38.455138+00:00"
 }
