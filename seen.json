@@ -5147,12 +5147,10 @@
   "OWASP/cve-lite-cli#2489": "bug,needs triage",
   "OWASP/Nettacker#2065": "",
   "OWASP/DecodeBox#208": "enhancement",
-  "OWASP/DockSec#347": "bug,config,core,good first issue,triaged"
+  "OWASP/DockSec#347": "bug,config,core,good first issue,triaged",
+  "OWASP/wstg#1919": "revise"
  },
- "free": [
-  "jenkinsci/resources-ai-chatbot-plugin#645",
-  "kornia/kornia-rs#2010"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5165,6 +5163,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T16:00:47.596595+00:00",
- "updated": "2026-12-26T16:00:47.596595+00:00"
+ "last_scan": "2026-12-26T16:15:32.637098+00:00",
+ "updated": "2026-12-26T16:15:32.637098+00:00"
 }
