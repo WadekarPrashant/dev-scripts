@@ -2687,6 +2687,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#645",
   "jenkinsci/resources-ai-chatbot-plugin#647",
   "jenkinsci/resources-ai-chatbot-plugin#648",
+  "jenkinsci/resources-ai-chatbot-plugin#650",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -5311,6 +5312,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T23:30:47.210102+00:00",
- "updated": "2026-12-26T23:30:47.210102+00:00"
+ "last_scan": "2026-12-26T23:45:28.102166+00:00",
+ "updated": "2026-12-26T23:45:28.102166+00:00"
 }
