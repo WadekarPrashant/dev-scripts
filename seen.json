@@ -516,6 +516,7 @@
   "CircuitVerse/cv-frontend-vue#1745",
   "CircuitVerse/cv-frontend-vue#1746",
   "CircuitVerse/cv-frontend-vue#1747",
+  "CircuitVerse/disposable_email#38",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
@@ -4793,7 +4794,9 @@
   "OWASP/Nest#6381": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#98": ""
  },
- "free": [],
+ "free": [
+  "CircuitVerse/disposable_email#38"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -4805,6 +4808,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T03:30:39.101796+00:00",
- "updated": "2026-12-26T03:30:39.101796+00:00"
+ "last_scan": "2026-12-26T03:45:28.350684+00:00",
+ "updated": "2026-12-26T03:45:28.350684+00:00"
 }
