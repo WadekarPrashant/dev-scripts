@@ -398,6 +398,7 @@
   "AOSSIE-Org/Resonate-Backend#196",
   "AOSSIE-Org/Resonate-Backend#198",
   "AOSSIE-Org/SkillBot#101",
+  "AOSSIE-Org/SkillBot#103",
   "AOSSIE-Org/SkillBot#74",
   "AOSSIE-Org/SkillBot#76",
   "AOSSIE-Org/SkillBot#81",
@@ -1856,6 +1857,7 @@
   "RocketChat/Rocket.Chat.ReactNative#8073",
   "RocketChat/Rocket.Chat.ReactNative#8076",
   "RocketChat/Rocket.Chat.ReactNative#8096",
+  "RocketChat/Rocket.Chat.ReactNative#8098",
   "RocketChat/feature-requests#1003",
   "RocketChat/rocketchat-compose#32",
   "Submitty/Submitty#13749",
@@ -2017,6 +2019,7 @@
   "apache/seatunnel#14249",
   "apache/seatunnel#14285",
   "apache/seatunnel#14340",
+  "apache/seatunnel#14341",
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/stormcrawler#2353",
@@ -2764,6 +2767,8 @@
   "mautic/mautic#18712",
   "mautic/mautic#18720",
   "mautic/mautic#18728",
+  "mautic/mautic#18826",
+  "mautic/mautic#18828",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -4758,7 +4763,7 @@
   "OWASP/Nest#6347": "bug",
   "OWASP/Nest#6350": "bug",
   "OWASP/Nest#6349": "bug",
-  "OWASP/CheatSheetSeries#3339": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/CheatSheetSeries#3339": "ACK_OBTAINED,UPDATE_CS",
   "OWASP/Nest#6351": "bug",
   "OWASP/cve-lite-cli#2445": "documentation,enhancement,in-house",
   "OWASP/Nest#6352": "bug",
@@ -4947,12 +4952,13 @@
   "OWASP/mas-website#127": "",
   "OWASP/DockSec#340": "bug,cli,core,triaged",
   "OWASP/DockSec#342": "bug,core,duplicate,triaged",
-  "OWASP/Nettacker#1377": ""
+  "OWASP/Nettacker#1377": "",
+  "OWASP/APTS#84": "",
+  "OWASP/CheatSheetSeries#3354": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "AOSSIE-Org/Perspective#209",
-  "ML4SCI/DeepLense-AI-Scientist#1009",
-  "tarantool/tarantool#14204"
+  "AOSSIE-Org/SkillBot#103",
+  "apache/seatunnel#14341"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -4966,6 +4972,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-26T12:15:30.773290+00:00",
- "updated": "2026-12-26T12:15:30.773290+00:00"
+ "last_scan": "2026-12-26T12:30:38.690846+00:00",
+ "updated": "2026-12-26T12:30:38.690846+00:00"
 }
