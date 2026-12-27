@@ -1,11 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-27 17:00 UTC  
+Last run: 2026-12-27 17:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-27T15:53:26Z: **160** new, **17** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-27T16:00:50Z: **182** new, **31** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Gitcord-GithubDiscordBot#435](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/435) **[beginner]** [GOOD FIRST ISSUE]: Normalize naive now datetime to UTC in build_contribution_summary_message
-- [sugarlabs/musicblocks#11886](https://github.com/sugarlabs/musicblocks/issues/11886) [Bug] Music Keyboard does not remove wheel and DOMMouseScroll listeners on widget close
+- [ML4SCI/DeepLense-AI-Scientist#1058](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1058) scripts/prepare_deeplense_dataset.py: ~ isn't expanded in --src or --out
+- [CCExtractor/ccsync#506](https://github.com/CCExtractor/ccsync/issues/506) Select All checkbox remains checked after navigating to a different task page
