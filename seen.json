@@ -1,11 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#260",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#262",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#264",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#266",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#268",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#271",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#276",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#279",
@@ -161,6 +155,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#527",
   "AOSSIE-Org/OpenVerifiableLLM#528",
   "AOSSIE-Org/OpenVerifiableLLM#529",
+  "AOSSIE-Org/OpenVerifiableLLM#530",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -276,6 +271,7 @@
   "AOSSIE-Org/PictoPy#1945",
   "AOSSIE-Org/PictoPy#1946",
   "AOSSIE-Org/PictoPy#1947",
+  "AOSSIE-Org/PictoPy#1948",
   "AOSSIE-Org/PullRequestDashboard#72",
   "AOSSIE-Org/PullRequestDashboard#73",
   "AOSSIE-Org/PullRequestDashboard#78",
@@ -538,6 +534,7 @@
   "CircuitVerse/cv-frontend-vue#1759",
   "CircuitVerse/cv-frontend-vue#1761",
   "CircuitVerse/cv-frontend-vue#1764",
+  "CircuitVerse/cv-frontend-vue#1768",
   "CircuitVerse/disposable_email#38",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
@@ -1635,6 +1632,7 @@
   "OneBusAway/otpkit#228",
   "OneBusAway/otpkit#231",
   "OneBusAway/otpkit#233",
+  "OneBusAway/otpkit#235",
   "OneBusAway/sidecar#224",
   "OneBusAway/sidecar#226",
   "OneBusAway/sidecar#227",
@@ -2753,6 +2751,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#200",
   "jenkinsci/user-guide-ai-chatbot-plugin#201",
   "jenkinsci/user-guide-ai-chatbot-plugin#206",
+  "jenkinsci/user-guide-ai-chatbot-plugin#207",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -3597,6 +3596,7 @@
   "orcasound/pods-ai#645",
   "orcasound/pods-ai#648",
   "plone/aurora#508",
+  "processing/Processing-Foundation-GSoC#60",
   "rizinorg/rizin#7395",
   "rust-lang/rust#167304",
   "rust-lang/rust#167329",
@@ -5460,9 +5460,14 @@
   "OWASP/Nest#6408": "",
   "OWASP/DockSec#402": "bug,core,triaged",
   "OWASP/DockSec#406": "bug,cli,core,triaged",
-  "OWASP/cve-lite-cli#2500": "bug,needs triage"
+  "OWASP/cve-lite-cli#2500": "bug,needs triage",
+  "OWASP/Nettacker#2071": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#530",
+  "OneBusAway/otpkit#235",
+  "processing/Processing-Foundation-GSoC#60"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5475,6 +5480,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T10:15:28.195862+00:00",
- "updated": "2026-12-27T10:15:28.195862+00:00"
+ "last_scan": "2026-12-27T10:30:39.831944+00:00",
+ "updated": "2026-12-27T10:30:39.831944+00:00"
 }
