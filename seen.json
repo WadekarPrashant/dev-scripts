@@ -1,6 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/IndexedDB-Import-Export#155",
   "AOSSIE-Org/IndexedDB-Import-Export#156",
   "AOSSIE-Org/IndexedDB-Import-Export#159",
   "AOSSIE-Org/LibrEd#14",
@@ -3062,6 +3061,7 @@
   "mautic/mautic#18728",
   "mautic/mautic#18826",
   "mautic/mautic#18828",
+  "mautic/mautic#18846",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -5508,6 +5508,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T15:30:38.246147+00:00",
- "updated": "2026-12-27T15:30:38.246147+00:00"
+ "last_scan": "2026-12-27T15:45:30.686497+00:00",
+ "updated": "2026-12-27T15:45:30.686497+00:00"
 }
