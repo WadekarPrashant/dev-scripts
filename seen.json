@@ -1,6 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Rein#639",
   "AOSSIE-Org/Rein#642",
   "AOSSIE-Org/Rein#645",
   "AOSSIE-Org/Rein#647",
@@ -3075,6 +3074,7 @@
   "meshery/meshery#26783",
   "meshery/meshery#27109",
   "meshery/meshery#27195",
+  "meshery/meshery#27242",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -5535,7 +5535,8 @@
   "OWASP/cve-lite-cli#2523": "bug,needs triage,parser",
   "OWASP/DockSec#427": "bug,core,triaged",
   "OWASP/cve-lite-cli#2525": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2527": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2527": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2529": "bug,needs triage,parser"
  },
  "free": [],
  "claimable_seen": [
@@ -5550,6 +5551,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T22:00:47.530656+00:00",
- "updated": "2026-12-27T22:00:47.530656+00:00"
+ "last_scan": "2026-12-27T22:15:28.185535+00:00",
+ "updated": "2026-12-27T22:15:28.185535+00:00"
 }
