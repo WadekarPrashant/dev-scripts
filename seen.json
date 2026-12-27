@@ -5534,7 +5534,8 @@
   "OWASP/cve-lite-cli#2521": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2523": "bug,needs triage,parser",
   "OWASP/DockSec#427": "bug,core,triaged",
-  "OWASP/cve-lite-cli#2525": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2525": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2527": "bug,needs triage,parser"
  },
  "free": [],
  "claimable_seen": [
@@ -5549,6 +5550,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T21:45:32.212051+00:00",
- "updated": "2026-12-27T21:45:32.212051+00:00"
+ "last_scan": "2026-12-27T22:00:47.530656+00:00",
+ "updated": "2026-12-27T22:00:47.530656+00:00"
 }
