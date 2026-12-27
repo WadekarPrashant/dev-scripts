@@ -1,9 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#378",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#379",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#381",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#383",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#386",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#387",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#391",
@@ -115,6 +111,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#528",
   "AOSSIE-Org/OpenVerifiableLLM#529",
   "AOSSIE-Org/OpenVerifiableLLM#530",
+  "AOSSIE-Org/OpenVerifiableLLM#533",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -2486,6 +2483,8 @@
   "jenkinsci/configuration-as-code-plugin#3008",
   "jenkinsci/coverage-model#393",
   "jenkinsci/coverage-model#400",
+  "jenkinsci/coverage-model#401",
+  "jenkinsci/coverage-model#402",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
   "jenkinsci/docker-plugin#1396",
@@ -2975,6 +2974,7 @@
   "learningequality/kolibri-design-system#1470",
   "learningequality/le-skills#199",
   "learningequality/le-skills#208",
+  "learningequality/le-skills#211",
   "learningequality/le-utils#267",
   "learningequality/le-utils#272",
   "learningequality/managed-united-utils#1",
@@ -5479,10 +5479,14 @@
   "OWASP/DecodeBox#224": "",
   "OWASP/DecodeBox#222": "",
   "OWASP/Agentic-Threat-Auditor#37": "enhancement,good first issue",
-  "OWASP/cve-lite-cli#2503": "bug,needs triage,performance"
+  "OWASP/cve-lite-cli#2503": "bug,needs triage,performance",
+  "OWASP/DecodeBox#227": "",
+  "OWASP/DecodeBox#226": "",
+  "OWASP/Nettacker#2072": ""
  },
  "free": [
-  "jenkinsci/coverage-model#400"
+  "jenkinsci/coverage-model#401",
+  "learningequality/le-skills#211"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5496,6 +5500,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T13:00:49.442115+00:00",
- "updated": "2026-12-27T13:00:49.442115+00:00"
+ "last_scan": "2026-12-27T13:15:28.883468+00:00",
+ "updated": "2026-12-27T13:15:28.883468+00:00"
 }
