@@ -1,10 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Rein#618",
-  "AOSSIE-Org/Rein#620",
-  "AOSSIE-Org/Rein#623",
-  "AOSSIE-Org/Rein#626",
-  "AOSSIE-Org/Rein#628",
   "AOSSIE-Org/Rein#629",
   "AOSSIE-Org/Rein#630",
   "AOSSIE-Org/Rein#632",
@@ -2247,6 +2242,7 @@
   "apache/tsfile#1261",
   "apache/tsfile#1262",
   "apache/tsfile#1263",
+  "apache/tsfile#1326",
   "chaoss/8Knot#1295",
   "chaoss/8Knot#1296",
   "chaoss/8Knot#1297",
@@ -2715,6 +2711,9 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#211",
   "jenkinsci/user-guide-ai-chatbot-plugin#214",
   "jenkinsci/user-guide-ai-chatbot-plugin#216",
+  "jenkinsci/user-guide-ai-chatbot-plugin#217",
+  "jenkinsci/user-guide-ai-chatbot-plugin#218",
+  "jenkinsci/user-guide-ai-chatbot-plugin#219",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -3880,6 +3879,7 @@
   "sugarlabs/musicblocks#11891",
   "sugarlabs/musicblocks#11896",
   "sugarlabs/musicblocks#11897",
+  "sugarlabs/musicblocks#11900",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5527,12 +5527,15 @@
   "OWASP/legacy2mcp#390": "",
   "OWASP/Nest#6436": "bug",
   "OWASP/Nest#6435": "bug",
-  "OWASP/Nest#6434": ""
+  "OWASP/Nest#6434": "",
+  "OWASP/mastg#4083": "",
+  "OWASP/Nest#6437": "bug"
  },
  "free": [
-  "OneBusAway/sidecar#466",
-  "jenkinsci/resources-ai-chatbot-plugin#666",
-  "jenkinsci/resources-ai-chatbot-plugin#667"
+  "apache/tsfile#1326",
+  "jenkinsci/user-guide-ai-chatbot-plugin#217",
+  "jenkinsci/user-guide-ai-chatbot-plugin#218",
+  "jenkinsci/user-guide-ai-chatbot-plugin#219"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5546,6 +5549,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T19:45:50.009590+00:00",
- "updated": "2026-12-27T19:45:50.009590+00:00"
+ "last_scan": "2026-12-27T20:01:02.034259+00:00",
+ "updated": "2026-12-27T20:01:02.034259+00:00"
 }
