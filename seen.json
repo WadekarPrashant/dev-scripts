@@ -1,20 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/PictoPy#1852",
-  "AOSSIE-Org/PictoPy#1857",
-  "AOSSIE-Org/PictoPy#1859",
-  "AOSSIE-Org/PictoPy#1862",
-  "AOSSIE-Org/PictoPy#1863",
-  "AOSSIE-Org/PictoPy#1864",
-  "AOSSIE-Org/PictoPy#1866",
-  "AOSSIE-Org/PictoPy#1868",
-  "AOSSIE-Org/PictoPy#1869",
-  "AOSSIE-Org/PictoPy#1870",
-  "AOSSIE-Org/PictoPy#1871",
-  "AOSSIE-Org/PictoPy#1872",
-  "AOSSIE-Org/PictoPy#1873",
-  "AOSSIE-Org/PictoPy#1874",
-  "AOSSIE-Org/PictoPy#1875",
   "AOSSIE-Org/PictoPy#1876",
   "AOSSIE-Org/PictoPy#1878",
   "AOSSIE-Org/PictoPy#1880",
@@ -396,6 +381,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1056",
   "ML4SCI/DeepLense-AI-Scientist#1057",
   "ML4SCI/DeepLense-AI-Scientist#1058",
+  "ML4SCI/DeepLense-AI-Scientist#1059",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -1504,6 +1490,8 @@
   "OneBusAway/onebusaway-ios#3026",
   "OneBusAway/onebusaway-ios#3028",
   "OneBusAway/onebusaway-ios#3030",
+  "OneBusAway/onebusaway-ios#3032",
+  "OneBusAway/onebusaway-ios#3034",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1605,6 +1593,9 @@
   "OneBusAway/sidecar#392",
   "OneBusAway/sidecar#394",
   "OneBusAway/sidecar#396",
+  "OneBusAway/sidecar#398",
+  "OneBusAway/sidecar#400",
+  "OneBusAway/sidecar#402",
   "OneBusAway/trip-updates#53",
   "OneBusAway/trip-updates#62",
   "OneBusAway/trip-updates#63",
@@ -1774,6 +1765,15 @@
   "OneBusAway/vehicle-positions#1510",
   "OneBusAway/vehicle-positions#1512",
   "OneBusAway/vehicle-positions#1514",
+  "OneBusAway/vehicle-positions#1516",
+  "OneBusAway/vehicle-positions#1518",
+  "OneBusAway/vehicle-positions#1520",
+  "OneBusAway/vehicle-positions#1522",
+  "OneBusAway/vehicle-positions#1524",
+  "OneBusAway/vehicle-positions#1526",
+  "OneBusAway/vehicle-positions#1528",
+  "OneBusAway/vehicle-positions#1530",
+  "OneBusAway/vehicle-positions#1531",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -5508,11 +5508,13 @@
   "OWASP/cve-lite-cli#2508": "bug,needs triage",
   "OWASP/Nest#6422": "",
   "OWASP/Nest#6423": "bug",
-  "OWASP/OpenCRE#1016": ""
+  "OWASP/OpenCRE#1016": "",
+  "OWASP/Nest#6426": "bug",
+  "OWASP/Nest#6425": "",
+  "OWASP/Nest#6424": ""
  },
  "free": [
-  "AOSSIE-Org/CarbonTracker#70",
-  "AOSSIE-Org/OpenVerifiableLLM#538"
+  "AOSSIE-Org/CarbonTracker#70"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5526,6 +5528,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T17:45:30.976255+00:00",
- "updated": "2026-12-27T17:45:30.976255+00:00"
+ "last_scan": "2026-12-27T18:00:51.062489+00:00",
+ "updated": "2026-12-27T18:00:51.062489+00:00"
 }
