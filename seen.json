@@ -1,6 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Rein#645",
   "AOSSIE-Org/Rein#647",
   "AOSSIE-Org/Rein#648",
   "AOSSIE-Org/Rein#649",
@@ -2467,6 +2466,7 @@
   "jenkinsci/emotional-jenkins-plugin#39",
   "jenkinsci/emotional-jenkins-plugin#40",
   "jenkinsci/git-client-plugin#1823",
+  "jenkinsci/git-forensics-plugin#1371",
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/gitee-plugin#231",
   "jenkinsci/github-branch-source-plugin#1591",
@@ -5538,10 +5538,12 @@
   "OWASP/cve-lite-cli#2527": "bug,needs triage,parser",
   "OWASP/cve-lite-cli#2529": "bug,needs triage,parser",
   "OWASP/CheatSheetSeries#3385": "",
-  "OWASP/AISVS#1301": ""
+  "OWASP/AISVS#1301": "",
+  "OWASP/DockSec#429": "bug,core,triaged",
+  "OWASP/OpenCRE#1309": ""
  },
  "free": [
-  "RocketChat/EmbeddedChat#1563"
+  "jenkinsci/git-forensics-plugin#1371"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5555,6 +5557,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T23:00:57.358807+00:00",
- "updated": "2026-12-27T23:00:57.358807+00:00"
+ "last_scan": "2026-12-27T23:15:28.421546+00:00",
+ "updated": "2026-12-27T23:15:28.421546+00:00"
 }
