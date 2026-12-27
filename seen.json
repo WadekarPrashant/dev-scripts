@@ -1,6 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Rein#642",
   "AOSSIE-Org/Rein#645",
   "AOSSIE-Org/Rein#647",
   "AOSSIE-Org/Rein#648",
@@ -1878,6 +1877,7 @@
   "RocketChat/EmbeddedChat#1555",
   "RocketChat/EmbeddedChat#1559",
   "RocketChat/EmbeddedChat#1561",
+  "RocketChat/EmbeddedChat#1563",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -5513,7 +5513,7 @@
   "OWASP/Nest#6425": "",
   "OWASP/Nest#6424": "",
   "OWASP/DecodeBox#240": "enhancement",
-  "OWASP/cve-lite-cli#2520": "enhancement,needs triage,performance",
+  "OWASP/cve-lite-cli#2520": "enhancement,in-house,performance",
   "OWASP/DockSec#421": "bug,core,triaged",
   "OWASP/Nest#6428": "bug",
   "OWASP/Nest#6427": "",
@@ -5540,7 +5540,9 @@
   "OWASP/CheatSheetSeries#3385": "",
   "OWASP/AISVS#1301": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/EmbeddedChat#1563"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5553,6 +5555,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T22:45:25.163772+00:00",
- "updated": "2026-12-27T22:45:25.163772+00:00"
+ "last_scan": "2026-12-27T23:00:57.358807+00:00",
+ "updated": "2026-12-27T23:00:57.358807+00:00"
 }
