@@ -1,21 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/PictoPy#1907",
-  "AOSSIE-Org/PictoPy#1908",
-  "AOSSIE-Org/PictoPy#1909",
-  "AOSSIE-Org/PictoPy#1912",
-  "AOSSIE-Org/PictoPy#1913",
-  "AOSSIE-Org/PictoPy#1914",
-  "AOSSIE-Org/PictoPy#1915",
-  "AOSSIE-Org/PictoPy#1917",
-  "AOSSIE-Org/PictoPy#1920",
-  "AOSSIE-Org/PictoPy#1921",
-  "AOSSIE-Org/PictoPy#1922",
-  "AOSSIE-Org/PictoPy#1923",
-  "AOSSIE-Org/PictoPy#1924",
-  "AOSSIE-Org/PictoPy#1925",
-  "AOSSIE-Org/PictoPy#1926",
-  "AOSSIE-Org/PictoPy#1927",
   "AOSSIE-Org/PictoPy#1928",
   "AOSSIE-Org/PictoPy#1929",
   "AOSSIE-Org/PictoPy#1930",
@@ -1473,6 +1457,12 @@
   "OneBusAway/onebusaway-ios#3036",
   "OneBusAway/onebusaway-ios#3038",
   "OneBusAway/onebusaway-ios#3039",
+  "OneBusAway/onebusaway-ios#3041",
+  "OneBusAway/onebusaway-ios#3043",
+  "OneBusAway/onebusaway-ios#3046",
+  "OneBusAway/onebusaway-ios#3048",
+  "OneBusAway/onebusaway-ios#3049",
+  "OneBusAway/onebusaway-ios#3051",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1589,6 +1579,8 @@
   "OneBusAway/sidecar#422",
   "OneBusAway/sidecar#424",
   "OneBusAway/sidecar#426",
+  "OneBusAway/sidecar#428",
+  "OneBusAway/sidecar#430",
   "OneBusAway/trip-updates#53",
   "OneBusAway/trip-updates#62",
   "OneBusAway/trip-updates#63",
@@ -1772,6 +1764,12 @@
   "OneBusAway/vehicle-positions#1539",
   "OneBusAway/vehicle-positions#1541",
   "OneBusAway/vehicle-positions#1543",
+  "OneBusAway/vehicle-positions#1545",
+  "OneBusAway/vehicle-positions#1547",
+  "OneBusAway/vehicle-positions#1549",
+  "OneBusAway/vehicle-positions#1551",
+  "OneBusAway/vehicle-positions#1553",
+  "OneBusAway/vehicle-positions#1555",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1839,6 +1837,7 @@
   "OneBusAway/wayfinder#924",
   "OneBusAway/wayfinder#925",
   "OneBusAway/wayfinder#927",
+  "OneBusAway/wayfinder#929",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -3219,6 +3218,7 @@
   "ohcnetwork/docs#192",
   "ohcnetwork/docs#193",
   "ohcnetwork/docs#194",
+  "ohcnetwork/docs#195",
   "omegaup/omegaup#10747",
   "openemr/openemr#16622",
   "openfoodfacts/data-imports#54",
@@ -5513,12 +5513,14 @@
   "OWASP/Nest#6425": "",
   "OWASP/Nest#6424": "",
   "OWASP/DecodeBox#240": "enhancement",
-  "OWASP/cve-lite-cli#2520": "enhancement,needs triage,performance"
+  "OWASP/cve-lite-cli#2520": "enhancement,needs triage,performance",
+  "OWASP/DockSec#421": "bug,core,triaged",
+  "OWASP/Nest#6428": "bug",
+  "OWASP/Nest#6427": ""
  },
  "free": [
-  "OneBusAway/onebusaway-ios#3038",
-  "jenkinsci/pipeline-dora-metrics-plugin#119",
-  "jenkinsci/pipeline-dora-metrics-plugin#120"
+  "OneBusAway/onebusaway-ios#3048",
+  "ohcnetwork/docs#195"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5532,6 +5534,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T18:15:27.967564+00:00",
- "updated": "2026-12-27T18:15:27.967564+00:00"
+ "last_scan": "2026-12-27T18:30:38.243531+00:00",
+ "updated": "2026-12-27T18:30:38.243531+00:00"
 }
