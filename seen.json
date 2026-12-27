@@ -1,13 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#386",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#387",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#391",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#393",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#394",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#395",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#398",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#401",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#404",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#406",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#407",
@@ -112,6 +104,7 @@
   "AOSSIE-Org/OpenVerifiableLLM#529",
   "AOSSIE-Org/OpenVerifiableLLM#530",
   "AOSSIE-Org/OpenVerifiableLLM#533",
+  "AOSSIE-Org/OpenVerifiableLLM#534",
   "AOSSIE-Org/OrgExplorer#481",
   "AOSSIE-Org/OrgExplorer#489",
   "AOSSIE-Org/OrgExplorer#492",
@@ -446,10 +439,12 @@
   "CircuitVerse/CircuitVerse#8592",
   "CircuitVerse/CircuitVerse#8595",
   "CircuitVerse/CircuitVerse#8599",
+  "CircuitVerse/CircuitVerse#8601",
   "CircuitVerse/community-dashboard#287",
   "CircuitVerse/community-dashboard#290",
   "CircuitVerse/community-dashboard#292",
   "CircuitVerse/community-dashboard#294",
+  "CircuitVerse/community-dashboard#297",
   "CircuitVerse/cv-frontend-vue#1670",
   "CircuitVerse/cv-frontend-vue#1672",
   "CircuitVerse/cv-frontend-vue#1674",
@@ -541,6 +536,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1045",
   "ML4SCI/DeepLense-AI-Scientist#1051",
   "ML4SCI/DeepLense-AI-Scientist#1052",
+  "ML4SCI/DeepLense-AI-Scientist#1054",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -917,6 +913,7 @@
   "ML4SCI/SYMBA#30",
   "ML4SCI/SYMBA#31",
   "ML4SCI/SYMBA#32",
+  "ML4SCI/SYMBA#33",
   "NixOS/nixpkgs#607761",
   "NixOS/nixpkgs#608011",
   "OSGeo/grass#8439",
@@ -2065,6 +2062,7 @@
   "RocketChat/Rocket.Chat#44884",
   "RocketChat/Rocket.Chat#44885",
   "RocketChat/Rocket.Chat#44886",
+  "RocketChat/Rocket.Chat#44887",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -2737,6 +2735,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#207",
   "jenkinsci/user-guide-ai-chatbot-plugin#208",
   "jenkinsci/user-guide-ai-chatbot-plugin#210",
+  "jenkinsci/user-guide-ai-chatbot-plugin#211",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -2795,6 +2794,7 @@
   "kornia/kornia-rs#2021",
   "kornia/kornia-rs#2062",
   "kornia/kornia-rs#2064",
+  "kornia/kornia-rs#2067",
   "kornia/kornia-slam#327",
   "kornia/kornia-slam#333",
   "kornia/kornia-slam#334",
@@ -5482,11 +5482,18 @@
   "OWASP/cve-lite-cli#2503": "bug,needs triage,performance",
   "OWASP/DecodeBox#227": "",
   "OWASP/DecodeBox#226": "",
-  "OWASP/Nettacker#2072": ""
+  "OWASP/Nettacker#2072": "",
+  "OWASP/pytm#427": "",
+  "OWASP/DockSec#413": "bug,core,triaged",
+  "OWASP/cornucopia#4008": "",
+  "OWASP/Nettacker#2073": ""
  },
  "free": [
-  "jenkinsci/coverage-model#401",
-  "learningequality/le-skills#211"
+  "AOSSIE-Org/OpenVerifiableLLM#534",
+  "CircuitVerse/community-dashboard#297",
+  "ML4SCI/DeepLense-AI-Scientist#1054",
+  "jenkinsci/user-guide-ai-chatbot-plugin#211",
+  "kornia/kornia-rs#2067"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5500,6 +5507,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T13:15:28.883468+00:00",
- "updated": "2026-12-27T13:15:28.883468+00:00"
+ "last_scan": "2026-12-27T13:30:42.348365+00:00",
+ "updated": "2026-12-27T13:30:42.348365+00:00"
 }
