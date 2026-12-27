@@ -1,18 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/PictoPy#1829",
-  "AOSSIE-Org/PictoPy#1833",
-  "AOSSIE-Org/PictoPy#1834",
-  "AOSSIE-Org/PictoPy#1835",
-  "AOSSIE-Org/PictoPy#1836",
-  "AOSSIE-Org/PictoPy#1841",
-  "AOSSIE-Org/PictoPy#1843",
-  "AOSSIE-Org/PictoPy#1844",
-  "AOSSIE-Org/PictoPy#1845",
-  "AOSSIE-Org/PictoPy#1846",
-  "AOSSIE-Org/PictoPy#1847",
-  "AOSSIE-Org/PictoPy#1849",
-  "AOSSIE-Org/PictoPy#1850",
   "AOSSIE-Org/PictoPy#1852",
   "AOSSIE-Org/PictoPy#1857",
   "AOSSIE-Org/PictoPy#1859",
@@ -357,6 +344,7 @@
   "CircuitVerse/cv-frontend-vue#1764",
   "CircuitVerse/cv-frontend-vue#1768",
   "CircuitVerse/cv-frontend-vue#1769",
+  "CircuitVerse/cv-frontend-vue#1771",
   "CircuitVerse/disposable_email#38",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
@@ -1512,6 +1500,10 @@
   "OneBusAway/onebusaway-ios#3018",
   "OneBusAway/onebusaway-ios#3020",
   "OneBusAway/onebusaway-ios#3022",
+  "OneBusAway/onebusaway-ios#3024",
+  "OneBusAway/onebusaway-ios#3026",
+  "OneBusAway/onebusaway-ios#3028",
+  "OneBusAway/onebusaway-ios#3030",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1611,6 +1603,8 @@
   "OneBusAway/sidecar#388",
   "OneBusAway/sidecar#390",
   "OneBusAway/sidecar#392",
+  "OneBusAway/sidecar#394",
+  "OneBusAway/sidecar#396",
   "OneBusAway/trip-updates#53",
   "OneBusAway/trip-updates#62",
   "OneBusAway/trip-updates#63",
@@ -1775,6 +1769,11 @@
   "OneBusAway/vehicle-positions#1500",
   "OneBusAway/vehicle-positions#1502",
   "OneBusAway/vehicle-positions#1504",
+  "OneBusAway/vehicle-positions#1506",
+  "OneBusAway/vehicle-positions#1508",
+  "OneBusAway/vehicle-positions#1510",
+  "OneBusAway/vehicle-positions#1512",
+  "OneBusAway/vehicle-positions#1514",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2518,6 +2517,7 @@
   "jenkinsci/harbor-plugin#85",
   "jenkinsci/hashicorp-vault-plugin#442",
   "jenkinsci/helm-charts#1945",
+  "jenkinsci/helm-charts#1959",
   "jenkinsci/http-request-plugin#371",
   "jenkinsci/ignore-committer-strategy-plugin#63",
   "jenkinsci/jenkins#28085",
@@ -5507,9 +5507,13 @@
   "OWASP/cornucopia#4011": "",
   "OWASP/cve-lite-cli#2508": "bug,needs triage",
   "OWASP/Nest#6422": "",
-  "OWASP/Nest#6423": "bug"
+  "OWASP/Nest#6423": "bug",
+  "OWASP/OpenCRE#1016": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/CarbonTracker#70",
+  "AOSSIE-Org/OpenVerifiableLLM#538"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5522,6 +5526,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T17:30:40.740419+00:00",
- "updated": "2026-12-27T17:30:40.740419+00:00"
+ "last_scan": "2026-12-27T17:45:30.976255+00:00",
+ "updated": "2026-12-27T17:45:30.976255+00:00"
 }
