@@ -1,10 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#275",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#276",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#279",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#281",
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#283",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#285",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#287",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#289",
@@ -1706,6 +1701,8 @@
   "OneBusAway/sidecar#365",
   "OneBusAway/sidecar#366",
   "OneBusAway/trip-updates#53",
+  "OneBusAway/trip-updates#62",
+  "OneBusAway/trip-updates#63",
   "OneBusAway/vehicle-positions#1134",
   "OneBusAway/vehicle-positions#1137",
   "OneBusAway/vehicle-positions#1141",
@@ -1961,6 +1958,8 @@
   "RocketChat/EmbeddedChat#1540",
   "RocketChat/EmbeddedChat#1543",
   "RocketChat/EmbeddedChat#1545",
+  "RocketChat/EmbeddedChat#1547",
+  "RocketChat/EmbeddedChat#1549",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -3597,6 +3596,7 @@
   "orcasound/pods-ai#648",
   "plone/aurora#508",
   "processing/Processing-Foundation-GSoC#60",
+  "processing/Processing-Foundation-GSoC#61",
   "rizinorg/rizin#7395",
   "rust-lang/rust#167304",
   "rust-lang/rust#167329",
@@ -5464,9 +5464,9 @@
   "OWASP/Nettacker#2071": ""
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#530",
-  "OneBusAway/otpkit#235",
-  "processing/Processing-Foundation-GSoC#60"
+  "OneBusAway/trip-updates#62",
+  "OneBusAway/trip-updates#63",
+  "processing/Processing-Foundation-GSoC#61"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5480,6 +5480,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T10:30:39.831944+00:00",
- "updated": "2026-12-27T10:30:39.831944+00:00"
+ "last_scan": "2026-12-27T10:45:42.405748+00:00",
+ "updated": "2026-12-27T10:45:42.405748+00:00"
 }

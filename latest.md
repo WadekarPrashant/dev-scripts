@@ -1,12 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-27 10:30 UTC  
+Last run: 2026-12-27 10:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-27T09:15:28Z: **78** new, **6** passed the noise/interest filter, **3** genuinely free.
+Scanned issues opened since 2026-12-27T09:30:39Z: **72** new, **5** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [processing/Processing-Foundation-GSoC#60](https://github.com/processing/Processing-Foundation-GSoC/issues/60) **[beginner]** Good First Issue for GSoC @ PF: Improve the archive
-- [OneBusAway/otpkit#235](https://github.com/OneBusAway/otpkit/issues/235) Leg.mergeLegs discards leg2.legGeometry on interlined rides, truncating merged leg polylines
-- [AOSSIE-Org/OpenVerifiableLLM#530](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/530) [BUG]: bench_sizes.py accepts invalid --seconds and --price values
+- [processing/Processing-Foundation-GSoC#61](https://github.com/processing/Processing-Foundation-GSoC/issues/61) **[beginner]** Discussion: where should the project ideas list be?
+- [OneBusAway/trip-updates#62](https://github.com/OneBusAway/trip-updates/issues/62) Remove remaining hard-coded API key and rotate it
+- [OneBusAway/trip-updates#63](https://github.com/OneBusAway/trip-updates/issues/63) Follow-ups to deterministic playback: CLAUDE.md, flush() timeout, integration tests in CI
