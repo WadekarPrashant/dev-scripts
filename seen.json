@@ -1,10 +1,5 @@
 {
  "seen": [
-  "AOSSIE-Org/CarbonTracker#66",
-  "AOSSIE-Org/CarbonTracker#68",
-  "AOSSIE-Org/CarbonTracker-WatchCompanionApp#43",
-  "AOSSIE-Org/DebateAI#817",
-  "AOSSIE-Org/DebateAI#820",
   "AOSSIE-Org/DebateAI#823",
   "AOSSIE-Org/DebateAI#824",
   "AOSSIE-Org/DebateAI#826",
@@ -102,6 +97,7 @@
   "AOSSIE-Org/Gitcord-GithubDiscordBot#401",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#404",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#406",
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#407",
   "AOSSIE-Org/IndexedDB-Import-Export#143",
   "AOSSIE-Org/IndexedDB-Import-Export#145",
   "AOSSIE-Org/IndexedDB-Import-Export#148",
@@ -2521,6 +2517,7 @@
   "jenkinsci/cloudbees-jenkins-advisor-plugin#289",
   "jenkinsci/config-file-provider-plugin#615",
   "jenkinsci/configuration-as-code-plugin#3004",
+  "jenkinsci/configuration-as-code-plugin#3008",
   "jenkinsci/coverage-model#393",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
@@ -2611,6 +2608,8 @@
   "jenkinsci/jira-plugin#1259",
   "jenkinsci/jmh-report-plugin#18",
   "jenkinsci/job-dsl-plugin#2699",
+  "jenkinsci/job-dsl-plugin#2706",
+  "jenkinsci/junit-plugin#1329",
   "jenkinsci/kubernetes-ephemeral-container-plugin#49",
   "jenkinsci/kubernetes-plugin#2905",
   "jenkinsci/kubernetes-plugin#2907",
@@ -2785,6 +2784,7 @@
   "konflux-ci/konflux-ci#10706",
   "konflux-ci/konflux-ci#10776",
   "konflux-ci/konflux-ci#10811",
+  "konflux-ci/konflux-ci#10814",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -5445,8 +5445,7 @@
   "OWASP/Nest#6402": "bug"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1454",
-  "OneBusAway/vehicle-positions#1455"
+  "konflux-ci/konflux-ci#10814"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5460,6 +5459,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-27T06:15:25.683580+00:00",
- "updated": "2026-12-27T06:15:25.683580+00:00"
+ "last_scan": "2026-12-27T06:30:39.427347+00:00",
+ "updated": "2026-12-27T06:30:39.427347+00:00"
 }
