@@ -1,6 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
   "JabRef/jabref#18086",
   "JabRef/jabref#18147",
@@ -1715,6 +1714,7 @@
   "OneBusAway/wayfinder#929",
   "OneBusAway/wayfinder#931",
   "OneBusAway/wayfinder#932",
+  "OneBusAway/wayfinder#935",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -5226,7 +5226,7 @@
   "OWASP/Nest#6375": "bug",
   "OWASP/cve-lite-cli#2473": "bug,needs triage",
   "OWASP/OpenCRE#1302": "",
-  "OWASP/cve-lite-cli#2474": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2474": "bug,parser",
   "OWASP/cornucopia#3979": "",
   "OWASP/mastg#4052": "",
   "OWASP/cve-lite-cli#2477": "bug,needs triage",
@@ -5611,7 +5611,28 @@
   "OWASP/DockSec#462": "bug,ci,ci-failure,triaged",
   "OWASP/cve-lite-cli#2557": "bug,needs triage",
   "OWASP/cve-lite-cli#2556": "bug,needs triage",
-  "OWASP/cornucopia#4033": ""
+  "OWASP/cornucopia#4033": "",
+  "OWASP/Nettacker#2095": "",
+  "OWASP/cve-lite-cli#2560": "bug,needs triage",
+  "OWASP/cve-lite-cli#2559": "bug,needs triage",
+  "OWASP/legacy2mcp#446": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#445": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#444": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#443": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#442": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#441": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#440": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#439": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#438": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#437": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#436": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#435": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#434": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#433": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#432": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#431": "enhancement,help wanted,testing",
+  "OWASP/legacy2mcp#430": "enhancement,good first issue,testing",
+  "OWASP/legacy2mcp#429": "enhancement,help wanted,testing"
  },
  "free": [],
  "claimable_seen": [
@@ -5626,6 +5647,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T16:45:31.250007+00:00",
- "updated": "2026-12-28T16:45:31.250007+00:00"
+ "last_scan": "2026-12-28T17:00:52.750188+00:00",
+ "updated": "2026-12-28T17:00:52.750188+00:00"
 }
