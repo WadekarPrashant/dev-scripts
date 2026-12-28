@@ -1,9 +1,5 @@
 {
  "seen": [
-  "CCExtractor/ultimate_alarm_clock#965",
-  "CCExtractor/ultimate_alarm_clock#967",
-  "CircuitVerse/CircuitVerse#8498",
-  "CircuitVerse/CircuitVerse#8499",
   "CircuitVerse/CircuitVerse#8500",
   "CircuitVerse/CircuitVerse#8502",
   "CircuitVerse/CircuitVerse#8504",
@@ -163,6 +159,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1102",
   "ML4SCI/DeepLense-AI-Scientist#1103",
   "ML4SCI/DeepLense-AI-Scientist#1104",
+  "ML4SCI/DeepLense-AI-Scientist#1106",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -2413,6 +2410,7 @@
   "jenkinsci/coverage-model#401",
   "jenkinsci/coverage-model#402",
   "jenkinsci/coverage-model#404",
+  "jenkinsci/coverage-model#412",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
   "jenkinsci/docker-plugin#1396",
@@ -3437,6 +3435,8 @@
   "openfoodfacts/products-catalog#14",
   "openfoodfacts/recipe-estimator#182",
   "openfoodfacts/robotoff#2002",
+  "openfoodfacts/robotoff#2030",
+  "openfoodfacts/robotoff#2031",
   "openfoodfacts/score-my-recipe#130",
   "openfoodfacts/score-my-recipe#140",
   "openfoodfacts/score-my-recipe#141",
@@ -5565,11 +5565,14 @@
   "OWASP/cornucopia#4028": "",
   "OWASP/cve-lite-cli#2536": "bug,help wanted",
   "OWASP/cve-lite-cli#2537": "bug,needs triage",
-  "OWASP/Nettacker#2094": ""
+  "OWASP/Nettacker#2094": "",
+  "OWASP/DecodeBox#252": "bug",
+  "OWASP/DecodeBox#251": "bug"
  },
  "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#448",
-  "ML4SCI/DeepLense-AI-Scientist#1104"
+  "jenkinsci/coverage-model#412",
+  "openfoodfacts/robotoff#2030",
+  "openfoodfacts/robotoff#2031"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5583,6 +5586,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T09:15:30.432895+00:00",
- "updated": "2026-12-28T09:15:30.432895+00:00"
+ "last_scan": "2026-12-28T09:30:41.081284+00:00",
+ "updated": "2026-12-28T09:30:41.081284+00:00"
 }

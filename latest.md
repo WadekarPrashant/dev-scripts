@@ -1,11 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-28 09:15 UTC  
+Last run: 2026-12-28 09:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-28T08:00:50Z: **106** new, **5** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-28T08:15:30Z: **117** new, **7** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/DeepLense-AI-Scientist#1104](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1104) summarize_comparison() picks the last round's winner instead of the global incumbent on multi-round dumps
-- [AOSSIE-Org/Gitcord-GithubDiscordBot#448](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/448) /open-prs: warn when GitHub search results are incomplete
+- [openfoodfacts/robotoff#2030](https://github.com/openfoodfacts/robotoff/issues/2030) fix(insights): PackagingImporter.discard_packaging_element drops unrelated material/recycling
+- [openfoodfacts/robotoff#2031](https://github.com/openfoodfacts/robotoff/issues/2031) fix(flashtext): reset fuzzy curr_cost after failed partial match
+- [jenkinsci/coverage-model#412](https://github.com/jenkinsci/coverage-model/issues/412) OpenCover: methods that have never been executed are ignored
