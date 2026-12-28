@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1082",
-  "ML4SCI/DeepLense-AI-Scientist#1086",
   "ML4SCI/DeepLense-AI-Scientist#1089",
   "ML4SCI/DeepLense-AI-Scientist#1090",
   "ML4SCI/DeepLense-AI-Scientist#1094",
@@ -2446,6 +2444,8 @@
   "jenkinsci/job-dsl-plugin#2706",
   "jenkinsci/job-dsl-plugin#2713",
   "jenkinsci/job-dsl-plugin#2714",
+  "jenkinsci/job-dsl-plugin#2717",
+  "jenkinsci/job-dsl-plugin#2718",
   "jenkinsci/junit-plugin#1329",
   "jenkinsci/kubernetes-ephemeral-container-plugin#49",
   "jenkinsci/kubernetes-plugin#2905",
@@ -5668,7 +5668,9 @@
   "OWASP/cornucopia#4036": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1956"
+  "AOSSIE-Org/PictoPy#1956",
+  "jenkinsci/job-dsl-plugin#2717",
+  "jenkinsci/job-dsl-plugin#2718"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5682,6 +5684,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T23:30:38.845556+00:00",
- "updated": "2026-12-28T23:30:38.845556+00:00"
+ "last_scan": "2026-12-28T23:45:26.239382+00:00",
+ "updated": "2026-12-28T23:45:26.239382+00:00"
 }
