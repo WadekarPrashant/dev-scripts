@@ -1,9 +1,5 @@
 {
  "seen": [
-  "CCExtractor/sample-platform#1321",
-  "CCExtractor/sample-platform#1323",
-  "CCExtractor/sample-platform#1324",
-  "CCExtractor/sample-platform#1328",
   "CCExtractor/sample-platform#1333",
   "CCExtractor/sample-platform#1334",
   "CCExtractor/sample-platform#1338",
@@ -104,6 +100,7 @@
   "CircuitVerse/cv-frontend-vue#1768",
   "CircuitVerse/cv-frontend-vue#1769",
   "CircuitVerse/cv-frontend-vue#1771",
+  "CircuitVerse/cv-frontend-vue#1773",
   "CircuitVerse/disposable_email#38",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
@@ -173,6 +170,8 @@
   "ML4SCI/DeepLense-AI-Scientist#1086",
   "ML4SCI/DeepLense-AI-Scientist#1089",
   "ML4SCI/DeepLense-AI-Scientist#1090",
+  "ML4SCI/DeepLense-AI-Scientist#1094",
+  "ML4SCI/DeepLense-AI-Scientist#1095",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -2196,6 +2195,7 @@
   "apache/seatunnel#14371",
   "apache/seatunnel#14372",
   "apache/seatunnel#14387",
+  "apache/seatunnel#14406",
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/stormcrawler#2353",
@@ -5563,11 +5563,12 @@
  "free": [
   "AOSSIE-Org/SkillBot#111",
   "AOSSIE-Org/SkillBot#112",
-  "jenkinsci/jenkins#28323",
-  "jenkinsci/jenkins#28325",
-  "meshery/schemas#1629"
+  "CircuitVerse/cv-frontend-vue#1773",
+  "ML4SCI/DeepLense-AI-Scientist#1095",
+  "apache/seatunnel#14406"
  ],
  "claimable_seen": [
+  "CircuitVerse/cv-frontend-vue#1773",
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
@@ -5579,6 +5580,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T07:00:52.697082+00:00",
- "updated": "2026-12-28T07:00:52.697082+00:00"
+ "last_scan": "2026-12-28T07:15:31.024799+00:00",
+ "updated": "2026-12-28T07:15:31.024799+00:00"
 }
