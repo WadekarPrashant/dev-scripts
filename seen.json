@@ -1,7 +1,5 @@
 {
  "seen": [
-  "CCExtractor/ccsync#491",
-  "CCExtractor/ccsync#493",
   "CCExtractor/ccsync#497",
   "CCExtractor/ccsync#500",
   "CCExtractor/ccsync#502",
@@ -181,6 +179,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1079",
   "ML4SCI/DeepLense-AI-Scientist#1081",
   "ML4SCI/DeepLense-AI-Scientist#1082",
+  "ML4SCI/DeepLense-AI-Scientist#1086",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -1796,6 +1795,7 @@
   "OneBusAway/wayfinder#925",
   "OneBusAway/wayfinder#927",
   "OneBusAway/wayfinder#929",
+  "OneBusAway/wayfinder#931",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -5554,10 +5554,13 @@
   "OWASP/Nettacker#2093": "",
   "OWASP/MCP-Security-Testing-Guide#69": "",
   "OWASP/ASVS#3433": "V6 (prev V2)",
-  "OWASP/ASVS#3349": "3) awaiting proposal"
+  "OWASP/ASVS#3349": "3) awaiting proposal",
+  "OWASP/CheatSheetSeries#3387": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#446"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#446",
+  "AOSSIE-Org/SkillBot#111",
+  "AOSSIE-Org/SkillBot#112"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5571,6 +5574,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T06:00:49.953803+00:00",
- "updated": "2026-12-28T06:00:49.953803+00:00"
+ "last_scan": "2026-12-28T06:15:32.076497+00:00",
+ "updated": "2026-12-28T06:15:32.076497+00:00"
 }
