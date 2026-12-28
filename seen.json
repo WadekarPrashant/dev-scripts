@@ -5541,7 +5541,8 @@
   "OWASP/AISVS#1301": "",
   "OWASP/DockSec#429": "bug,core,triaged",
   "OWASP/OpenCRE#1309": "",
-  "OWASP/cve-lite-cli#2531": "bug,documentation,enhancement,needs triage"
+  "OWASP/cve-lite-cli#2531": "bug,documentation,enhancement,needs triage",
+  "OWASP/Nest#6439": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -5556,6 +5557,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T00:30:38.669470+00:00",
- "updated": "2026-12-28T00:30:38.669470+00:00"
+ "last_scan": "2026-12-28T00:45:42.542276+00:00",
+ "updated": "2026-12-28T00:45:42.542276+00:00"
 }
