@@ -5665,6 +5665,7 @@
   "OWASP/cve-lite-cli#2569": "bug,enhancement"
  },
  "free": [
+  "AOSSIE-Org/PictoPy#1956",
   "HSF/phoenix#1402"
  ],
  "claimable_seen": [
@@ -5679,6 +5680,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T23:00:51.352631+00:00",
- "updated": "2026-12-28T23:00:51.352631+00:00"
+ "last_scan": "2026-12-28T23:15:29.196719+00:00",
+ "updated": "2026-12-28T23:15:29.196719+00:00"
 }
