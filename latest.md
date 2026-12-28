@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-28 21:00 UTC  
+Last run: 2026-12-28 21:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-28T19:45:29Z: **80** new, **7** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-28T20:00:50Z: **82** new, **2** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/OpenVerifiableLLM#560](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/560) [BUG]: loo_eval.py includes fixed attention masks in the relative weight distance
-- [sugarlabs/sugar#1152](https://github.com/sugarlabs/sugar/issues/1152) Volunteers needed to test Fedora beta releases
+- [ML4SCI/DeepLense-AI-Scientist#1163](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1163) `~` is not expanded in the path arguments of four more scripts: `--docs` (analyze_search_validity, check_budget_fairness), `--split DIR` (audit_dataset_splits) and positional output (gen_model1_distribution_shift)
