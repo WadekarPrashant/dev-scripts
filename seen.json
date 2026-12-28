@@ -1,8 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/CircuitVerse#8564",
-  "CircuitVerse/CircuitVerse#8568",
-  "CircuitVerse/CircuitVerse#8570",
   "CircuitVerse/CircuitVerse#8571",
   "CircuitVerse/CircuitVerse#8572",
   "CircuitVerse/CircuitVerse#8573",
@@ -147,6 +144,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1104",
   "ML4SCI/DeepLense-AI-Scientist#1106",
   "ML4SCI/DeepLense-AI-Scientist#1107",
+  "ML4SCI/DeepLense-AI-Scientist#1109",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -2135,6 +2133,7 @@
   "apache/magpie#3563",
   "apache/magpie#3564",
   "apache/magpie#3565",
+  "apache/magpie#3579",
   "apache/maven-archetype#1086",
   "apache/maven-assembly-plugin#1425",
   "apache/maven-changelog-plugin#269",
@@ -2688,6 +2687,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#223",
   "jenkinsci/user-guide-ai-chatbot-plugin#228",
   "jenkinsci/user-guide-ai-chatbot-plugin#229",
+  "jenkinsci/user-guide-ai-chatbot-plugin#233",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -5568,18 +5568,13 @@
   "OWASP/Nettacker#2094": "",
   "OWASP/DecodeBox#252": "bug",
   "OWASP/DecodeBox#251": "bug",
-  "OWASP/cve-lite-cli#2540": "bug,needs triage",
+  "OWASP/cve-lite-cli#2540": "bug",
   "OWASP/DecodeBox#255": "",
   "OWASP/DecodeBox#254": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#105": ""
  },
  "free": [
-  "RocketChat/Agentic.Code.Analyzer#23",
-  "apache/magpie#3562",
-  "apache/magpie#3563",
-  "apache/magpie#3564",
-  "apache/magpie#3565",
-  "jenkinsci/jenkins#28327"
+  "apache/magpie#3579"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5593,6 +5588,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T10:15:30.520953+00:00",
- "updated": "2026-12-28T10:15:30.520953+00:00"
+ "last_scan": "2026-12-28T10:30:41.053854+00:00",
+ "updated": "2026-12-28T10:30:41.053854+00:00"
 }
