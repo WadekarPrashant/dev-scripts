@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-28 17:15 UTC  
+Last run: 2026-12-28 17:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-28T16:00:52Z: **133** new, **2** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-28T16:15:47Z: **139** new, **9** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [OneBusAway/wayfinder#936](https://github.com/OneBusAway/wayfinder/issues/936) feat: let riders set departure reminders on web
+- [RocketChat/Rocket.Chat#44930](https://github.com/RocketChat/Rocket.Chat/issues/44930) Room message list repeatedly filters and sorts unchanged messages in useMessages
