@@ -5659,8 +5659,7 @@
   "OWASP/owasp-ctf-in-a-box#996": "area:admin,area:web,bug,help wanted,size:S"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#560",
-  "AOSSIE-Org/Website#772"
+  "AOSSIE-Org/OpenVerifiableLLM#560"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5674,6 +5673,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T20:40:52.535757+00:00",
- "updated": "2026-12-28T20:40:52.535757+00:00"
+ "last_scan": "2026-12-28T20:45:29.249946+00:00",
+ "updated": "2026-12-28T20:45:29.249946+00:00"
 }
