@@ -5648,7 +5648,10 @@
   "OWASP/DockSec#486": "bug,documentation,needs-maintainer-review",
   "OWASP/DockSec#485": "bug,documentation,needs-maintainer-review",
   "OWASP/DockSec#484": "bug,documentation,needs-maintainer-review",
-  "OWASP/DockSec#483": "bug,documentation,needs-maintainer-review"
+  "OWASP/DockSec#483": "bug,documentation,needs-maintainer-review",
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#109": "",
+  "OWASP/DockSec#491": "bug,cli,needs-maintainer-review",
+  "OWASP/DockSec#490": "bug,cli,needs-maintainer-review"
  },
  "free": [],
  "claimable_seen": [
@@ -5663,6 +5666,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T19:30:42.509274+00:00",
- "updated": "2026-12-28T19:30:42.509274+00:00"
+ "last_scan": "2026-12-28T19:45:34.289739+00:00",
+ "updated": "2026-12-28T19:45:34.289739+00:00"
 }
