@@ -1,7 +1,5 @@
 {
  "seen": [
-  "CCExtractor/ccextractor#2617",
-  "CCExtractor/ccextractor#2626",
   "CCExtractor/ccsync#482",
   "CCExtractor/ccsync#484",
   "CCExtractor/ccsync#488",
@@ -186,6 +184,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1076",
   "ML4SCI/DeepLense-AI-Scientist#1079",
   "ML4SCI/DeepLense-AI-Scientist#1081",
+  "ML4SCI/DeepLense-AI-Scientist#1082",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -2702,6 +2701,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#218",
   "jenkinsci/user-guide-ai-chatbot-plugin#219",
   "jenkinsci/user-guide-ai-chatbot-plugin#223",
+  "jenkinsci/user-guide-ai-chatbot-plugin#228",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -5549,10 +5549,12 @@
   "OWASP/Nest#6441": "bug",
   "OWASP/legacy2mcp#102": "adapter,enhancement,help wanted,legacy-tech,needs-design",
   "OWASP/legacy2mcp#396": "",
-  "OWASP/legacy2mcp#395": ""
+  "OWASP/legacy2mcp#395": "",
+  "OWASP/Nest#6442": "enhancement",
+  "OWASP/Nettacker#2093": ""
  },
  "free": [
-  "learningequality/agent-containers#15"
+  "jenkinsci/user-guide-ai-chatbot-plugin#228"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5566,6 +5568,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T04:45:38.372221+00:00",
- "updated": "2026-12-28T04:45:38.372221+00:00"
+ "last_scan": "2026-12-28T05:01:07.065840+00:00",
+ "updated": "2026-12-28T05:01:07.065840+00:00"
 }
