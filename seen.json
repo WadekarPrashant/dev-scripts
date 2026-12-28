@@ -1,8 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/cv-frontend-vue#1769",
-  "CircuitVerse/cv-frontend-vue#1771",
-  "CircuitVerse/cv-frontend-vue#1773",
   "CircuitVerse/disposable_email#38",
   "CircuitVerse/mobile-app#688",
   "HSF/phoenix#1172",
@@ -2345,6 +2342,7 @@
   "jenkinsci/artifactdeployer-plugin#232",
   "jenkinsci/azure-keyvault-plugin#400",
   "jenkinsci/azure-vm-agents-plugin#867",
+  "jenkinsci/batch-control-plugin#248",
   "jenkinsci/bom#8075",
   "jenkinsci/build-timeout-plugin#313",
   "jenkinsci/build-timeout-plugin#316",
@@ -3184,6 +3182,7 @@
   "ohcnetwork/docs#193",
   "ohcnetwork/docs#194",
   "ohcnetwork/docs#195",
+  "ohcnetwork/landing#259",
   "omegaup/omegaup#10747",
   "openemr/openemr#16622",
   "openfoodfacts/data-imports#54",
@@ -3880,6 +3879,7 @@
   "sugarlabs/musicblocks#11939",
   "sugarlabs/musicblocks#11940",
   "sugarlabs/musicblocks#11943",
+  "sugarlabs/musicblocks#11945",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5608,10 +5608,14 @@
   "OWASP/DockSec#459": "bug,ci,ci-failure,triaged",
   "OWASP/cve-lite-cli#2554": "bug,needs triage,parser",
   "OWASP/legacy2mcp#427": "",
-  "OWASP/DockSec#462": "bug,ci,ci-failure,triaged"
+  "OWASP/DockSec#462": "bug,ci,ci-failure,triaged",
+  "OWASP/cve-lite-cli#2557": "bug,needs triage",
+  "OWASP/cve-lite-cli#2556": "bug,needs triage"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1953"
+  "jenkinsci/batch-control-plugin#248",
+  "ohcnetwork/landing#259",
+  "sugarlabs/musicblocks#11945"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5625,6 +5629,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T16:15:29.810709+00:00",
- "updated": "2026-12-28T16:15:29.810709+00:00"
+ "last_scan": "2026-12-28T16:30:42.410017+00:00",
+ "updated": "2026-12-28T16:30:42.410017+00:00"
 }
