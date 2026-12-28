@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1056",
   "ML4SCI/DeepLense-AI-Scientist#1057",
   "ML4SCI/DeepLense-AI-Scientist#1058",
   "ML4SCI/DeepLense-AI-Scientist#1059",
@@ -55,6 +54,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1153",
   "ML4SCI/DeepLense-AI-Scientist#1155",
   "ML4SCI/DeepLense-AI-Scientist#1157",
+  "ML4SCI/DeepLense-AI-Scientist#1159",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -5651,9 +5651,15 @@
   "OWASP/DockSec#483": "bug,documentation,needs-maintainer-review",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#109": "",
   "OWASP/DockSec#491": "bug,cli,needs-maintainer-review",
-  "OWASP/DockSec#490": "bug,cli,needs-maintainer-review"
+  "OWASP/DockSec#490": "bug,cli,needs-maintainer-review",
+  "OWASP/Nest#6455": "bug",
+  "OWASP/DockSec#493": "bug,core,triaged",
+  "OWASP/CheatSheetSeries#3407": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#560",
+  "CircuitVerse/cv-frontend-vue#1784"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5666,6 +5672,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T19:45:34.289739+00:00",
- "updated": "2026-12-28T19:45:34.289739+00:00"
+ "last_scan": "2026-12-28T20:00:48.943622+00:00",
+ "updated": "2026-12-28T20:00:48.943622+00:00"
 }
