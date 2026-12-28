@@ -1,7 +1,5 @@
 {
  "seen": [
-  "CCExtractor/ccextractor#2567",
-  "CCExtractor/ccextractor#2568",
   "CCExtractor/ccextractor#2569",
   "CCExtractor/ccextractor#2580",
   "CCExtractor/ccextractor#2581",
@@ -192,6 +190,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1070",
   "ML4SCI/DeepLense-AI-Scientist#1071",
   "ML4SCI/DeepLense-AI-Scientist#1072",
+  "ML4SCI/DeepLense-AI-Scientist#1075",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -2643,6 +2642,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#665",
   "jenkinsci/resources-ai-chatbot-plugin#666",
   "jenkinsci/resources-ai-chatbot-plugin#667",
+  "jenkinsci/resources-ai-chatbot-plugin#672",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -5562,6 +5562,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T03:45:28.673575+00:00",
- "updated": "2026-12-28T03:45:28.673575+00:00"
+ "last_scan": "2026-12-28T04:01:08.625939+00:00",
+ "updated": "2026-12-28T04:01:08.625939+00:00"
 }
