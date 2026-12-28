@@ -5662,11 +5662,13 @@
   "OWASP/DockSec#495": "bug,cli,config,triaged",
   "OWASP/CheatSheetSeries#3410": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/cve-lite-cli#2570": "bug,in-house",
-  "OWASP/cve-lite-cli#2569": "bug,enhancement"
+  "OWASP/cve-lite-cli#2569": "bug,enhancement",
+  "OWASP/cve-lite-cli#2577": "bug",
+  "OWASP/cve-lite-cli#2576": "bug,needs triage",
+  "OWASP/cornucopia#4036": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1956",
-  "HSF/phoenix#1402"
+  "AOSSIE-Org/PictoPy#1956"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5680,6 +5682,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T23:15:29.196719+00:00",
- "updated": "2026-12-28T23:15:29.196719+00:00"
+ "last_scan": "2026-12-28T23:30:38.845556+00:00",
+ "updated": "2026-12-28T23:30:38.845556+00:00"
 }
