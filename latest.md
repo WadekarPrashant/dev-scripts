@@ -1,7 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-28 00:45 UTC  
+Last run: 2026-12-28 01:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-27T23:30:38Z: **50** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-27T23:45:42Z: **51** new, **2** passed the noise/interest filter, **2** genuinely free.
 
+## Free to claim
+
+- [OneBusAway/trip-updates#66](https://github.com/OneBusAway/trip-updates/issues/66) DbQueue counts failed batches as processed, so flush() can return after silent data loss
+- [OneBusAway/trip-updates#67](https://github.com/OneBusAway/trip-updates/issues/67) Rotate legacy name-derived API keys in every deployment
