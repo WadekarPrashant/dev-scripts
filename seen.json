@@ -1,10 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1008",
-  "ML4SCI/DeepLense-AI-Scientist#1009",
-  "ML4SCI/DeepLense-AI-Scientist#1013",
-  "ML4SCI/DeepLense-AI-Scientist#1018",
-  "ML4SCI/DeepLense-AI-Scientist#1020",
   "ML4SCI/DeepLense-AI-Scientist#1021",
   "ML4SCI/DeepLense-AI-Scientist#1022",
   "ML4SCI/DeepLense-AI-Scientist#1024",
@@ -1254,6 +1249,7 @@
   "OneBusAway/otpkit#245",
   "OneBusAway/otpkit#246",
   "OneBusAway/otpkit#257",
+  "OneBusAway/otpkit#259",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -1627,6 +1623,7 @@
   "OneBusAway/vehicle-positions#1580",
   "OneBusAway/vehicle-positions#1581",
   "OneBusAway/vehicle-positions#1583",
+  "OneBusAway/vehicle-positions#1585",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1699,6 +1696,7 @@
   "OneBusAway/wayfinder#932",
   "OneBusAway/wayfinder#935",
   "OneBusAway/wayfinder#936",
+  "OneBusAway/wayfinder#939",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -2329,6 +2327,7 @@
   "jenkinsci/azure-vm-agents-plugin#867",
   "jenkinsci/batch-control-plugin#248",
   "jenkinsci/bom#8075",
+  "jenkinsci/bom#8170",
   "jenkinsci/build-timeout-plugin#313",
   "jenkinsci/build-timeout-plugin#316",
   "jenkinsci/buildtriggerbadge-plugin#235",
@@ -3419,6 +3418,7 @@
   "openfoodfacts/robotoff#2002",
   "openfoodfacts/robotoff#2030",
   "openfoodfacts/robotoff#2031",
+  "openfoodfacts/robotoff#2035",
   "openfoodfacts/score-my-recipe#130",
   "openfoodfacts/score-my-recipe#140",
   "openfoodfacts/score-my-recipe#141",
@@ -5636,12 +5636,16 @@
   "OWASP/Nettacker#2096": "",
   "OWASP/owasp-ctf-in-a-box#751": "area:docs,documentation,good first issue,size:S,terraform",
   "OWASP/legacy2mcp#453": "documentation,help wanted",
-  "OWASP/DockSec#475": "bug,core,triaged"
+  "OWASP/DockSec#475": "bug,core,triaged",
+  "OWASP/DockSec#477": "ci,difficulty: medium,help wanted,security,triaged",
+  "OWASP/cve-lite-cli#2562": "bug,needs triage"
  },
  "free": [
   "AOSSIE-Org/Rein#766",
-  "ML4SCI/DeepLense-AI-Scientist#1145",
-  "ohcnetwork/docs#196"
+  "OneBusAway/otpkit#259",
+  "OneBusAway/vehicle-positions#1585",
+  "jenkinsci/bom#8170",
+  "openfoodfacts/robotoff#2035"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5655,6 +5659,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T18:30:45.081660+00:00",
- "updated": "2026-12-28T18:30:45.081660+00:00"
+ "last_scan": "2026-12-28T18:45:31.765950+00:00",
+ "updated": "2026-12-28T18:45:31.765950+00:00"
 }
