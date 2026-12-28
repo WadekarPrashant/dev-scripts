@@ -1,9 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/cv-frontend-vue#1719",
-  "CircuitVerse/cv-frontend-vue#1720",
-  "CircuitVerse/cv-frontend-vue#1723",
-  "CircuitVerse/cv-frontend-vue#1725",
   "CircuitVerse/cv-frontend-vue#1728",
   "CircuitVerse/cv-frontend-vue#1729",
   "CircuitVerse/cv-frontend-vue#1730",
@@ -1669,6 +1665,7 @@
   "OneBusAway/vehicle-positions#1572",
   "OneBusAway/vehicle-positions#1580",
   "OneBusAway/vehicle-positions#1581",
+  "OneBusAway/vehicle-positions#1583",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2673,6 +2670,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#233",
   "jenkinsci/user-guide-ai-chatbot-plugin#237",
   "jenkinsci/user-guide-ai-chatbot-plugin#240",
+  "jenkinsci/user-guide-ai-chatbot-plugin#241",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -3322,6 +3320,7 @@
   "openfoodfacts/openfoodfacts-python#634",
   "openfoodfacts/openfoodfacts-python#638",
   "openfoodfacts/openfoodfacts-python#639",
+  "openfoodfacts/openfoodfacts-python#641",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3379,6 +3378,7 @@
   "openfoodfacts/openfoodfacts-server#16008",
   "openfoodfacts/openfoodfacts-server#16013",
   "openfoodfacts/openfoodfacts-server#16014",
+  "openfoodfacts/openfoodfacts-server#16015",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -5597,10 +5597,14 @@
   "OWASP/legacy2mcp#415": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#108": "",
   "OWASP/Agent-Security-Regression-Harness#255": "bug",
-  "OWASP/cve-lite-cli#2551": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2551": "bug,needs triage,parser",
+  "OWASP/DecodeBox#262": "enhancement",
+  "OWASP/ASVS#3493": "",
+  "OWASP/cve-lite-cli#2552": "bug,needs triage"
  },
  "free": [
-  "sugarlabs/musicblocks#11940"
+  "openfoodfacts/openfoodfacts-python#641",
+  "openfoodfacts/openfoodfacts-server#16015"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5614,6 +5618,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T14:15:34.419545+00:00",
- "updated": "2026-12-28T14:15:34.419545+00:00"
+ "last_scan": "2026-12-28T14:30:41.270490+00:00",
+ "updated": "2026-12-28T14:30:41.270490+00:00"
 }
