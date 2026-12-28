@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense#335",
   "ML4SCI/DeepLense#337",
   "ML4SCI/DeepLense-AI-Scientist#1000",
   "ML4SCI/DeepLense-AI-Scientist#1003",
@@ -3879,6 +3878,7 @@
   "sugarlabs/musicblocks#11953",
   "sugarlabs/musicblocks#11955",
   "sugarlabs/musicblocks#11959",
+  "sugarlabs/musicblocks#11963",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5639,7 +5639,7 @@
  },
  "free": [
   "AOSSIE-Org/Rein#766",
-  "ohcnetwork/care_fe#17747"
+  "sugarlabs/musicblocks#11963"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5653,6 +5653,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T18:00:50.054650+00:00",
- "updated": "2026-12-28T18:00:50.054650+00:00"
+ "last_scan": "2026-12-28T18:15:29.477812+00:00",
+ "updated": "2026-12-28T18:15:29.477812+00:00"
 }
