@@ -1,9 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/CircuitVerse#8609",
-  "CircuitVerse/community-dashboard#287",
-  "CircuitVerse/community-dashboard#290",
-  "CircuitVerse/community-dashboard#292",
   "CircuitVerse/community-dashboard#294",
   "CircuitVerse/community-dashboard#297",
   "CircuitVerse/cv-frontend-vue#1670",
@@ -1688,6 +1684,7 @@
   "OneBusAway/vehicle-positions#1571",
   "OneBusAway/vehicle-positions#1572",
   "OneBusAway/vehicle-positions#1580",
+  "OneBusAway/vehicle-positions#1581",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2683,6 +2680,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#228",
   "jenkinsci/user-guide-ai-chatbot-plugin#229",
   "jenkinsci/user-guide-ai-chatbot-plugin#233",
+  "jenkinsci/user-guide-ai-chatbot-plugin#237",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -2708,6 +2706,7 @@
   "konflux-ci/konflux-ci#10811",
   "konflux-ci/konflux-ci#10814",
   "konflux-ci/konflux-ci#10832",
+  "konflux-ci/konflux-ci#10839",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -3880,6 +3879,7 @@
   "sugarlabs/musicblocks#11926",
   "sugarlabs/musicblocks#11928",
   "sugarlabs/musicblocks#11930",
+  "sugarlabs/musicblocks#11932",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5580,13 +5580,13 @@
   "OWASP/Nest#6447": "bug",
   "OWASP/Nest#6449": "",
   "OWASP/Nest#6448": "bug",
-  "OWASP/legacy2mcp#410": ""
+  "OWASP/legacy2mcp#410": "",
+  "OWASP/Nest#6450": "bug"
  },
  "free": [
   "AOSSIE-Org/Gitcord-GithubDiscordBot#454",
-  "CCExtractor/sample-platform#1355",
-  "CCExtractor/sample-platform#1356",
-  "OneBusAway/vehicle-positions#1580"
+  "jenkinsci/user-guide-ai-chatbot-plugin#237",
+  "sugarlabs/musicblocks#11932"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5600,6 +5600,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T12:15:32.514661+00:00",
- "updated": "2026-12-28T12:15:32.514661+00:00"
+ "last_scan": "2026-12-28T12:30:41.860605+00:00",
+ "updated": "2026-12-28T12:30:41.860605+00:00"
 }
