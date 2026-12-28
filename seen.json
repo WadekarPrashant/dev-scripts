@@ -1,7 +1,5 @@
 {
  "seen": [
-  "CircuitVerse/CircuitVerse#8571",
-  "CircuitVerse/CircuitVerse#8572",
   "CircuitVerse/CircuitVerse#8573",
   "CircuitVerse/CircuitVerse#8575",
   "CircuitVerse/CircuitVerse#8578",
@@ -3165,6 +3163,7 @@
   "ohcnetwork/care#3961",
   "ohcnetwork/care#3963",
   "ohcnetwork/care#3966",
+  "ohcnetwork/care#3968",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3880,6 +3879,7 @@
   "sugarlabs/musicblocks#11915",
   "sugarlabs/musicblocks#11922",
   "sugarlabs/musicblocks#11925",
+  "sugarlabs/musicblocks#11926",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5571,10 +5571,12 @@
   "OWASP/cve-lite-cli#2540": "bug",
   "OWASP/DecodeBox#255": "",
   "OWASP/DecodeBox#254": "",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#105": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#105": "",
+  "OWASP/MCP-Security-Testing-Guide#82": "",
+  "OWASP/wstg#1937": "revise"
  },
  "free": [
-  "apache/magpie#3579"
+  "AOSSIE-Org/Rein#760"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5588,6 +5590,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T10:30:41.053854+00:00",
- "updated": "2026-12-28T10:30:41.053854+00:00"
+ "last_scan": "2026-12-28T10:45:29.372477+00:00",
+ "updated": "2026-12-28T10:45:29.372477+00:00"
 }
