@@ -1,11 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-28 15:45 UTC  
+Last run: 2026-12-28 16:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-28T14:30:42Z: **131** new, **4** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-28T14:45:28Z: **130** new, **6** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/pipeline-dora-metrics-plugin#126](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/issues/126) **[beginner]** Check Build History Import (days) on the settings page as the fields next to it are
-- [jenkinsci/pipeline-dora-metrics-plugin#127](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/issues/127) **[beginner]** Log a cleanup or a job rename only when stored builds changed
+- [apache/pulsar-spring#52](https://github.com/apache/pulsar-spring/issues/52) **[beginner]** Add ability to seek offsets
+- [AOSSIE-Org/PictoPy#1953](https://github.com/AOSSIE-Org/PictoPy/issues/1953) BUG:Media slideshow timer resets during unrelated viewer UI updates
+- [openfoodfacts/smooth-app#8270](https://github.com/openfoodfacts/smooth-app/issues/8270) Product type picture covers the card corner in Arabic
