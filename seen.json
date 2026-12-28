@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1038",
-  "ML4SCI/DeepLense-AI-Scientist#104",
-  "ML4SCI/DeepLense-AI-Scientist#1045",
   "ML4SCI/DeepLense-AI-Scientist#1051",
   "ML4SCI/DeepLense-AI-Scientist#1052",
   "ML4SCI/DeepLense-AI-Scientist#1054",
@@ -57,6 +54,8 @@
   "ML4SCI/DeepLense-AI-Scientist#1137",
   "ML4SCI/DeepLense-AI-Scientist#1141",
   "ML4SCI/DeepLense-AI-Scientist#1145",
+  "ML4SCI/DeepLense-AI-Scientist#1152",
+  "ML4SCI/DeepLense-AI-Scientist#1153",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -1242,6 +1241,7 @@
   "OneBusAway/otpkit#259",
   "OneBusAway/otpkit#261",
   "OneBusAway/otpkit#263",
+  "OneBusAway/otpkit#265",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -5639,18 +5639,12 @@
   "OWASP/DockSec#475": "bug,core,triaged",
   "OWASP/DockSec#477": "ci,difficulty: medium,help wanted,security,triaged",
   "OWASP/cve-lite-cli#2562": "bug,needs triage",
-  "OWASP/cve-lite-cli#2563": "bug,needs triage"
+  "OWASP/cve-lite-cli#2563": "bug,needs triage",
+  "OWASP/CheatSheetSeries#3406": ""
  },
  "free": [
-  "AOSSIE-Org/Rein#766",
-  "OneBusAway/otpkit#263",
-  "OpenMS/OpenMS-benchmarking#117",
-  "OpenMS/OpenMS-benchmarking#118",
-  "OpenMS/OpenMS-benchmarking#119",
-  "RocketChat/EmbeddedChat#1570",
-  "RocketChat/Rocket.Chat#44938",
-  "ohcnetwork/care#3971",
-  "sugarlabs/po-utils#13"
+  "ML4SCI/DeepLense#340",
+  "ML4SCI/DeepLense-AI-Scientist#1153"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5664,6 +5658,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-28T19:00:52.729573+00:00",
- "updated": "2026-12-28T19:00:52.729573+00:00"
+ "last_scan": "2026-12-28T19:15:29.289549+00:00",
+ "updated": "2026-12-28T19:15:29.289549+00:00"
 }
