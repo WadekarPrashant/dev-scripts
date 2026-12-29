@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#419",
-  "ML4SCI/DeepLense-AI-Scientist#420",
   "ML4SCI/DeepLense-AI-Scientist#421",
   "ML4SCI/DeepLense-AI-Scientist#422",
   "ML4SCI/DeepLense-AI-Scientist#423",
@@ -1524,6 +1522,7 @@
   "OneBusAway/vehicle-positions#1593",
   "OneBusAway/vehicle-positions#1594",
   "OneBusAway/vehicle-positions#1601",
+  "OneBusAway/vehicle-positions#1604",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2521,6 +2520,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#694",
   "jenkinsci/resources-ai-chatbot-plugin#696",
   "jenkinsci/resources-ai-chatbot-plugin#700",
+  "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -5754,13 +5754,15 @@
   "OWASP/cornucopia#4045": "",
   "OWASP/cve-lite-cli#2608": "bug,needs triage,parser",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#113": "",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#112": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#112": "",
+  "OWASP/cornucopia#4048": "",
+  "OWASP/DecodeBox#298": "bug"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1966",
   "AOSSIE-Org/PictoPy#1967",
   "AOSSIE-Org/Rein#770",
-  "ML4SCI/DeepLense#341"
+  "ML4SCI/DeepLense#341",
+  "jenkinsci/rest-list-parameter-plugin#286"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5774,6 +5776,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T13:45:31.907550+00:00",
- "updated": "2026-12-29T13:45:31.907550+00:00"
+ "last_scan": "2026-12-29T14:00:47.832979+00:00",
+ "updated": "2026-12-29T14:00:47.832979+00:00"
 }
