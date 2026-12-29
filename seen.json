@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#483",
-  "ML4SCI/DeepLense-AI-Scientist#488",
   "ML4SCI/DeepLense-AI-Scientist#489",
   "ML4SCI/DeepLense-AI-Scientist#494",
   "ML4SCI/DeepLense-AI-Scientist#495",
@@ -1500,6 +1498,7 @@
   "OneBusAway/vehicle-positions#1604",
   "OneBusAway/vehicle-positions#1605",
   "OneBusAway/vehicle-positions#1606",
+  "OneBusAway/vehicle-positions#1607",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2090,6 +2089,7 @@
   "chaoss/grimoirelab-core#228",
   "chaoss/grimoirelab-perceval#928",
   "chaoss/grimoirelab-toolkit#90",
+  "chaoss/wg-ai-alignment#144",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "elastic/isomer#687",
@@ -5772,8 +5772,9 @@
  },
  "free": [
   "AOSSIE-Org/Gitcord-GithubDiscordBot#482",
-  "RocketChat/Rocket.Chat.ReactNative#8118",
-  "jenkinsci/workflow-job-plugin#830"
+  "AOSSIE-Org/PictoPy#1968",
+  "OneBusAway/vehicle-positions#1607",
+  "chaoss/wg-ai-alignment#144"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5787,6 +5788,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T16:00:52.518458+00:00",
- "updated": "2026-12-29T16:00:52.518458+00:00"
+ "last_scan": "2026-12-29T16:15:31.429738+00:00",
+ "updated": "2026-12-29T16:15:31.429738+00:00"
 }
