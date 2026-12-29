@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1089",
   "ML4SCI/DeepLense-AI-Scientist#1090",
   "ML4SCI/DeepLense-AI-Scientist#1094",
   "ML4SCI/DeepLense-AI-Scientist#1095",
@@ -3260,6 +3259,7 @@
   "openfoodfacts/openfoodfacts-explorer#2449",
   "openfoodfacts/openfoodfacts-explorer#2472",
   "openfoodfacts/openfoodfacts-explorer#2491",
+  "openfoodfacts/openfoodfacts-explorer#2493",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -5665,7 +5665,8 @@
   "OWASP/cve-lite-cli#2569": "bug,enhancement",
   "OWASP/cve-lite-cli#2577": "bug",
   "OWASP/cve-lite-cli#2576": "bug,needs triage",
-  "OWASP/cornucopia#4036": ""
+  "OWASP/cornucopia#4036": "",
+  "OWASP/CheatSheetSeries#3411": ""
  },
  "free": [
   "AOSSIE-Org/Rein#767"
@@ -5682,6 +5683,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T01:01:00.034288+00:00",
- "updated": "2026-12-29T01:01:00.034288+00:00"
+ "last_scan": "2026-12-29T01:15:29.058665+00:00",
+ "updated": "2026-12-29T01:15:29.058665+00:00"
 }
