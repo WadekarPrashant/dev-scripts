@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-29 19:30 UTC  
+Last run: 2026-12-29 19:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-29T18:15:43Z: **92** new, **6** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-29T18:30:42Z: **89** new, **3** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [ML4SCI/DeepLense#342](https://github.com/ML4SCI/DeepLense/issues/342) Self-Ensemble class balance loss has zero gradient with respect to student logits
