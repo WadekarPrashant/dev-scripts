@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#231",
   "ML4SCI/DeepLense-AI-Scientist#232",
   "ML4SCI/DeepLense-AI-Scientist#248",
   "ML4SCI/DeepLense-AI-Scientist#249",
@@ -2127,6 +2126,7 @@
   "chaoss/disclosure#125",
   "chaoss/disclosure#126",
   "chaoss/grimoirelab-core#228",
+  "chaoss/grimoirelab-perceval#928",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "elastic/isomer#687",
@@ -5709,7 +5709,17 @@
   "OWASP/Nettacker#2099": "",
   "OWASP/DecodeBox#278": "bug",
   "OWASP/DecodeBox#277": "bug",
-  "OWASP/DockSec#535": "core,enhancement,reports,triaged"
+  "OWASP/DockSec#535": "core,enhancement,reports,triaged",
+  "OWASP/DecodeBox#279": "",
+  "OWASP/DecodeBox#280": "",
+  "OWASP/DockSec#538": "bug,core,good first issue,triaged",
+  "OWASP/DockSec#537": "bug,core,triaged",
+  "OWASP/www-project-mcp-top-10#79": "",
+  "OWASP/legacy2mcp#78": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/www-project-web3-wallet-security#1": "",
+  "OWASP/owasp-scs#43": "",
+  "OWASP/OWASP-MCP-Governance-and-Risk-Project#9": "",
+  "OWASP/cve-lite-cli#1260": "in-house"
  },
  "free": [],
  "claimable_seen": [
@@ -5724,6 +5734,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T11:15:41.132150+00:00",
- "updated": "2026-12-29T11:15:41.132150+00:00"
+ "last_scan": "2026-12-29T11:30:45.144181+00:00",
+ "updated": "2026-12-29T11:30:45.144181+00:00"
 }
