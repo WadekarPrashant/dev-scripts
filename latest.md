@@ -1,11 +1,13 @@
 # GSoC watcher
 
-Last run: 2026-12-29 12:45 UTC  
+Last run: 2026-12-29 13:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-29T11:30:42Z: **171** new, **12** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-29T11:45:29Z: **181** new, **12** passed the noise/interest filter, **4** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/lockable-resources-plugin#1203](https://github.com/jenkinsci/lockable-resources-plugin/issues/1203) Clean up the open issue backlog
-- [AOSSIE-Org/PictoPy#1966](https://github.com/AOSSIE-Org/PictoPy/issues/1966) BUG:
+- [AOSSIE-Org/PictoPy#1966](https://github.com/AOSSIE-Org/PictoPy/issues/1966) BUG:System tray "Show", tray left-click, and open_model_manager fail to restore taskbar-minimized windows
+- [AOSSIE-Org/PictoPy#1967](https://github.com/AOSSIE-Org/PictoPy/issues/1967) BUG: Smart Memories story viewer requests missing /memory-theme.mp3 (404), and story_music_enabled / include_videos have no Settings UI
+- [AOSSIE-Org/Rein#770](https://github.com/AOSSIE-Org/Rein/issues/770) [Feature]: Add configurable scroll sensitivity setting
+- [ML4SCI/PrediCT#27](https://github.com/ML4SCI/PrediCT/issues/27) PrediCT Studio silently selects one DICOM series from a multi-series folder
