@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#135",
-  "ML4SCI/DeepLense-AI-Scientist#175",
   "ML4SCI/DeepLense-AI-Scientist#176",
   "ML4SCI/DeepLense-AI-Scientist#177",
   "ML4SCI/DeepLense-AI-Scientist#194",
@@ -3118,6 +3116,7 @@
   "ohcnetwork/care#3968",
   "ohcnetwork/care#3970",
   "ohcnetwork/care#3971",
+  "ohcnetwork/care#3972",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3875,6 +3874,7 @@
   "sugarlabs/musicblocks#11978",
   "sugarlabs/musicblocks#11987",
   "sugarlabs/musicblocks#11992",
+  "sugarlabs/musicblocks#11994",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5707,8 +5707,7 @@
   "OWASP/CheatSheetSeries#3426": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "CircuitVerse/CircuitVerse#8618",
-  "ML4SCI/DeepLense-AI-Scientist#1186"
+  "CircuitVerse/CircuitVerse#8618"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5722,6 +5721,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T10:15:32.600757+00:00",
- "updated": "2026-12-29T10:15:32.600757+00:00"
+ "last_scan": "2026-12-29T10:30:42.036333+00:00",
+ "updated": "2026-12-29T10:30:42.036333+00:00"
 }
