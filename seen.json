@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#232",
-  "ML4SCI/DeepLense-AI-Scientist#248",
   "ML4SCI/DeepLense-AI-Scientist#249",
   "ML4SCI/DeepLense-AI-Scientist#250",
   "ML4SCI/DeepLense-AI-Scientist#251",
@@ -3250,6 +3248,7 @@
   "openfoodfacts/openfoodfacts-explorer#2495",
   "openfoodfacts/openfoodfacts-explorer#2496",
   "openfoodfacts/openfoodfacts-explorer#2497",
+  "openfoodfacts/openfoodfacts-explorer#2502",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -3297,6 +3296,7 @@
   "openfoodfacts/openfoodfacts-python#638",
   "openfoodfacts/openfoodfacts-python#639",
   "openfoodfacts/openfoodfacts-python#641",
+  "openfoodfacts/openfoodfacts-python#643",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -5719,9 +5719,24 @@
   "OWASP/www-project-web3-wallet-security#1": "",
   "OWASP/owasp-scs#43": "",
   "OWASP/OWASP-MCP-Governance-and-Risk-Project#9": "",
-  "OWASP/cve-lite-cli#1260": "in-house"
+  "OWASP/cve-lite-cli#1260": "in-house",
+  "OWASP/DockSec#541": "bug,core,good first issue,reports,triaged",
+  "OWASP/DecodeBox#285": "",
+  "OWASP/www-project-agentic-skills-top-10#83": "",
+  "OWASP/OpenCRE#1082": "P2,enhancement,not ready for development,untriaged",
+  "OWASP/maswe#186": "",
+  "OWASP/maswe#185": "",
+  "OWASP/maswe#183": "",
+  "OWASP/mas-gh-action-corellium#13": "",
+  "OWASP/threat-dragon#1579": "AI forbidden,TML,enhancement",
+  "OWASP/www-project-threat-model-library#47": "schema-proposals",
+  "OWASP/www-project-threat-model-library#46": "schema-proposals",
+  "OWASP/www-project-threat-model-library#45": "schema-proposals",
+  "OWASP/www-project-threat-model-library#44": "schema-proposals"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#466"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5734,6 +5749,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T11:30:45.144181+00:00",
- "updated": "2026-12-29T11:30:45.144181+00:00"
+ "last_scan": "2026-12-29T11:45:32.269037+00:00",
+ "updated": "2026-12-29T11:45:32.269037+00:00"
 }
