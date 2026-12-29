@@ -1,9 +1,8 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1176",
-  "ML4SCI/DeepLense-AI-Scientist#1178",
-  "ML4SCI/DeepLense-AI-Scientist#1179",
   "ML4SCI/DeepLense-AI-Scientist#1181",
+  "ML4SCI/DeepLense-AI-Scientist#1183",
+  "ML4SCI/DeepLense-AI-Scientist#1184",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -937,6 +936,7 @@
   "OneBusAway/maglev#2638",
   "OneBusAway/maglev#2639",
   "OneBusAway/maglev#2640",
+  "OneBusAway/maglev#2641",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -5696,14 +5696,14 @@
   "OWASP/CheatSheetSeries#3423": "",
   "OWASP/CheatSheetSeries#3422": "",
   "OWASP/Nest#6458": "",
-  "OWASP/DockSec#519": "bug,docker,needs-maintainer-review"
+  "OWASP/DockSec#519": "bug,docker,needs-maintainer-review",
+  "OWASP/DockSec#525": "bug,ci,ci-failure,triaged",
+  "OWASP/Nest#6459": "bug",
+  "OWASP/DockSec#522": "bug,core,triaged"
  },
  "free": [
   "CircuitVerse/CircuitVerse#8617",
-  "apache/camel-k#7087",
-  "openfoodfacts/openfoodfacts-explorer#2495",
-  "openfoodfacts/openfoodfacts-explorer#2496",
-  "openfoodfacts/openfoodfacts-explorer#2497"
+  "OneBusAway/maglev#2641"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5717,6 +5717,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T08:45:28.740233+00:00",
- "updated": "2026-12-29T08:45:28.740233+00:00"
+ "last_scan": "2026-12-29T09:00:53.150363+00:00",
+ "updated": "2026-12-29T09:00:53.150363+00:00"
 }
