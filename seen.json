@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#543",
-  "ML4SCI/DeepLense-AI-Scientist#55",
-  "ML4SCI/DeepLense-AI-Scientist#557",
   "ML4SCI/DeepLense-AI-Scientist#558",
   "ML4SCI/DeepLense-AI-Scientist#559",
   "ML4SCI/DeepLense-AI-Scientist#56",
@@ -1635,6 +1632,7 @@
   "RocketChat/EmbeddedChat#1580",
   "RocketChat/EmbeddedChat#1582",
   "RocketChat/EmbeddedChat#1585",
+  "RocketChat/EmbeddedChat#1587",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -2249,6 +2247,8 @@
   "jenkinsci/coverage-model#421",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
+  "jenkinsci/docker#2675",
+  "jenkinsci/docker#2676",
   "jenkinsci/docker-plugin#1396",
   "jenkinsci/docker-workflow-plugin#809",
   "jenkinsci/docker-workflow-plugin#810",
@@ -5786,8 +5786,7 @@
   "AOSSIE-Org/Rein#773",
   "ML4SCI/DeepLense#342",
   "ML4SCI/DeepLense-AI-Scientist#1218",
-  "sugarlabs/musicblocks#12049",
-  "sugarlabs/musicblocks#12051"
+  "RocketChat/EmbeddedChat#1587"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5801,6 +5800,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T18:30:48.597443+00:00",
- "updated": "2026-12-29T18:30:48.597443+00:00"
+ "last_scan": "2026-12-29T18:45:31.727232+00:00",
+ "updated": "2026-12-29T18:45:31.727232+00:00"
 }
