@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#123",
-  "ML4SCI/DeepLense-AI-Scientist#130",
   "ML4SCI/DeepLense-AI-Scientist#131",
   "ML4SCI/DeepLense-AI-Scientist#132",
   "ML4SCI/DeepLense-AI-Scientist#133",
@@ -2855,6 +2853,7 @@
   "learningequality/kolibri#16473",
   "learningequality/kolibri#16482",
   "learningequality/kolibri#16487",
+  "learningequality/kolibri#16489",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3875,6 +3874,7 @@
   "sugarlabs/musicblocks#11973",
   "sugarlabs/musicblocks#11978",
   "sugarlabs/musicblocks#11987",
+  "sugarlabs/musicblocks#11992",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5703,13 +5703,13 @@
   "OWASP/Nest#6461": "bug",
   "OWASP/ASVS#3494": "",
   "OWASP/cve-lite-cli#2598": "needs triage",
-  "OWASP/Nest#6460": "bug"
+  "OWASP/Nest#6460": "bug",
+  "OWASP/CheatSheetSeries#3426": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#462",
-  "CircuitVerse/CircuitVerse#8617",
   "CircuitVerse/CircuitVerse#8618",
-  "OneBusAway/pocket#195"
+  "ML4SCI/DeepLense-AI-Scientist#1186",
+  "sugarlabs/musicblocks#11992"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5723,6 +5723,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T09:45:27.298960+00:00",
- "updated": "2026-12-29T09:45:27.298960+00:00"
+ "last_scan": "2026-12-29T10:00:50.111567+00:00",
+ "updated": "2026-12-29T10:00:50.111567+00:00"
 }
