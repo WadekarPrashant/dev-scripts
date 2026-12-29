@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#421",
   "ML4SCI/DeepLense-AI-Scientist#422",
   "ML4SCI/DeepLense-AI-Scientist#423",
   "ML4SCI/DeepLense-AI-Scientist#424",
@@ -3098,6 +3097,7 @@
   "ohcnetwork/care#3976",
   "ohcnetwork/care#3978",
   "ohcnetwork/care#3979",
+  "ohcnetwork/care#3982",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -5756,19 +5756,22 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#113": "",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#112": "",
   "OWASP/cornucopia#4048": "",
-  "OWASP/DecodeBox#298": "bug"
+  "OWASP/DecodeBox#298": "bug",
+  "OWASP/cve-lite-cli#2610": "bug,help wanted,parser",
+  "OWASP/Nest#6468": "bug",
+  "OWASP/legacy2mcp#85": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1967",
-  "AOSSIE-Org/Rein#770",
+  "CircuitVerse/cv-frontend-vue#1793",
   "ML4SCI/DeepLense#341",
-  "jenkinsci/rest-list-parameter-plugin#286"
+  "ohcnetwork/care#3982"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#1590"
+  "OWASP/cve-lite-cli#1590",
+  "OWASP/cve-lite-cli#2610"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -5776,6 +5779,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T14:00:47.832979+00:00",
- "updated": "2026-12-29T14:00:47.832979+00:00"
+ "last_scan": "2026-12-29T14:15:34.233111+00:00",
+ "updated": "2026-12-29T14:15:34.233111+00:00"
 }
