@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1129",
-  "ML4SCI/DeepLense-AI-Scientist#1130",
-  "ML4SCI/DeepLense-AI-Scientist#1131",
-  "ML4SCI/DeepLense-AI-Scientist#1132",
   "ML4SCI/DeepLense-AI-Scientist#1133",
   "ML4SCI/DeepLense-AI-Scientist#1136",
   "ML4SCI/DeepLense-AI-Scientist#1137",
@@ -23,6 +19,7 @@
   "ML4SCI/DeepLense-AI-Scientist#1173",
   "ML4SCI/DeepLense-AI-Scientist#1176",
   "ML4SCI/DeepLense-AI-Scientist#1178",
+  "ML4SCI/DeepLense-AI-Scientist#1179",
   "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
@@ -954,6 +951,7 @@
   "OneBusAway/maglev#2636",
   "OneBusAway/maglev#2637",
   "OneBusAway/maglev#2638",
+  "OneBusAway/maglev#2639",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1730,6 +1728,7 @@
   "RocketChat/EmbeddedChat#1570",
   "RocketChat/EmbeddedChat#1572",
   "RocketChat/EmbeddedChat#1574",
+  "RocketChat/EmbeddedChat#1575",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -3159,6 +3158,7 @@
   "ohcnetwork/care_fe#17747",
   "ohcnetwork/care_fe#17749",
   "ohcnetwork/care_fe#17751",
+  "ohcnetwork/care_fe#17753",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -5685,9 +5685,8 @@
   "OWASP/legacy2mcp#104": "adapter,enhancement,help wanted,legacy-tech,needs-design"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1958",
-  "AOSSIE-Org/PictoPy#1959",
-  "konflux-ci/konflux-ci#10851"
+  "OneBusAway/maglev#2639",
+  "RocketChat/EmbeddedChat#1575"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5701,6 +5700,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T06:45:28.223313+00:00",
- "updated": "2026-12-29T06:45:28.223313+00:00"
+ "last_scan": "2026-12-29T07:00:48.396137+00:00",
+ "updated": "2026-12-29T07:00:48.396137+00:00"
 }
