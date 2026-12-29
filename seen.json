@@ -5803,11 +5803,7 @@
  },
  "free": [
   "AOSSIE-Org/OpenVerifiableLLM#580",
-  "ML4SCI/DeepLense-AI-Scientist#1234",
-  "jenkinsci/analysis-model#1673",
-  "jenkinsci/coverage-model#424",
-  "jenkinsci/coverage-model#425",
-  "jenkinsci/coverage-model#426"
+  "ML4SCI/DeepLense-AI-Scientist#1234"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5821,6 +5817,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T22:00:48.840084+00:00",
- "updated": "2026-12-29T22:00:48.840084+00:00"
+ "last_scan": "2026-12-29T22:15:42.274313+00:00",
+ "updated": "2026-12-29T22:15:42.274313+00:00"
 }
