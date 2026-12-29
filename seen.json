@@ -1,13 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#422",
-  "ML4SCI/DeepLense-AI-Scientist#423",
-  "ML4SCI/DeepLense-AI-Scientist#424",
-  "ML4SCI/DeepLense-AI-Scientist#425",
-  "ML4SCI/DeepLense-AI-Scientist#426",
-  "ML4SCI/DeepLense-AI-Scientist#427",
-  "ML4SCI/DeepLense-AI-Scientist#429",
-  "ML4SCI/DeepLense-AI-Scientist#430",
   "ML4SCI/DeepLense-AI-Scientist#432",
   "ML4SCI/DeepLense-AI-Scientist#433",
   "ML4SCI/DeepLense-AI-Scientist#439",
@@ -1678,6 +1670,7 @@
   "RocketChat/EmbeddedChat#1576",
   "RocketChat/EmbeddedChat#1578",
   "RocketChat/EmbeddedChat#1579",
+  "RocketChat/EmbeddedChat#1580",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1822,6 +1815,8 @@
   "RocketChat/Rocket.Chat#44916",
   "RocketChat/Rocket.Chat#44930",
   "RocketChat/Rocket.Chat#44938",
+  "RocketChat/Rocket.Chat#44962",
+  "RocketChat/Rocket.Chat#44963",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -2101,6 +2096,7 @@
   "chaoss/disclosure#126",
   "chaoss/grimoirelab-core#228",
   "chaoss/grimoirelab-perceval#928",
+  "chaoss/grimoirelab-toolkit#90",
   "cncf/endusers#2167",
   "dlang/dmd#24709",
   "elastic/isomer#687",
@@ -2276,6 +2272,7 @@
   "jenkinsci/coverage-model#402",
   "jenkinsci/coverage-model#404",
   "jenkinsci/coverage-model#412",
+  "jenkinsci/coverage-model#421",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
   "jenkinsci/docker-plugin#1396",
@@ -2519,6 +2516,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#694",
   "jenkinsci/resources-ai-chatbot-plugin#696",
   "jenkinsci/resources-ai-chatbot-plugin#700",
+  "jenkinsci/resources-ai-chatbot-plugin#702",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3875,6 +3873,7 @@
   "sugarlabs/musicblocks#11999",
   "sugarlabs/musicblocks#12000",
   "sugarlabs/musicblocks#12003",
+  "sugarlabs/musicblocks#12012",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3898,6 +3897,7 @@
   "sugarlabs/musicblocks-v4#1209",
   "sugarlabs/musicblocks-v4#1222",
   "sugarlabs/musicblocks-v4#1224",
+  "sugarlabs/musicblocks-v4#1226",
   "sugarlabs/po-utils#13",
   "sugarlabs/po-utils#14",
   "sugarlabs/speak-ai#156",
@@ -5759,19 +5759,23 @@
   "OWASP/DecodeBox#298": "bug",
   "OWASP/cve-lite-cli#2610": "bug,help wanted,parser",
   "OWASP/Nest#6468": "bug",
-  "OWASP/legacy2mcp#85": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#85": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/DockSec#559": "bug,core,reports,triaged",
+  "OWASP/Nettacker#2100": ""
  },
  "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#575",
   "CircuitVerse/cv-frontend-vue#1793",
-  "ML4SCI/DeepLense#341",
-  "ohcnetwork/care#3982"
+  "RocketChat/Rocket.Chat#44962",
+  "RocketChat/Rocket.Chat#44963",
+  "jenkinsci/coverage-model#421",
+  "jenkinsci/resources-ai-chatbot-plugin#702"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#1590",
-  "OWASP/cve-lite-cli#2610"
+  "OWASP/cve-lite-cli#1590"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -5779,6 +5783,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T14:15:34.233111+00:00",
- "updated": "2026-12-29T14:15:34.233111+00:00"
+ "last_scan": "2026-12-29T14:30:41.638112+00:00",
+ "updated": "2026-12-29T14:30:41.638112+00:00"
 }
