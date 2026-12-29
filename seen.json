@@ -5704,12 +5704,11 @@
   "OWASP/ASVS#3494": "",
   "OWASP/cve-lite-cli#2598": "needs triage",
   "OWASP/Nest#6460": "bug",
-  "OWASP/CheatSheetSeries#3426": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
+  "OWASP/CheatSheetSeries#3426": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
+  "OWASP/cve-lite-cli#2599": "bug,needs triage",
+  "OWASP/Nettacker#2099": ""
  },
- "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#464",
-  "CircuitVerse/CircuitVerse#8618"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5722,6 +5721,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T10:45:29.505090+00:00",
- "updated": "2026-12-29T10:45:29.505090+00:00"
+ "last_scan": "2026-12-29T11:00:52.950044+00:00",
+ "updated": "2026-12-29T11:00:52.950044+00:00"
 }
