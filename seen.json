@@ -5784,7 +5784,8 @@
   "OWASP/CheatSheetSeries#3431": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/DockSec#574": "bug,ci,ci-failure,triaged",
   "OWASP/DockSec#573": "bug,ci,ci-failure,triaged",
-  "OWASP/DecodeBox#306": ""
+  "OWASP/DecodeBox#306": "",
+  "OWASP/DecodeBox#307": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -5800,6 +5801,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T19:45:30.905391+00:00",
- "updated": "2026-12-29T19:45:30.905391+00:00"
+ "last_scan": "2026-12-29T20:00:49.224311+00:00",
+ "updated": "2026-12-29T20:00:49.224311+00:00"
 }
