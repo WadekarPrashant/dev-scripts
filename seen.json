@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1184",
-  "ML4SCI/DeepLense-AI-Scientist#119",
   "ML4SCI/DeepLense-AI-Scientist#123",
   "ML4SCI/DeepLense-AI-Scientist#130",
   "ML4SCI/DeepLense-AI-Scientist#131",
@@ -1222,6 +1220,7 @@
   "OneBusAway/pocket#159",
   "OneBusAway/pocket#160",
   "OneBusAway/pocket#193",
+  "OneBusAway/pocket#195",
   "OneBusAway/sidecar#224",
   "OneBusAway/sidecar#226",
   "OneBusAway/sidecar#227",
@@ -3007,6 +3006,7 @@
   "meshery/meshery#27262",
   "meshery/meshery#27338",
   "meshery/meshery#27391",
+  "meshery/meshery#27469",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -5699,11 +5699,17 @@
   "OWASP/DockSec#519": "bug,docker,needs-maintainer-review",
   "OWASP/DockSec#525": "bug,ci,ci-failure,triaged",
   "OWASP/Nest#6459": "bug",
-  "OWASP/DockSec#522": "bug,core,triaged"
+  "OWASP/DockSec#522": "bug,core,triaged",
+  "OWASP/Nest#6461": "bug",
+  "OWASP/ASVS#3494": "",
+  "OWASP/cve-lite-cli#2598": "needs triage",
+  "OWASP/Nest#6460": "bug"
  },
  "free": [
   "AOSSIE-Org/Gitcord-GithubDiscordBot#462",
-  "CircuitVerse/CircuitVerse#8617"
+  "CircuitVerse/CircuitVerse#8617",
+  "CircuitVerse/CircuitVerse#8618",
+  "OneBusAway/pocket#195"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5717,6 +5723,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T09:30:40.453127+00:00",
- "updated": "2026-12-29T09:30:40.453127+00:00"
+ "last_scan": "2026-12-29T09:45:27.298960+00:00",
+ "updated": "2026-12-29T09:45:27.298960+00:00"
 }
