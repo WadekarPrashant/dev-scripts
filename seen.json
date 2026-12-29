@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#568",
   "ML4SCI/DeepLense-AI-Scientist#569",
   "ML4SCI/DeepLense-AI-Scientist#57",
   "ML4SCI/DeepLense-AI-Scientist#570",
@@ -3873,6 +3872,7 @@
   "sugarlabs/musicblocks#12046",
   "sugarlabs/musicblocks#12049",
   "sugarlabs/musicblocks#12051",
+  "sugarlabs/musicblocks#12054",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5783,7 +5783,8 @@
   "OWASP/Nest#6471": "bug",
   "OWASP/CheatSheetSeries#3431": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/DockSec#574": "bug,ci,ci-failure,triaged",
-  "OWASP/DockSec#573": "bug,ci,ci-failure,triaged"
+  "OWASP/DockSec#573": "bug,ci,ci-failure,triaged",
+  "OWASP/DecodeBox#306": ""
  },
  "free": [
   "ML4SCI/DeepLense#342"
@@ -5801,6 +5802,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T19:15:43.785486+00:00",
- "updated": "2026-12-29T19:15:43.785486+00:00"
+ "last_scan": "2026-12-29T19:30:42.034034+00:00",
+ "updated": "2026-12-29T19:30:42.034034+00:00"
 }
