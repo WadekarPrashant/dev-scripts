@@ -1,10 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#571",
-  "ML4SCI/DeepLense-AI-Scientist#575",
-  "ML4SCI/DeepLense-AI-Scientist#578",
-  "ML4SCI/DeepLense-AI-Scientist#58",
-  "ML4SCI/DeepLense-AI-Scientist#581",
   "ML4SCI/DeepLense-AI-Scientist#583",
   "ML4SCI/DeepLense-AI-Scientist#584",
   "ML4SCI/DeepLense-AI-Scientist#586",
@@ -1020,6 +1015,7 @@
   "OneBusAway/onebusaway-ios#3103",
   "OneBusAway/onebusaway-ios#3104",
   "OneBusAway/onebusaway-ios#3105",
+  "OneBusAway/onebusaway-ios#3117",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -1626,6 +1622,7 @@
   "RocketChat/EmbeddedChat#1589",
   "RocketChat/EmbeddedChat#1594",
   "RocketChat/EmbeddedChat#1596",
+  "RocketChat/EmbeddedChat#1598",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -3873,6 +3870,7 @@
   "sugarlabs/musicblocks#12049",
   "sugarlabs/musicblocks#12051",
   "sugarlabs/musicblocks#12054",
+  "sugarlabs/musicblocks#12057",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -3902,6 +3900,8 @@
   "sugarlabs/po-utils#14",
   "sugarlabs/speak-ai#156",
   "sugarlabs/sugar#1152",
+  "sugarlabs/sugar#1153",
+  "sugarlabs/sugar-runner#10",
   "sugarlabs/www-v2#1141",
   "sugarlabs/www-v2#1143",
   "sympy/sympy#31514",
@@ -5789,9 +5789,14 @@
   "OWASP/DecodeBox#309": "enhancement",
   "OWASP/DecodeBox#308": "",
   "OWASP/cve-lite-cli#1325": "enhancement,in-house",
-  "OWASP/cornucopia#4053": ""
+  "OWASP/cornucopia#4053": "",
+  "OWASP/Nettacker#2105": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/onebusaway-ios#3117",
+  "sugarlabs/sugar#1153",
+  "sugarlabs/sugar-runner#10"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5805,6 +5810,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T20:19:44.788387+00:00",
- "updated": "2026-12-29T20:19:44.788387+00:00"
+ "last_scan": "2026-12-29T20:30:51.550393+00:00",
+ "updated": "2026-12-29T20:30:51.550393+00:00"
 }
