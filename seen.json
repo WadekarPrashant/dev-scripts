@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#378",
-  "ML4SCI/DeepLense-AI-Scientist#379",
-  "ML4SCI/DeepLense-AI-Scientist#380",
-  "ML4SCI/DeepLense-AI-Scientist#381",
   "ML4SCI/DeepLense-AI-Scientist#382",
   "ML4SCI/DeepLense-AI-Scientist#383",
   "ML4SCI/DeepLense-AI-Scientist#384",
@@ -1311,6 +1307,8 @@
   "OneBusAway/sidecar#472",
   "OneBusAway/sidecar#474",
   "OneBusAway/sidecar#476",
+  "OneBusAway/sidecar#478",
+  "OneBusAway/sidecar#480",
   "OneBusAway/trip-updates#101",
   "OneBusAway/trip-updates#103",
   "OneBusAway/trip-updates#105",
@@ -3295,6 +3293,7 @@
   "openfoodfacts/openfoodfacts-python#639",
   "openfoodfacts/openfoodfacts-python#641",
   "openfoodfacts/openfoodfacts-python#643",
+  "openfoodfacts/openfoodfacts-python#644",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3875,6 +3874,7 @@
   "sugarlabs/musicblocks#11994",
   "sugarlabs/musicblocks#11999",
   "sugarlabs/musicblocks#12000",
+  "sugarlabs/musicblocks#12003",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5741,12 +5741,11 @@
   "OWASP/Nest#6463": "",
   "OWASP/Nest#6462": "",
   "OWASP/ASVS#3470": "Appendix C",
-  "OWASP/www-project-csrfguard#385": ""
+  "OWASP/www-project-csrfguard#385": "",
+  "OWASP/DockSec#548": "bug,core,triaged"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1593",
-  "OneBusAway/vehicle-positions#1594",
-  "kubevirt/containerized-data-importer#4409"
+  "openfoodfacts/openfoodfacts-python#644"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5760,6 +5759,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T12:15:28.485034+00:00",
- "updated": "2026-12-29T12:15:28.485034+00:00"
+ "last_scan": "2026-12-29T12:30:42.418844+00:00",
+ "updated": "2026-12-29T12:30:42.418844+00:00"
 }
