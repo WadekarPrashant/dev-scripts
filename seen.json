@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#1111",
   "ML4SCI/DeepLense-AI-Scientist#1112",
   "ML4SCI/DeepLense-AI-Scientist#1113",
   "ML4SCI/DeepLense-AI-Scientist#1115",
@@ -2567,6 +2566,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#682",
   "jenkinsci/resources-ai-chatbot-plugin#684",
   "jenkinsci/resources-ai-chatbot-plugin#686",
+  "jenkinsci/resources-ai-chatbot-plugin#688",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
   "jenkinsci/subversion-plugin#1610",
@@ -5671,10 +5671,11 @@
   "OWASP/DecodeBox#268": "enhancement",
   "OWASP/cve-lite-cli#2586": "bug,needs triage",
   "OWASP/pytm#429": "",
-  "OWASP/cve-lite-cli#2592": "enhancement,needs triage"
+  "OWASP/cve-lite-cli#2592": "enhancement,needs triage,parser",
+  "OWASP/cve-lite-cli#2593": "bug,needs triage"
  },
  "free": [
-  "sugarlabs/musicblocks-v4#1224"
+  "jenkinsci/resources-ai-chatbot-plugin#688"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5688,6 +5689,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T05:00:48.441270+00:00",
- "updated": "2026-12-29T05:00:48.441270+00:00"
+ "last_scan": "2026-12-29T05:15:34.480860+00:00",
+ "updated": "2026-12-29T05:15:34.480860+00:00"
 }
