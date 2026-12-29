@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#512",
-  "ML4SCI/DeepLense-AI-Scientist#513",
   "ML4SCI/DeepLense-AI-Scientist#514",
   "ML4SCI/DeepLense-AI-Scientist#515",
   "ML4SCI/DeepLense-AI-Scientist#517",
@@ -3346,6 +3344,7 @@
   "openfoodfacts/openfoodfacts-server#16015",
   "openfoodfacts/openfoodfacts-server#16021",
   "openfoodfacts/openfoodfacts-server#16027",
+  "openfoodfacts/openfoodfacts-server#16029",
   "openfoodfacts/openfoodfacts-web#1129",
   "openfoodfacts/openfoodfacts-web#1131",
   "openfoodfacts/openfoodfacts-web#1134",
@@ -3874,6 +3873,7 @@
   "sugarlabs/musicblocks#12016",
   "sugarlabs/musicblocks#12025",
   "sugarlabs/musicblocks#12027",
+  "sugarlabs/musicblocks#12028",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5769,7 +5769,9 @@
   "OWASP/legacy2mcp#485": "",
   "OWASP/legacy2mcp#487": "",
   "OWASP/legacy2mcp#486": "",
-  "OWASP/legacy2mcp#77": "analyzer,enhancement,help wanted,legacy-tech,needs-design"
+  "OWASP/legacy2mcp#77": "analyzer,enhancement,help wanted,legacy-tech,needs-design",
+  "OWASP/cve-lite-cli#2622": "bug,needs triage",
+  "OWASP/DecodeBox#300": "bug"
  },
  "free": [
   "AOSSIE-Org/Ell-ena#374",
@@ -5777,7 +5779,10 @@
   "AOSSIE-Org/Ell-ena#376",
   "AOSSIE-Org/Ell-ena#377",
   "AOSSIE-Org/PictoPy#1968",
-  "AOSSIE-Org/PictoPy#1969"
+  "AOSSIE-Org/PictoPy#1969",
+  "AOSSIE-Org/Rein#772",
+  "ML4SCI/DeepLense-AI-Scientist#1212",
+  "sugarlabs/musicblocks#12028"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5791,6 +5796,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T17:00:52.793130+00:00",
- "updated": "2026-12-29T17:00:52.793130+00:00"
+ "last_scan": "2026-12-29T17:15:32.130199+00:00",
+ "updated": "2026-12-29T17:15:32.130199+00:00"
 }
