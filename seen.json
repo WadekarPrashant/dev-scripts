@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#495",
-  "ML4SCI/DeepLense-AI-Scientist#496",
-  "ML4SCI/DeepLense-AI-Scientist#497",
-  "ML4SCI/DeepLense-AI-Scientist#500",
   "ML4SCI/DeepLense-AI-Scientist#504",
   "ML4SCI/DeepLense-AI-Scientist#505",
   "ML4SCI/DeepLense-AI-Scientist#512",
@@ -1960,6 +1956,9 @@
   "apache/iceberg-go#3038",
   "apache/iceberg-go#3039",
   "apache/iceberg-go#3041",
+  "apache/iceberg-go#3052",
+  "apache/iceberg-go#3053",
+  "apache/iceberg-go#3054",
   "apache/iggy#5584",
   "apache/iggy#5589",
   "apache/iggy-connectors#116",
@@ -3874,6 +3873,7 @@
   "sugarlabs/musicblocks#12003",
   "sugarlabs/musicblocks#12012",
   "sugarlabs/musicblocks#12016",
+  "sugarlabs/musicblocks#12025",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5772,9 +5772,16 @@
  },
  "free": [
   "AOSSIE-Org/Ell-ena#374",
+  "AOSSIE-Org/Ell-ena#375",
+  "AOSSIE-Org/Ell-ena#376",
+  "AOSSIE-Org/Ell-ena#377",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#482",
   "AOSSIE-Org/PictoPy#1968",
-  "jenkinsci/resources-ai-chatbot-plugin#703"
+  "AOSSIE-Org/PictoPy#1969",
+  "apache/iceberg-go#3052",
+  "apache/iceberg-go#3053",
+  "apache/iceberg-go#3054",
+  "sugarlabs/musicblocks#12025"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5788,6 +5795,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T16:30:46.650530+00:00",
- "updated": "2026-12-29T16:30:46.650530+00:00"
+ "last_scan": "2026-12-29T16:45:32.391005+00:00",
+ "updated": "2026-12-29T16:45:32.391005+00:00"
 }
