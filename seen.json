@@ -1,15 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#398",
-  "ML4SCI/DeepLense-AI-Scientist#400",
-  "ML4SCI/DeepLense-AI-Scientist#401",
-  "ML4SCI/DeepLense-AI-Scientist#402",
-  "ML4SCI/DeepLense-AI-Scientist#405",
-  "ML4SCI/DeepLense-AI-Scientist#406",
-  "ML4SCI/DeepLense-AI-Scientist#407",
-  "ML4SCI/DeepLense-AI-Scientist#408",
-  "ML4SCI/DeepLense-AI-Scientist#409",
-  "ML4SCI/DeepLense-AI-Scientist#410",
   "ML4SCI/DeepLense-AI-Scientist#411",
   "ML4SCI/DeepLense-AI-Scientist#413",
   "ML4SCI/DeepLense-AI-Scientist#416",
@@ -3245,6 +3235,16 @@
   "openfoodfacts/openfoodfacts-explorer#2496",
   "openfoodfacts/openfoodfacts-explorer#2497",
   "openfoodfacts/openfoodfacts-explorer#2502",
+  "openfoodfacts/openfoodfacts-explorer#2504",
+  "openfoodfacts/openfoodfacts-explorer#2505",
+  "openfoodfacts/openfoodfacts-explorer#2506",
+  "openfoodfacts/openfoodfacts-explorer#2507",
+  "openfoodfacts/openfoodfacts-explorer#2508",
+  "openfoodfacts/openfoodfacts-explorer#2509",
+  "openfoodfacts/openfoodfacts-explorer#2510",
+  "openfoodfacts/openfoodfacts-explorer#2511",
+  "openfoodfacts/openfoodfacts-explorer#2512",
+  "openfoodfacts/openfoodfacts-explorer#2513",
   "openfoodfacts/openfoodfacts-exports#162",
   "openfoodfacts/openfoodfacts-exports#179",
   "openfoodfacts/openfoodfacts-infrastructure#752",
@@ -5745,13 +5745,29 @@
   "OWASP/DockSec#548": "bug,core,triaged",
   "OWASP/DockSec#551": "bug,core,triaged",
   "OWASP/DockSec#550": "bug,core,reports,triaged",
-  "OWASP/cornucopia#4044": ""
+  "OWASP/cornucopia#4044": "",
+  "OWASP/cve-lite-cli#2607": "bug,needs triage",
+  "OWASP/cve-lite-cli#2606": "bug,needs triage",
+  "OWASP/cve-lite-cli#2605": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2604": "bug,needs triage,parser",
+  "OWASP/DecodeBox#292": "",
+  "OWASP/cornucopia#4045": ""
  },
  "free": [
   "AOSSIE-Org/PictoPy#1966",
   "AOSSIE-Org/PictoPy#1967",
   "AOSSIE-Org/Rein#770",
-  "ML4SCI/PrediCT#27"
+  "ML4SCI/DeepLense#341",
+  "openfoodfacts/openfoodfacts-explorer#2504",
+  "openfoodfacts/openfoodfacts-explorer#2505",
+  "openfoodfacts/openfoodfacts-explorer#2506",
+  "openfoodfacts/openfoodfacts-explorer#2507",
+  "openfoodfacts/openfoodfacts-explorer#2508",
+  "openfoodfacts/openfoodfacts-explorer#2509",
+  "openfoodfacts/openfoodfacts-explorer#2510",
+  "openfoodfacts/openfoodfacts-explorer#2511",
+  "openfoodfacts/openfoodfacts-explorer#2512",
+  "openfoodfacts/openfoodfacts-explorer#2513"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5765,6 +5781,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T13:01:09.385021+00:00",
- "updated": "2026-12-29T13:01:09.385021+00:00"
+ "last_scan": "2026-12-29T13:15:29.654063+00:00",
+ "updated": "2026-12-29T13:15:29.654063+00:00"
 }
