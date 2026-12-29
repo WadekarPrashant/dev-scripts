@@ -1,10 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#600",
-  "ML4SCI/DeepLense-AI-Scientist#601",
-  "ML4SCI/DeepLense-AI-Scientist#605",
-  "ML4SCI/DeepLense-AI-Scientist#606",
-  "ML4SCI/DeepLense-AI-Scientist#607",
   "ML4SCI/DeepLense-AI-Scientist#608",
   "ML4SCI/DeepLense-AI-Scientist#609",
   "ML4SCI/DeepLense-AI-Scientist#61",
@@ -2176,6 +2171,7 @@
   "jenkinsci/analysis-model#1667",
   "jenkinsci/analysis-model#1668",
   "jenkinsci/analysis-model#1669",
+  "jenkinsci/analysis-model#1673",
   "jenkinsci/ansicolor-plugin#440",
   "jenkinsci/ansicolor-plugin#447",
   "jenkinsci/ansicolor-plugin#448",
@@ -2233,6 +2229,9 @@
   "jenkinsci/coverage-model#404",
   "jenkinsci/coverage-model#412",
   "jenkinsci/coverage-model#421",
+  "jenkinsci/coverage-model#424",
+  "jenkinsci/coverage-model#425",
+  "jenkinsci/coverage-model#426",
   "jenkinsci/coverage-plugin#939",
   "jenkinsci/datadog-plugin#560",
   "jenkinsci/docker#2675",
@@ -2333,6 +2332,7 @@
   "jenkinsci/jenkins#28348",
   "jenkinsci/jenkins#28358",
   "jenkinsci/jenkins#28363",
+  "jenkinsci/jenkins#28366",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -5792,10 +5792,22 @@
   "OWASP/cornucopia#4053": "",
   "OWASP/Nettacker#2105": "",
   "OWASP/SecurityShepherd#1084": "Distribution,github_actions",
-  "OWASP/openshield#466": "bug"
+  "OWASP/openshield#466": "bug",
+  "OWASP/legacy2mcp#497": "",
+  "OWASP/mastg#4087": "",
+  "OWASP/DecodeBox#315": "",
+  "OWASP/DecodeBox#314": "",
+  "OWASP/DecodeBox#313": "",
+  "OWASP/DecodeBox#312": "",
+  "OWASP/DecodeBox#311": ""
  },
  "free": [
-  "openfoodfacts/open-prices-frontend#2724"
+  "AOSSIE-Org/OpenVerifiableLLM#580",
+  "ML4SCI/DeepLense-AI-Scientist#1234",
+  "jenkinsci/analysis-model#1673",
+  "jenkinsci/coverage-model#424",
+  "jenkinsci/coverage-model#425",
+  "jenkinsci/coverage-model#426"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5809,6 +5821,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T21:45:26.957220+00:00",
- "updated": "2026-12-29T21:45:26.957220+00:00"
+ "last_scan": "2026-12-29T22:00:48.840084+00:00",
+ "updated": "2026-12-29T22:00:48.840084+00:00"
 }
