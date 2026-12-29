@@ -1,15 +1,17 @@
 # GSoC watcher
 
-Last run: 2026-12-29 17:45 UTC  
+Last run: 2026-12-29 18:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-29T16:30:45Z: **131** new, **17** passed the noise/interest filter, **6** genuinely free.
+Scanned issues opened since 2026-12-29T16:45:46Z: **139** new, **26** passed the noise/interest filter, **8** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Ell-ena#376](https://github.com/AOSSIE-Org/Ell-ena/issues/376) 🔐 [SECURITY] Fix Hardcoded Placeholder Secret in SQL Migration - meeting_vector_search.sql
-- [AOSSIE-Org/Ell-ena#377](https://github.com/AOSSIE-Org/Ell-ena/issues/377) 🐛 [BUG] Remove Duplicate Meeting Keywords in ai_service.dart
-- [AOSSIE-Org/PictoPy#1969](https://github.com/AOSSIE-Org/PictoPy/issues/1969) BUG: Undated or unparseable media (date_created: null/invalid) silently vanish from Home, Videos, AI Tagging, and Date-sorted Favourites
 - [AOSSIE-Org/Rein#772](https://github.com/AOSSIE-Org/Rein/issues/772) [Feature]: Network-aware auto video quality with hysteresis
 - [AOSSIE-Org/Rein#773](https://github.com/AOSSIE-Org/Rein/issues/773) [Bug]: Uploaded files appear as random ID folders in the File Explorer
-- [AOSSIE-Org/Gitcord-GithubDiscordBot#488](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/488) [BUG]: Inactivity tracker retains stale state when a contributor is reassigned between syncs
+- [CCExtractor/ccsync#511](https://github.com/CCExtractor/ccsync/issues/511) fix(frontend): Start, End, Entry, and Wait Date pickers shift back 1 day in UTC-negative timezones
+- [ML4SCI/DeepLense-AI-Scientist#1215](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1215) CentroidTrainBackend saves non-finite standardization statistics for extreme finite inputs
+- [jenkinsci/helm-charts#1965](https://github.com/jenkinsci/helm-charts/issues/1965) Numeric admin password with 7 or more digits is stored in scientific notation
+- [jenkinsci/helm-charts#1966](https://github.com/jenkinsci/helm-charts/issues/1966) README examples use values the chart does not read
+- [ML4SCI/DeepLense-AI-Scientist#1218](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1218) bug(scripts): run_paper_experiment.py loses the completed search and tuning arm on SearchCallError or any Phase B failure
+- [ML4SCI/DeepLense-AI-Scientist#1220](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1220) bug(scripts): agent-reliability harnesses call the LLM before crashing when --out is a directory
