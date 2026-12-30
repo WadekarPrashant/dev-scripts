@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#848",
-  "ML4SCI/DeepLense-AI-Scientist#849",
   "ML4SCI/DeepLense-AI-Scientist#850",
   "ML4SCI/DeepLense-AI-Scientist#851",
   "ML4SCI/DeepLense-AI-Scientist#852",
@@ -663,6 +661,7 @@
   "OneBusAway/maglev#2650",
   "OneBusAway/maglev#2651",
   "OneBusAway/maglev#2658",
+  "OneBusAway/maglev#2659",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -3247,6 +3246,7 @@
   "openfoodfacts/openfoodfacts-python#641",
   "openfoodfacts/openfoodfacts-python#643",
   "openfoodfacts/openfoodfacts-python#644",
+  "openfoodfacts/openfoodfacts-python#646",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -5849,14 +5849,18 @@
   "OWASP/cve-lite-cli#2645": "bug,needs triage",
   "OWASP/Nest#6480": "bug",
   "OWASP/Nest#6479": "bug",
-  "OWASP/Nest#6482": "bug"
+  "OWASP/Nest#6482": "bug",
+  "OWASP/OpenCRE#1313": "",
+  "OWASP/DecodeBox#332": "",
+  "OWASP/DecodeBox#331": "",
+  "OWASP/DecodeBox#330": "",
+  "OWASP/DecodeBox#329": "",
+  "OWASP/DecodeBox#328": ""
  },
  "free": [
   "AOSSIE-Org/OpenVerifiableLLM#596",
-  "OneBusAway/maglev#2658",
-  "OneBusAway/wayfinder#968",
-  "konflux-ci/konflux-ci#10882",
-  "zulip/zulip#41172"
+  "CircuitVerse/CircuitVerse#8632",
+  "OneBusAway/maglev#2659"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5870,6 +5874,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T11:30:40.113427+00:00",
- "updated": "2026-12-30T11:30:40.113427+00:00"
+ "last_scan": "2026-12-30T11:45:29.559045+00:00",
+ "updated": "2026-12-30T11:45:29.559045+00:00"
 }
