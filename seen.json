@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#678",
-  "ML4SCI/DeepLense-AI-Scientist#680",
   "ML4SCI/DeepLense-AI-Scientist#681",
   "ML4SCI/DeepLense-AI-Scientist#684",
   "ML4SCI/DeepLense-AI-Scientist#685",
@@ -2583,6 +2581,7 @@
   "konflux-ci/konflux-ci#10832",
   "konflux-ci/konflux-ci#10839",
   "konflux-ci/konflux-ci#10851",
+  "konflux-ci/konflux-ci#10872",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -3066,6 +3065,7 @@
   "ohcnetwork/care#3979",
   "ohcnetwork/care#3982",
   "ohcnetwork/care#3984",
+  "ohcnetwork/care#3991",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -5831,6 +5831,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T05:00:54.042351+00:00",
- "updated": "2026-12-30T05:00:54.042351+00:00"
+ "last_scan": "2026-12-30T05:15:29.137705+00:00",
+ "updated": "2026-12-30T05:15:29.137705+00:00"
 }
