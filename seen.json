@@ -1,17 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#805",
-  "ML4SCI/DeepLense-AI-Scientist#807",
-  "ML4SCI/DeepLense-AI-Scientist#813",
-  "ML4SCI/DeepLense-AI-Scientist#814",
-  "ML4SCI/DeepLense-AI-Scientist#819",
-  "ML4SCI/DeepLense-AI-Scientist#821",
-  "ML4SCI/DeepLense-AI-Scientist#824",
-  "ML4SCI/DeepLense-AI-Scientist#825",
-  "ML4SCI/DeepLense-AI-Scientist#826",
-  "ML4SCI/DeepLense-AI-Scientist#827",
-  "ML4SCI/DeepLense-AI-Scientist#828",
-  "ML4SCI/DeepLense-AI-Scientist#829",
   "ML4SCI/DeepLense-AI-Scientist#830",
   "ML4SCI/DeepLense-AI-Scientist#831",
   "ML4SCI/DeepLense-AI-Scientist#837",
@@ -963,6 +951,8 @@
   "OneBusAway/otpkit#307",
   "OneBusAway/otpkit#308",
   "OneBusAway/otpkit#310",
+  "OneBusAway/otpkit#312",
+  "OneBusAway/otpkit#313",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -2447,6 +2437,16 @@
   "jenkinsci/resources-ai-chatbot-plugin#711",
   "jenkinsci/resources-ai-chatbot-plugin#713",
   "jenkinsci/resources-ai-chatbot-plugin#718",
+  "jenkinsci/resources-ai-chatbot-plugin#721",
+  "jenkinsci/resources-ai-chatbot-plugin#722",
+  "jenkinsci/resources-ai-chatbot-plugin#723",
+  "jenkinsci/resources-ai-chatbot-plugin#724",
+  "jenkinsci/resources-ai-chatbot-plugin#725",
+  "jenkinsci/resources-ai-chatbot-plugin#726",
+  "jenkinsci/resources-ai-chatbot-plugin#727",
+  "jenkinsci/resources-ai-chatbot-plugin#728",
+  "jenkinsci/resources-ai-chatbot-plugin#729",
+  "jenkinsci/resources-ai-chatbot-plugin#730",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -5853,8 +5853,17 @@
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1254",
-  "OneBusAway/otpkit#310",
-  "sugarlabs/musicblocks#12092"
+  "OneBusAway/otpkit#313",
+  "jenkinsci/resources-ai-chatbot-plugin#721",
+  "jenkinsci/resources-ai-chatbot-plugin#722",
+  "jenkinsci/resources-ai-chatbot-plugin#723",
+  "jenkinsci/resources-ai-chatbot-plugin#724",
+  "jenkinsci/resources-ai-chatbot-plugin#725",
+  "jenkinsci/resources-ai-chatbot-plugin#726",
+  "jenkinsci/resources-ai-chatbot-plugin#727",
+  "jenkinsci/resources-ai-chatbot-plugin#728",
+  "jenkinsci/resources-ai-chatbot-plugin#729",
+  "jenkinsci/resources-ai-chatbot-plugin#730"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5868,6 +5877,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T10:45:30.432125+00:00",
- "updated": "2026-12-30T10:45:30.432125+00:00"
+ "last_scan": "2026-12-30T11:00:53.949748+00:00",
+ "updated": "2026-12-30T11:00:53.949748+00:00"
 }
