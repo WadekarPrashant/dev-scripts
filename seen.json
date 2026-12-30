@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#988",
-  "ML4SCI/DeepLense-AI-Scientist#990",
-  "ML4SCI/DeepLense-AI-Scientist#991",
-  "ML4SCI/DeepLense-AI-Scientist#994",
   "ML4SCI/DeepLense-AI-Scientist#995",
   "ML4SCI/DeepLense-AI-Scientist#996",
   "ML4SCI/DeepLense-AI-Scientist#999",
@@ -28,6 +24,7 @@
   "ML4SCI/SYMBA#31",
   "ML4SCI/SYMBA#32",
   "ML4SCI/SYMBA#33",
+  "ML4SCI/SYMBA#35",
   "NixOS/nixpkgs#607761",
   "NixOS/nixpkgs#608011",
   "OSGeo/grass#8439",
@@ -823,6 +820,7 @@
   "OneBusAway/onebusaway-ios#3137",
   "OneBusAway/onebusaway-ios#3139",
   "OneBusAway/onebusaway-ios#3141",
+  "OneBusAway/onebusaway-ios#3143",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2403,6 +2401,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#734",
   "jenkinsci/resources-ai-chatbot-plugin#738",
   "jenkinsci/resources-ai-chatbot-plugin#741",
+  "jenkinsci/resources-ai-chatbot-plugin#744",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3861,6 +3860,7 @@
   "sugarlabs/musicblocks#12132",
   "sugarlabs/musicblocks#12134",
   "sugarlabs/musicblocks#12137",
+  "sugarlabs/musicblocks#12140",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -5896,12 +5896,20 @@
   "OWASP/cornucopia#4074": "",
   "OWASP/OpenCRE#1315": "",
   "OWASP/DockSec#635": "bug,core,triaged",
-  "OWASP/cve-lite-cli#2663": "bug,needs triage"
+  "OWASP/cve-lite-cli#2663": "bug,needs triage",
+  "OWASP/DockSec#636": "",
+  "OWASP/Nest#4161": "enhancement,question",
+  "OWASP/Nest#3887": "enhancement",
+  "OWASP/Nest#3876": "enhancement",
+  "OWASP/Nest#3512": "enhancement",
+  "OWASP/Nest#3447": "bug,enhancement",
+  "OWASP/Nest#2995": "enhancement",
+  "OWASP/Nest#2555": "backend,backend-tests,enhancement"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#608",
   "CircuitVerse/mobile-app#690",
-  "ML4SCI/DeepLense-AI-Scientist#1296"
+  "ML4SCI/DeepLense-AI-Scientist#1296",
+  "sugarlabs/musicblocks#12140"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5915,6 +5923,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T18:45:30.929839+00:00",
- "updated": "2026-12-30T18:45:30.929839+00:00"
+ "last_scan": "2026-12-30T19:00:50.394492+00:00",
+ "updated": "2026-12-30T19:00:50.394492+00:00"
 }
