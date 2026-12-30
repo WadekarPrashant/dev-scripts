@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#659",
-  "ML4SCI/DeepLense-AI-Scientist#660",
   "ML4SCI/DeepLense-AI-Scientist#663",
   "ML4SCI/DeepLense-AI-Scientist#664",
   "ML4SCI/DeepLense-AI-Scientist#667",
@@ -1604,6 +1602,7 @@
   "RocketChat/EmbeddedChat#1596",
   "RocketChat/EmbeddedChat#1598",
   "RocketChat/EmbeddedChat#1602",
+  "RocketChat/EmbeddedChat#1603",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -3867,6 +3866,7 @@
   "sugarlabs/musicblocks#12054",
   "sugarlabs/musicblocks#12057",
   "sugarlabs/musicblocks#12062",
+  "sugarlabs/musicblocks#12065",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5811,7 +5811,9 @@
   "OWASP/DockSec#583": "bug,documentation,needs-maintainer-review",
   "OWASP/DockSec#582": "bug,documentation,needs-maintainer-review",
   "OWASP/DecodeBox#317": "bug",
-  "OWASP/DockSec#586": "bug,core,triaged"
+  "OWASP/DockSec#586": "bug,core,triaged",
+  "OWASP/owasp-ctf-in-a-box#1001": "area:admin,area:web,bug,hardening,size:S",
+  "OWASP/legacy2mcp#506": ""
  },
  "free": [
   "AOSSIE-Org/PictoPy#1971"
@@ -5828,6 +5830,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T04:01:06.332514+00:00",
- "updated": "2026-12-30T04:01:06.332514+00:00"
+ "last_scan": "2026-12-30T04:15:32.190814+00:00",
+ "updated": "2026-12-30T04:15:32.190814+00:00"
 }
