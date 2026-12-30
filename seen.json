@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#949",
-  "ML4SCI/DeepLense-AI-Scientist#950",
-  "ML4SCI/DeepLense-AI-Scientist#952",
   "ML4SCI/DeepLense-AI-Scientist#953",
   "ML4SCI/DeepLense-AI-Scientist#954",
   "ML4SCI/DeepLense-AI-Scientist#955",
@@ -2296,6 +2293,7 @@
   "jenkinsci/lockable-resources-plugin#1203",
   "jenkinsci/maven-plugin#1774",
   "jenkinsci/mcp-server-plugin#344",
+  "jenkinsci/mcp-server-plugin#349",
   "jenkinsci/monitoring-plugin#83",
   "jenkinsci/nested-view-plugin#136",
   "jenkinsci/oauth-credentials-plugin#60",
@@ -3862,6 +3860,7 @@
   "sugarlabs/musicblocks#12114",
   "sugarlabs/musicblocks#12117",
   "sugarlabs/musicblocks#12118",
+  "sugarlabs/musicblocks#12121",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -3890,6 +3889,7 @@
   "sugarlabs/musicblocks-v4#1227",
   "sugarlabs/musicblocks-v4#1232",
   "sugarlabs/musicblocks-v4#1233",
+  "sugarlabs/musicblocks-v4#1236",
   "sugarlabs/po-utils#13",
   "sugarlabs/po-utils#14",
   "sugarlabs/readetexts#26",
@@ -5881,7 +5881,9 @@
  },
  "free": [
   "CircuitVerse/CircuitVerse#8634",
-  "CircuitVerse/CircuitVerse#8638"
+  "CircuitVerse/CircuitVerse#8638",
+  "sugarlabs/musicblocks#12121",
+  "sugarlabs/musicblocks-v4#1236"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5895,6 +5897,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T16:30:42.717737+00:00",
- "updated": "2026-12-30T16:30:42.717737+00:00"
+ "last_scan": "2026-12-30T16:45:30.425183+00:00",
+ "updated": "2026-12-30T16:45:30.425183+00:00"
 }
