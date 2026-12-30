@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#995",
   "ML4SCI/DeepLense-AI-Scientist#996",
   "ML4SCI/DeepLense-AI-Scientist#999",
   "ML4SCI/EXXA#40",
@@ -1477,6 +1476,7 @@
   "RocketChat/EmbeddedChat#1612",
   "RocketChat/EmbeddedChat#1617",
   "RocketChat/EmbeddedChat#1619",
+  "RocketChat/EmbeddedChat#1621",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -5904,12 +5904,17 @@
   "OWASP/Nest#3512": "enhancement",
   "OWASP/Nest#3447": "bug,enhancement",
   "OWASP/Nest#2995": "enhancement",
-  "OWASP/Nest#2555": "backend,backend-tests,enhancement"
+  "OWASP/Nest#2555": "backend,backend-tests,enhancement",
+  "OWASP/legacy2mcp#572": "",
+  "OWASP/legacy2mcp#571": "",
+  "OWASP/DockSec#639": "bug,core,good first issue,triaged",
+  "OWASP/legacy2mcp#569": "",
+  "OWASP/DockSec#638": "bug,core,triaged",
+  "OWASP/Nest#3579": "bug,enhancement",
+  "OWASP/Nest#3509": "enhancement"
  },
  "free": [
-  "CircuitVerse/mobile-app#690",
-  "ML4SCI/DeepLense-AI-Scientist#1296",
-  "sugarlabs/musicblocks#12140"
+  "CircuitVerse/mobile-app#690"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5923,6 +5928,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T19:00:50.394492+00:00",
- "updated": "2026-12-30T19:00:50.394492+00:00"
+ "last_scan": "2026-12-30T19:15:31.074380+00:00",
+ "updated": "2026-12-30T19:15:31.074380+00:00"
 }
