@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#939",
-  "ML4SCI/DeepLense-AI-Scientist#940",
-  "ML4SCI/DeepLense-AI-Scientist#941",
   "ML4SCI/DeepLense-AI-Scientist#942",
   "ML4SCI/DeepLense-AI-Scientist#943",
   "ML4SCI/DeepLense-AI-Scientist#947",
@@ -1903,6 +1900,7 @@
   "apache/seatunnel#14495",
   "apache/seatunnel#14497",
   "apache/seatunnel#14498",
+  "apache/seatunnel#14518",
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/shenyu-dashboard#891",
@@ -2728,6 +2726,7 @@
   "learningequality/kolibri#16487",
   "learningequality/kolibri#16489",
   "learningequality/kolibri#16492",
+  "learningequality/kolibri#16500",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -2847,6 +2846,7 @@
   "mautic/mautic#18871",
   "mautic/mautic#18877",
   "mautic/mautic#18907",
+  "mautic/mautic#18911",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -5876,10 +5876,12 @@
   "OWASP/cornucopia#4067": "",
   "OWASP/cornucopia#4066": "",
   "OWASP/cornucopia#4065": "",
-  "OWASP/cornucopia#4064": ""
+  "OWASP/cornucopia#4064": "",
+  "OWASP/DockSec#617": "bug,core,triaged"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#604"
+  "apache/seatunnel#14518",
+  "mautic/mautic#18911"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5893,6 +5895,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T15:30:52.806997+00:00",
- "updated": "2026-12-30T15:30:52.806997+00:00"
+ "last_scan": "2026-12-30T15:45:28.702817+00:00",
+ "updated": "2026-12-30T15:45:28.702817+00:00"
 }
