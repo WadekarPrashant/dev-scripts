@@ -5986,11 +5986,10 @@
   "OWASP/legacy2mcp#648": "",
   "OWASP/www-project-webshield-library#88": "good first issue",
   "OWASP/www-project-webshield-library#85": "good first issue",
-  "OWASP/DecodeBox#347": ""
+  "OWASP/DecodeBox#347": "",
+  "OWASP/AISVS#1312": ""
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1303"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6003,6 +6002,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T22:00:52.029144+00:00",
- "updated": "2026-12-30T22:00:52.029144+00:00"
+ "last_scan": "2026-12-30T22:15:28.873159+00:00",
+ "updated": "2026-12-30T22:15:28.873159+00:00"
 }
