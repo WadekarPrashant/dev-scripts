@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#953",
   "ML4SCI/DeepLense-AI-Scientist#954",
   "ML4SCI/DeepLense-AI-Scientist#955",
   "ML4SCI/DeepLense-AI-Scientist#957",
@@ -2294,6 +2293,7 @@
   "jenkinsci/maven-plugin#1774",
   "jenkinsci/mcp-server-plugin#344",
   "jenkinsci/mcp-server-plugin#349",
+  "jenkinsci/mcp-server-plugin#351",
   "jenkinsci/monitoring-plugin#83",
   "jenkinsci/nested-view-plugin#136",
   "jenkinsci/oauth-credentials-plugin#60",
@@ -5877,19 +5877,22 @@
   "OWASP/cornucopia#4066": "",
   "OWASP/cornucopia#4065": "",
   "OWASP/cornucopia#4064": "",
-  "OWASP/DockSec#617": "bug,core,triaged"
+  "OWASP/DockSec#617": "bug,core,triaged",
+  "OWASP/cve-lite-cli#2652": "bug,help wanted",
+  "OWASP/Agentic-Evidence#142": "needs-triage,research",
+  "OWASP/owasp-ctf-in-a-box#1008": "area:docs,docker,docker_compose,documentation,infrastructure,size:S",
+  "OWASP/Mutavance#11": "enhancement"
  },
  "free": [
   "CircuitVerse/CircuitVerse#8634",
-  "CircuitVerse/CircuitVerse#8638",
-  "sugarlabs/musicblocks#12121",
-  "sugarlabs/musicblocks-v4#1236"
+  "CircuitVerse/CircuitVerse#8638"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#1590"
+  "OWASP/cve-lite-cli#1590",
+  "OWASP/cve-lite-cli#2652"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -5897,6 +5900,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T16:45:30.425183+00:00",
- "updated": "2026-12-30T16:45:30.425183+00:00"
+ "last_scan": "2026-12-30T17:00:50.679629+00:00",
+ "updated": "2026-12-30T17:00:50.679629+00:00"
 }
