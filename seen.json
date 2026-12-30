@@ -5801,11 +5801,11 @@
   "OWASP/DecodeBox#312": "",
   "OWASP/DecodeBox#311": "",
   "OWASP/Nettacker#2106": "",
-  "OWASP/owasp-scs#47": ""
+  "OWASP/owasp-scs#47": "",
+  "OWASP/DevGuide#233": "enhancement"
  },
  "free": [
-  "AOSSIE-Org/SkillBot#125",
-  "ML4SCI/DeepLense-AI-Scientist#1236"
+  "AOSSIE-Org/SkillBot#125"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5819,6 +5819,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T01:15:47.288823+00:00",
- "updated": "2026-12-30T01:15:47.288823+00:00"
+ "last_scan": "2026-12-30T01:28:26.376253+00:00",
+ "updated": "2026-12-30T01:28:26.376253+00:00"
 }
