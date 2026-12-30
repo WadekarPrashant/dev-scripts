@@ -5874,9 +5874,7 @@
   "OWASP/DockSec#606": "bug,core,triaged"
  },
  "free": [
-  "AOSSIE-Org/SkillBot#142",
-  "ML4SCI/DeepLense-AI-Scientist#1266",
-  "openfoodfacts/open-prices#1836"
+  "ML4SCI/DeepLense-AI-Scientist#1266"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5890,6 +5888,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T14:30:39.305060+00:00",
- "updated": "2026-12-30T14:30:39.305060+00:00"
+ "last_scan": "2026-12-30T14:45:31.823772+00:00",
+ "updated": "2026-12-30T14:45:31.823772+00:00"
 }
