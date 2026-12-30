@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#850",
   "ML4SCI/DeepLense-AI-Scientist#851",
   "ML4SCI/DeepLense-AI-Scientist#852",
   "ML4SCI/DeepLense-AI-Scientist#854",
@@ -1773,6 +1772,7 @@
   "apache/fineract-backoffice-ui#973",
   "apache/fineract-backoffice-ui#980",
   "apache/fluss#5935",
+  "apache/fluss#5942",
   "apache/gravitino#15960",
   "apache/gravitino#16055",
   "apache/hudi-rs#1439",
@@ -5846,7 +5846,7 @@
   "OWASP/DockSec#594": "bug,config,core,triaged",
   "OWASP/DockSec#595": "bug,core,triaged",
   "OWASP/legacy2mcp#547": "",
-  "OWASP/cve-lite-cli#2645": "bug,needs triage",
+  "OWASP/cve-lite-cli#2645": "bug,good first issue",
   "OWASP/Nest#6480": "bug",
   "OWASP/Nest#6479": "bug",
   "OWASP/Nest#6482": "bug",
@@ -5859,8 +5859,7 @@
  },
  "free": [
   "AOSSIE-Org/OpenVerifiableLLM#596",
-  "CircuitVerse/CircuitVerse#8632",
-  "OneBusAway/maglev#2659"
+  "CircuitVerse/CircuitVerse#8632"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5874,6 +5873,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T11:45:29.559045+00:00",
- "updated": "2026-12-30T11:45:29.559045+00:00"
+ "last_scan": "2026-12-30T12:00:53.763712+00:00",
+ "updated": "2026-12-30T12:00:53.763712+00:00"
 }
