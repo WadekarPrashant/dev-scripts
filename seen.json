@@ -1,17 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#63",
-  "ML4SCI/DeepLense-AI-Scientist#631",
-  "ML4SCI/DeepLense-AI-Scientist#634",
-  "ML4SCI/DeepLense-AI-Scientist#639",
-  "ML4SCI/DeepLense-AI-Scientist#641",
-  "ML4SCI/DeepLense-AI-Scientist#642",
-  "ML4SCI/DeepLense-AI-Scientist#643",
-  "ML4SCI/DeepLense-AI-Scientist#644",
-  "ML4SCI/DeepLense-AI-Scientist#645",
-  "ML4SCI/DeepLense-AI-Scientist#649",
-  "ML4SCI/DeepLense-AI-Scientist#651",
-  "ML4SCI/DeepLense-AI-Scientist#652",
   "ML4SCI/DeepLense-AI-Scientist#655",
   "ML4SCI/DeepLense-AI-Scientist#659",
   "ML4SCI/DeepLense-AI-Scientist#660",
@@ -768,6 +756,7 @@
   "OneBusAway/maglev#2641",
   "OneBusAway/maglev#2643",
   "OneBusAway/maglev#2645",
+  "OneBusAway/maglev#2648",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1199,6 +1188,17 @@
   "OneBusAway/trip-updates#101",
   "OneBusAway/trip-updates#103",
   "OneBusAway/trip-updates#105",
+  "OneBusAway/trip-updates#109",
+  "OneBusAway/trip-updates#111",
+  "OneBusAway/trip-updates#113",
+  "OneBusAway/trip-updates#115",
+  "OneBusAway/trip-updates#117",
+  "OneBusAway/trip-updates#119",
+  "OneBusAway/trip-updates#120",
+  "OneBusAway/trip-updates#121",
+  "OneBusAway/trip-updates#122",
+  "OneBusAway/trip-updates#123",
+  "OneBusAway/trip-updates#125",
   "OneBusAway/trip-updates#53",
   "OneBusAway/trip-updates#62",
   "OneBusAway/trip-updates#63",
@@ -5810,9 +5810,17 @@
   "OWASP/DockSec#584": "bug,needs-maintainer-review,tests",
   "OWASP/DockSec#583": "bug,documentation,needs-maintainer-review",
   "OWASP/DockSec#582": "bug,documentation,needs-maintainer-review",
-  "OWASP/DecodeBox#317": "bug"
+  "OWASP/DecodeBox#317": "bug",
+  "OWASP/DockSec#586": "bug,core,triaged"
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/PictoPy#1971",
+  "OneBusAway/maglev#2648",
+  "OneBusAway/trip-updates#119",
+  "OneBusAway/trip-updates#120",
+  "OneBusAway/trip-updates#121",
+  "OneBusAway/trip-updates#122"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5825,6 +5833,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T03:30:39.611181+00:00",
- "updated": "2026-12-30T03:30:39.611181+00:00"
+ "last_scan": "2026-12-30T03:45:39.960958+00:00",
+ "updated": "2026-12-30T03:45:39.960958+00:00"
 }
