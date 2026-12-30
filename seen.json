@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#691",
-  "ML4SCI/DeepLense-AI-Scientist#699",
-  "ML4SCI/DeepLense-AI-Scientist#700",
   "ML4SCI/DeepLense-AI-Scientist#701",
   "ML4SCI/DeepLense-AI-Scientist#703",
   "ML4SCI/DeepLense-AI-Scientist#704",
@@ -741,6 +738,8 @@
   "OneBusAway/maglev#2643",
   "OneBusAway/maglev#2645",
   "OneBusAway/maglev#2648",
+  "OneBusAway/maglev#2650",
+  "OneBusAway/maglev#2651",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2944,6 +2943,7 @@
   "meshery/meshery#27621",
   "meshery/meshery#27622",
   "meshery/meshery#27623",
+  "meshery/meshery#27629",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
   "meshery/meshery.io#3322",
@@ -5818,11 +5818,19 @@
   "OWASP/Nettacker#2108": "",
   "OWASP/Nettacker#2107": "",
   "OWASP/legacy2mcp#514": "",
-  "OWASP/Nest#6473": ""
+  "OWASP/Nest#6473": "",
+  "OWASP/legacy2mcp#526": "enhancement",
+  "OWASP/legacy2mcp#524": "analyzer,enhancement,needs-design",
+  "OWASP/legacy2mcp#523": "analyzer,enhancement",
+  "OWASP/legacy2mcp#522": "adapter,enhancement,needs-design",
+  "OWASP/legacy2mcp#521": "adapter,enhancement,good first adapter",
+  "OWASP/legacy2mcp#520": "adapter,enhancement,good first adapter",
+  "OWASP/legacy2mcp#519": "adapter,enhancement,good first adapter",
+  "OWASP/legacy2mcp#518": "adapter,enhancement,good first adapter"
  },
  "free": [
-  "OneBusAway/trip-updates#127",
-  "OneBusAway/vehicle-positions#1616"
+  "OneBusAway/maglev#2650",
+  "OneBusAway/maglev#2651"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5836,6 +5844,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T05:45:28.939755+00:00",
- "updated": "2026-12-30T05:45:28.939755+00:00"
+ "last_scan": "2026-12-30T06:00:48.780670+00:00",
+ "updated": "2026-12-30T06:00:48.780670+00:00"
 }
