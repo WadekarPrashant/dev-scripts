@@ -5912,11 +5912,12 @@
   "OWASP/DockSec#638": "bug,core,triaged",
   "OWASP/Nest#3579": "bug,enhancement",
   "OWASP/Nest#3509": "enhancement",
-  "OWASP/DockSec#640": "bug,cli,reports,triaged"
+  "OWASP/DockSec#640": "bug,cli,reports,triaged",
+  "OWASP/cornucopia#4077": "",
+  "OWASP/DockSec#647": "bug,core,reports,triaged"
  },
  "free": [
-  "AOSSIE-Org/Rein#784",
-  "CircuitVerse/mobile-app#690"
+  "AOSSIE-Org/Rein#784"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5930,6 +5931,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T19:45:29.128217+00:00",
- "updated": "2026-12-30T19:45:29.128217+00:00"
+ "last_scan": "2026-12-30T20:00:50.188945+00:00",
+ "updated": "2026-12-30T20:00:50.188945+00:00"
 }
