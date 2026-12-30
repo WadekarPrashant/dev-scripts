@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#938",
   "ML4SCI/DeepLense-AI-Scientist#939",
   "ML4SCI/DeepLense-AI-Scientist#940",
   "ML4SCI/DeepLense-AI-Scientist#941",
@@ -1498,6 +1497,7 @@
   "RocketChat/EmbeddedChat#1608",
   "RocketChat/EmbeddedChat#1609",
   "RocketChat/EmbeddedChat#1612",
+  "RocketChat/EmbeddedChat#1617",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -5879,9 +5879,7 @@
   "OWASP/cornucopia#4064": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1266",
-  "jenkinsci/resources-ai-chatbot-plugin#738",
-  "sugarlabs/musicblocks#12114"
+  "AOSSIE-Org/OpenVerifiableLLM#604"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5895,6 +5893,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T15:15:32.639415+00:00",
- "updated": "2026-12-30T15:15:32.639415+00:00"
+ "last_scan": "2026-12-30T15:30:52.806997+00:00",
+ "updated": "2026-12-30T15:30:52.806997+00:00"
 }
