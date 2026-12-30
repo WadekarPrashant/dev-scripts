@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#962",
-  "ML4SCI/DeepLense-AI-Scientist#963",
-  "ML4SCI/DeepLense-AI-Scientist#964",
   "ML4SCI/DeepLense-AI-Scientist#969",
   "ML4SCI/DeepLense-AI-Scientist#971",
   "ML4SCI/DeepLense-AI-Scientist#972",
@@ -1646,6 +1643,7 @@
   "RocketChat/Rocket.Chat#45014",
   "RocketChat/Rocket.Chat#45017",
   "RocketChat/Rocket.Chat#45019",
+  "RocketChat/Rocket.Chat#45035",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -2139,6 +2137,7 @@
   "jenkinsci/docker#2675",
   "jenkinsci/docker#2676",
   "jenkinsci/docker-plugin#1396",
+  "jenkinsci/docker-plugin#1398",
   "jenkinsci/docker-workflow-plugin#809",
   "jenkinsci/docker-workflow-plugin#810",
   "jenkinsci/docker-workflow-plugin#811",
@@ -2408,6 +2407,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#733",
   "jenkinsci/resources-ai-chatbot-plugin#734",
   "jenkinsci/resources-ai-chatbot-plugin#738",
+  "jenkinsci/resources-ai-chatbot-plugin#741",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -5887,10 +5887,10 @@
  },
  "free": [
   "AOSSIE-Org/Ell-ena#382",
-  "CircuitVerse/CircuitVerse#8634",
-  "CircuitVerse/CircuitVerse#8638",
+  "AOSSIE-Org/OpenVerifiableLLM#608",
   "CircuitVerse/CircuitVerse#8654",
-  "ML4SCI/DeepLense-AI-Scientist#1287"
+  "ML4SCI/DeepLense-AI-Scientist#1287",
+  "jenkinsci/docker-plugin#1398"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5904,6 +5904,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T17:30:40.146366+00:00",
- "updated": "2026-12-30T17:30:40.146366+00:00"
+ "last_scan": "2026-12-30T17:45:33.681876+00:00",
+ "updated": "2026-12-30T17:45:33.681876+00:00"
 }
