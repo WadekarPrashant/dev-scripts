@@ -5816,7 +5816,8 @@
   "OWASP/legacy2mcp#506": "",
   "OWASP/owasp-ctf-in-a-box#1002": "area:web,bug,scoring,size:S,test",
   "OWASP/Nettacker#2108": "",
-  "OWASP/Nettacker#2107": ""
+  "OWASP/Nettacker#2107": "",
+  "OWASP/legacy2mcp#514": ""
  },
  "free": [],
  "claimable_seen": [
@@ -5831,6 +5832,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T05:15:29.137705+00:00",
- "updated": "2026-12-30T05:15:29.137705+00:00"
+ "last_scan": "2026-12-30T05:30:39.674028+00:00",
+ "updated": "2026-12-30T05:30:39.674028+00:00"
 }
