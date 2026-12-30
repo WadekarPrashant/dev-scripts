@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#930",
-  "ML4SCI/DeepLense-AI-Scientist#936",
-  "ML4SCI/DeepLense-AI-Scientist#937",
   "ML4SCI/DeepLense-AI-Scientist#938",
   "ML4SCI/DeepLense-AI-Scientist#939",
   "ML4SCI/DeepLense-AI-Scientist#940",
@@ -1322,6 +1319,7 @@
   "OneBusAway/vehicle-positions#1621",
   "OneBusAway/vehicle-positions#1622",
   "OneBusAway/vehicle-positions#1623",
+  "OneBusAway/vehicle-positions#1626",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2417,6 +2415,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#731",
   "jenkinsci/resources-ai-chatbot-plugin#733",
   "jenkinsci/resources-ai-chatbot-plugin#734",
+  "jenkinsci/resources-ai-chatbot-plugin#738",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3862,6 +3861,7 @@
   "sugarlabs/musicblocks#12109",
   "sugarlabs/musicblocks#12111",
   "sugarlabs/musicblocks#12112",
+  "sugarlabs/musicblocks#12114",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -5872,13 +5872,16 @@
   "OWASP/DockSec#605": "",
   "OWASP/www-project-agentic-skills-top-10#124": "",
   "OWASP/DockSec#606": "bug,core,triaged",
-  "OWASP/DockSec#612": "bug,config,core,triaged"
+  "OWASP/DockSec#612": "bug,config,core,triaged",
+  "OWASP/cornucopia#4067": "",
+  "OWASP/cornucopia#4066": "",
+  "OWASP/cornucopia#4065": "",
+  "OWASP/cornucopia#4064": ""
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1266",
-  "OneBusAway/otpkit#319",
-  "RocketChat/Rocket.Chat#45019",
-  "sugarlabs/musicblocks#12112"
+  "jenkinsci/resources-ai-chatbot-plugin#738",
+  "sugarlabs/musicblocks#12114"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5892,6 +5895,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T15:00:53.855394+00:00",
- "updated": "2026-12-30T15:00:53.855394+00:00"
+ "last_scan": "2026-12-30T15:15:32.639415+00:00",
+ "updated": "2026-12-30T15:15:32.639415+00:00"
 }
