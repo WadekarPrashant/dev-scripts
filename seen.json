@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#942",
-  "ML4SCI/DeepLense-AI-Scientist#943",
-  "ML4SCI/DeepLense-AI-Scientist#947",
   "ML4SCI/DeepLense-AI-Scientist#948",
   "ML4SCI/DeepLense-AI-Scientist#949",
   "ML4SCI/DeepLense-AI-Scientist#950",
@@ -614,6 +611,7 @@
   "OneBusAway/maglev#2651",
   "OneBusAway/maglev#2658",
   "OneBusAway/maglev#2659",
+  "OneBusAway/maglev#2664",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -3862,6 +3860,8 @@
   "sugarlabs/musicblocks#12111",
   "sugarlabs/musicblocks#12112",
   "sugarlabs/musicblocks#12114",
+  "sugarlabs/musicblocks#12117",
+  "sugarlabs/musicblocks#12118",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -5879,7 +5879,10 @@
   "OWASP/cornucopia#4064": "",
   "OWASP/DockSec#617": "bug,core,triaged"
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2664",
+  "sugarlabs/musicblocks#12117"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -5892,6 +5895,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T16:00:49.024828+00:00",
- "updated": "2026-12-30T16:00:49.024828+00:00"
+ "last_scan": "2026-12-30T16:15:30.908749+00:00",
+ "updated": "2026-12-30T16:15:30.908749+00:00"
 }
