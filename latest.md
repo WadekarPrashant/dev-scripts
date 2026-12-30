@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-30 08:15 UTC  
+Last run: 2026-12-30 08:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-30T07:00:54Z: **119** new, **5** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-30T07:15:28Z: **105** new, **7** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/OpenVerifiableLLM#586](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/586) [Bug] read_chain() raises an unhandled UnicodeDecodeError for invalid UTF-8
+- [AOSSIE-Org/OpenVerifiableLLM#588](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/588) [BUG]: verify stops at the first bad checkpoint and loses all earlier segment results
+- [chaoss/CollectOSS#685](https://github.com/chaoss/CollectOSS/issues/685) Headered CSV imports crash on malformed row widths
