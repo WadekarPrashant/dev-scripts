@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/PrediCT#22",
-  "ML4SCI/PrediCT#26",
   "ML4SCI/PrediCT#27",
   "ML4SCI/PrediCT#28",
   "ML4SCI/QMLHEP#54",
@@ -2893,6 +2891,7 @@
   "meshery/meshery#27681",
   "meshery/meshery#27682",
   "meshery/meshery#27697",
+  "meshery/meshery#27766",
   "meshery/meshery-operator#1052",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
@@ -3054,6 +3053,7 @@
   "ohcnetwork/care_fe#17751",
   "ohcnetwork/care_fe#17753",
   "ohcnetwork/care_fe#17806",
+  "ohcnetwork/care_fe#17810",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -5914,10 +5914,12 @@
   "OWASP/Nest#3509": "enhancement",
   "OWASP/DockSec#640": "bug,cli,reports,triaged",
   "OWASP/cornucopia#4077": "",
-  "OWASP/DockSec#647": "bug,core,reports,triaged"
+  "OWASP/DockSec#647": "bug,core,reports,triaged",
+  "OWASP/Nettacker#2110": "",
+  "OWASP/SecurityShepherd#1269": "Distribution,Enhancement,github_actions"
  },
  "free": [
-  "jenkinsci/user-guide-ai-chatbot-plugin#258"
+  "ohcnetwork/care_fe#17810"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5931,6 +5933,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T20:15:27.448634+00:00",
- "updated": "2026-12-30T20:15:27.448634+00:00"
+ "last_scan": "2026-12-30T20:30:39.367904+00:00",
+ "updated": "2026-12-30T20:30:39.367904+00:00"
 }

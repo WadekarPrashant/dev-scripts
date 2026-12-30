@@ -1,10 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-30 20:15 UTC  
+Last run: 2026-12-30 20:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-30T19:00:50Z: **129** new, **7** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-30T19:15:27Z: **125** new, **7** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/user-guide-ai-chatbot-plugin#258](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues/258) User messages strip *, backticks, #, and list markers via removeMd
+- [ohcnetwork/care_fe#17810](https://github.com/ohcnetwork/care_fe/issues/17810) [aw] CARE reply agent: is missing required data
