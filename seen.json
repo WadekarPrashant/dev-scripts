@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#608",
   "ML4SCI/DeepLense-AI-Scientist#609",
   "ML4SCI/DeepLense-AI-Scientist#61",
   "ML4SCI/DeepLense-AI-Scientist#617",
@@ -1925,6 +1924,7 @@
   "apache/iggy-connectors#116",
   "apache/iggy-connectors#119",
   "apache/iggy-connectors#181",
+  "apache/iggy-connectors#195",
   "apache/kyuubi#7890",
   "apache/magpie#2437",
   "apache/magpie#2553",
@@ -5815,6 +5815,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-29T23:45:28.510955+00:00",
- "updated": "2026-12-29T23:45:28.510955+00:00"
+ "last_scan": "2026-12-30T00:00:49.407713+00:00",
+ "updated": "2026-12-30T00:00:49.407713+00:00"
 }
