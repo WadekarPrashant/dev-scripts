@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/AISVS#1243",
   "OWASP/ASVS#3453",
   "OWASP/ASVS#3455",
   "OWASP/ASVS#3467",
@@ -2383,6 +2382,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#738",
   "jenkinsci/resources-ai-chatbot-plugin#741",
   "jenkinsci/resources-ai-chatbot-plugin#744",
+  "jenkinsci/resources-ai-chatbot-plugin#746",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -5987,9 +5987,14 @@
   "OWASP/www-project-webshield-library#88": "good first issue",
   "OWASP/www-project-webshield-library#85": "good first issue",
   "OWASP/DecodeBox#347": "",
-  "OWASP/AISVS#1312": ""
+  "OWASP/AISVS#1312": "",
+  "OWASP/DockSec#662": "bug,ci,ci-failure,triaged",
+  "OWASP/DockSec#661": "bug,ci,ci-failure,triaged",
+  "OWASP/DockSec#658": "bug,cli,core,triaged"
  },
- "free": [],
+ "free": [
+  "jenkinsci/resources-ai-chatbot-plugin#746"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6002,6 +6007,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T22:45:35.193723+00:00",
- "updated": "2026-12-30T22:45:35.193723+00:00"
+ "last_scan": "2026-12-30T23:00:49.331572+00:00",
+ "updated": "2026-12-30T23:00:49.331572+00:00"
 }
