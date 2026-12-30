@@ -1,8 +1,5 @@
 {
  "seen": [
-  "ML4SCI/PrediCT#17",
-  "ML4SCI/PrediCT#18",
-  "ML4SCI/PrediCT#21",
   "ML4SCI/PrediCT#22",
   "ML4SCI/PrediCT#26",
   "ML4SCI/PrediCT#27",
@@ -582,10 +579,12 @@
   "OneBusAway/maglev#2664",
   "OneBusAway/maglev#2665",
   "OneBusAway/maglev#2666",
+  "OneBusAway/maglev#2668",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
+  "OneBusAway/onebusaway-android#2516",
   "OneBusAway/onebusaway-application-modules#502",
   "OneBusAway/onebusaway-gtfs-realtime-from-siri-cli#8",
   "OneBusAway/onebusaway-ios#2520",
@@ -2476,6 +2475,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#255",
   "jenkinsci/user-guide-ai-chatbot-plugin#256",
   "jenkinsci/user-guide-ai-chatbot-plugin#257",
+  "jenkinsci/user-guide-ai-chatbot-plugin#258",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -5917,7 +5917,7 @@
   "OWASP/DockSec#647": "bug,core,reports,triaged"
  },
  "free": [
-  "AOSSIE-Org/Rein#784"
+  "jenkinsci/user-guide-ai-chatbot-plugin#258"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5931,6 +5931,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T20:00:50.188945+00:00",
- "updated": "2026-12-30T20:00:50.188945+00:00"
+ "last_scan": "2026-12-30T20:15:27.448634+00:00",
+ "updated": "2026-12-30T20:15:27.448634+00:00"
 }
