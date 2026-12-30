@@ -1,11 +1,12 @@
 # GSoC watcher
 
-Last run: 2026-12-30 08:45 UTC  
+Last run: 2026-12-30 09:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-30T07:30:01Z: **101** new, **8** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2026-12-30T07:45:31Z: **110** new, **13** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Rein#781](https://github.com/AOSSIE-Org/Rein/issues/781) [Bug]: File upload returns 200 when no file is sent
-- [jenkinsci/resources-ai-chatbot-plugin#718](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/718) Follow-up questions are searched without the earlier question
+- [meshery/meshery#27651](https://github.com/meshery/meshery/issues/27651) **[beginner]** [UI] A late file read overwrites newer Additional Options in the performance form
+- [meshery/meshery#27652](https://github.com/meshery/meshery/issues/27652) **[beginner]** [Server] Remote workspace collections return empty JSON bodies for 204 responses
+- [openfoodfacts/openfoodfacts-server#16033](https://github.com/openfoodfacts/openfoodfacts-server/issues/16033) Pro platform: no clear indication of the currently active organization (e.g. org-database-usda)
