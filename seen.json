@@ -1,10 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#842",
-  "ML4SCI/DeepLense-AI-Scientist#843",
-  "ML4SCI/DeepLense-AI-Scientist#844",
-  "ML4SCI/DeepLense-AI-Scientist#845",
-  "ML4SCI/DeepLense-AI-Scientist#846",
   "ML4SCI/DeepLense-AI-Scientist#848",
   "ML4SCI/DeepLense-AI-Scientist#849",
   "ML4SCI/DeepLense-AI-Scientist#850",
@@ -667,6 +662,7 @@
   "OneBusAway/maglev#2648",
   "OneBusAway/maglev#2650",
   "OneBusAway/maglev#2651",
+  "OneBusAway/maglev#2658",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1447,6 +1443,7 @@
   "OneBusAway/wayfinder#957",
   "OneBusAway/wayfinder#961",
   "OneBusAway/wayfinder#967",
+  "OneBusAway/wayfinder#968",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -2550,6 +2547,7 @@
   "konflux-ci/konflux-ci#10839",
   "konflux-ci/konflux-ci#10851",
   "konflux-ci/konflux-ci#10872",
+  "konflux-ci/konflux-ci#10882",
   "konflux-ci/konflux-clamav#322",
   "konflux-ci/konflux-operator-tasks#464",
   "konflux-ci/konflux-operator-tasks#471",
@@ -2928,6 +2926,7 @@
   "meshery/meshery#27675",
   "meshery/meshery#27677",
   "meshery/meshery#27681",
+  "meshery/meshery#27682",
   "meshery/meshery-operator#1052",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
@@ -3974,6 +3973,7 @@
   "zulip/zulip#41144",
   "zulip/zulip#41152",
   "zulip/zulip#41156",
+  "zulip/zulip#41172",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-flutter#2553",
@@ -5852,7 +5852,11 @@
   "OWASP/Nest#6482": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1254"
+  "AOSSIE-Org/OpenVerifiableLLM#596",
+  "OneBusAway/maglev#2658",
+  "OneBusAway/wayfinder#968",
+  "konflux-ci/konflux-ci#10882",
+  "zulip/zulip#41172"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5866,6 +5870,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T11:15:39.287250+00:00",
- "updated": "2026-12-30T11:15:39.287250+00:00"
+ "last_scan": "2026-12-30T11:30:40.113427+00:00",
+ "updated": "2026-12-30T11:30:40.113427+00:00"
 }
