@@ -1,6 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#655",
   "ML4SCI/DeepLense-AI-Scientist#659",
   "ML4SCI/DeepLense-AI-Scientist#660",
   "ML4SCI/DeepLense-AI-Scientist#663",
@@ -1604,6 +1603,7 @@
   "RocketChat/EmbeddedChat#1594",
   "RocketChat/EmbeddedChat#1596",
   "RocketChat/EmbeddedChat#1598",
+  "RocketChat/EmbeddedChat#1602",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -5814,12 +5814,7 @@
   "OWASP/DockSec#586": "bug,core,triaged"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1971",
-  "OneBusAway/maglev#2648",
-  "OneBusAway/trip-updates#119",
-  "OneBusAway/trip-updates#120",
-  "OneBusAway/trip-updates#121",
-  "OneBusAway/trip-updates#122"
+  "AOSSIE-Org/PictoPy#1971"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5833,6 +5828,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T03:45:39.960958+00:00",
- "updated": "2026-12-30T03:45:39.960958+00:00"
+ "last_scan": "2026-12-30T04:01:06.332514+00:00",
+ "updated": "2026-12-30T04:01:06.332514+00:00"
 }
