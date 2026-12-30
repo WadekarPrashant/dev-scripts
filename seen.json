@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#830",
-  "ML4SCI/DeepLense-AI-Scientist#831",
-  "ML4SCI/DeepLense-AI-Scientist#837",
-  "ML4SCI/DeepLense-AI-Scientist#838",
   "ML4SCI/DeepLense-AI-Scientist#842",
   "ML4SCI/DeepLense-AI-Scientist#843",
   "ML4SCI/DeepLense-AI-Scientist#844",
@@ -953,6 +949,7 @@
   "OneBusAway/otpkit#310",
   "OneBusAway/otpkit#312",
   "OneBusAway/otpkit#313",
+  "OneBusAway/otpkit#315",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -2928,6 +2925,9 @@
   "meshery/meshery#27651",
   "meshery/meshery#27652",
   "meshery/meshery#27665",
+  "meshery/meshery#27675",
+  "meshery/meshery#27677",
+  "meshery/meshery#27681",
   "meshery/meshery-operator#1052",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
@@ -5852,18 +5852,7 @@
   "OWASP/Nest#6482": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1254",
-  "OneBusAway/otpkit#313",
-  "jenkinsci/resources-ai-chatbot-plugin#721",
-  "jenkinsci/resources-ai-chatbot-plugin#722",
-  "jenkinsci/resources-ai-chatbot-plugin#723",
-  "jenkinsci/resources-ai-chatbot-plugin#724",
-  "jenkinsci/resources-ai-chatbot-plugin#725",
-  "jenkinsci/resources-ai-chatbot-plugin#726",
-  "jenkinsci/resources-ai-chatbot-plugin#727",
-  "jenkinsci/resources-ai-chatbot-plugin#728",
-  "jenkinsci/resources-ai-chatbot-plugin#729",
-  "jenkinsci/resources-ai-chatbot-plugin#730"
+  "ML4SCI/DeepLense-AI-Scientist#1254"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5877,6 +5866,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T11:00:53.949748+00:00",
- "updated": "2026-12-30T11:00:53.949748+00:00"
+ "last_scan": "2026-12-30T11:15:39.287250+00:00",
+ "updated": "2026-12-30T11:15:39.287250+00:00"
 }
