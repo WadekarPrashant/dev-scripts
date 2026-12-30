@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#787",
-  "ML4SCI/DeepLense-AI-Scientist#788",
-  "ML4SCI/DeepLense-AI-Scientist#789",
-  "ML4SCI/DeepLense-AI-Scientist#790",
   "ML4SCI/DeepLense-AI-Scientist#791",
   "ML4SCI/DeepLense-AI-Scientist#794",
   "ML4SCI/DeepLense-AI-Scientist#797",
@@ -969,6 +965,8 @@
   "OneBusAway/otpkit#294",
   "OneBusAway/otpkit#295",
   "OneBusAway/otpkit#296",
+  "OneBusAway/otpkit#307",
+  "OneBusAway/otpkit#308",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -2931,6 +2929,7 @@
   "meshery/meshery#27643",
   "meshery/meshery#27651",
   "meshery/meshery#27652",
+  "meshery/meshery#27665",
   "meshery/meshery-operator#1052",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
@@ -3866,6 +3865,7 @@
   "sugarlabs/musicblocks#12081",
   "sugarlabs/musicblocks#12085",
   "sugarlabs/musicblocks#12087",
+  "sugarlabs/musicblocks#12091",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5846,10 +5846,14 @@
   "OWASP/DockSec#594": "bug,config,core,triaged",
   "OWASP/DockSec#595": "bug,core,triaged",
   "OWASP/legacy2mcp#547": "",
-  "OWASP/cve-lite-cli#2645": "bug,needs triage"
+  "OWASP/cve-lite-cli#2645": "bug,needs triage",
+  "OWASP/Nest#6480": "bug",
+  "OWASP/Nest#6479": "bug"
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#594"
+  "AOSSIE-Org/OpenVerifiableLLM#595",
+  "OneBusAway/otpkit#307",
+  "OneBusAway/otpkit#308"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5863,6 +5867,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T10:00:50.217940+00:00",
- "updated": "2026-12-30T10:00:50.217940+00:00"
+ "last_scan": "2026-12-30T10:15:41.184638+00:00",
+ "updated": "2026-12-30T10:15:41.184638+00:00"
 }
