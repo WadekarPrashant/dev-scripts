@@ -5990,7 +5990,8 @@
   "OWASP/AISVS#1312": "",
   "OWASP/DockSec#662": "bug,ci,ci-failure,triaged",
   "OWASP/DockSec#661": "bug,ci,ci-failure,triaged",
-  "OWASP/DockSec#658": "bug,cli,core,triaged"
+  "OWASP/DockSec#658": "bug,cli,core,triaged",
+  "OWASP/ASVS#3495": ""
  },
  "free": [],
  "claimable_seen": [
@@ -6005,6 +6006,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T23:30:37.229962+00:00",
- "updated": "2026-12-30T23:30:37.229962+00:00"
+ "last_scan": "2026-12-30T23:45:27.182897+00:00",
+ "updated": "2026-12-30T23:45:27.182897+00:00"
 }
