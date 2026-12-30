@@ -1,9 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#905",
-  "ML4SCI/DeepLense-AI-Scientist#906",
-  "ML4SCI/DeepLense-AI-Scientist#907",
-  "ML4SCI/DeepLense-AI-Scientist#908",
   "ML4SCI/DeepLense-AI-Scientist#912",
   "ML4SCI/DeepLense-AI-Scientist#914",
   "ML4SCI/DeepLense-AI-Scientist#915",
@@ -1667,6 +1663,7 @@
   "RocketChat/Rocket.Chat#45004",
   "RocketChat/Rocket.Chat#45009",
   "RocketChat/Rocket.Chat#45013",
+  "RocketChat/Rocket.Chat#45014",
   "RocketChat/Rocket.Chat.Electron#3705",
   "RocketChat/Rocket.Chat.Electron#3716",
   "RocketChat/Rocket.Chat.Electron#3717",
@@ -2802,6 +2799,7 @@
   "learningequality/studio#6569",
   "learningequality/studio#6572",
   "learningequality/studio#6573",
+  "learningequality/studio#6574",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -3432,6 +3430,8 @@
   "openfoodfacts/taxonomy-editor#800",
   "openfoodfacts/taxonomy-editor#816",
   "openfoodfacts/taxonomy-editor#818",
+  "openfoodfacts/taxonomy-editor#820",
+  "openfoodfacts/taxonomy-editor#822",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -5868,13 +5868,12 @@
   "OWASP/legacy2mcp#129": "documentation,help wanted,legacy-tech",
   "OWASP/legacy2mcp#549": "",
   "OWASP/AISVS#1308": "",
-  "OWASP/cornucopia#4063": ""
+  "OWASP/cornucopia#4063": "",
+  "OWASP/DockSec#605": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1972",
-  "RocketChat/Rocket.Chat#45013",
-  "meshery/meshery#27697",
-  "zulip/zulip#41175"
+  "ML4SCI/DeepLense-AI-Scientist#1266",
+  "openfoodfacts/taxonomy-editor#822"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5888,6 +5887,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T14:01:05.520812+00:00",
- "updated": "2026-12-30T14:01:05.520812+00:00"
+ "last_scan": "2026-12-30T14:15:29.210015+00:00",
+ "updated": "2026-12-30T14:15:29.210015+00:00"
 }
