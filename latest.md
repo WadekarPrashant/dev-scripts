@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-30 07:45 UTC  
+Last run: 2026-12-30 08:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-30T06:30:42Z: **131** new, **9** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-30T06:45:34Z: **120** new, **4** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [sugarlabs/musicblocks#12073](https://github.com/sugarlabs/musicblocks/issues/12073) [Bug] Bezier inside Hollow Line is drawn in the wrong color
