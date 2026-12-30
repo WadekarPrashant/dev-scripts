@@ -5892,13 +5892,16 @@
   "OWASP/cve-lite-cli#2660": "bug,needs triage",
   "OWASP/cve-lite-cli#2659": "bug,parser",
   "OWASP/cve-lite-cli#1463": "help wanted,research",
-  "OWASP/DockSec#631": "bug,core,reports,triaged"
+  "OWASP/DockSec#631": "bug,core,reports,triaged",
+  "OWASP/cornucopia#4074": "",
+  "OWASP/OpenCRE#1315": "",
+  "OWASP/DockSec#635": "bug,core,triaged",
+  "OWASP/cve-lite-cli#2663": "bug,needs triage"
  },
  "free": [
   "AOSSIE-Org/OpenVerifiableLLM#608",
-  "ML4SCI/DeepLense-AI-Scientist#1287",
-  "OneBusAway/onebusaway-ios#3141",
-  "ohcnetwork/docs#197"
+  "CircuitVerse/mobile-app#690",
+  "ML4SCI/DeepLense-AI-Scientist#1296"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5912,6 +5915,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T18:30:41.584457+00:00",
- "updated": "2026-12-30T18:30:41.584457+00:00"
+ "last_scan": "2026-12-30T18:45:30.929839+00:00",
+ "updated": "2026-12-30T18:45:30.929839+00:00"
 }
