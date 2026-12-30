@@ -5916,10 +5916,12 @@
   "OWASP/cornucopia#4077": "",
   "OWASP/DockSec#647": "bug,core,reports,triaged",
   "OWASP/Nettacker#2110": "",
-  "OWASP/SecurityShepherd#1269": "Distribution,Enhancement,github_actions"
+  "OWASP/SecurityShepherd#1269": "Distribution,Enhancement,github_actions",
+  "OWASP/DevGuide#234": "enhancement",
+  "OWASP/DevGuide#196": "enhancement,version-4.3"
  },
  "free": [
-  "ohcnetwork/care_fe#17810"
+  "AOSSIE-Org/PictoPy#1975"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5933,6 +5935,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T20:30:39.367904+00:00",
- "updated": "2026-12-30T20:30:39.367904+00:00"
+ "last_scan": "2026-12-30T20:45:29.559164+00:00",
+ "updated": "2026-12-30T20:45:29.559164+00:00"
 }
