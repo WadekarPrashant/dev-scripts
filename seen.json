@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/DeepLense-AI-Scientist#745",
-  "ML4SCI/DeepLense-AI-Scientist#746",
   "ML4SCI/DeepLense-AI-Scientist#747",
   "ML4SCI/DeepLense-AI-Scientist#75",
   "ML4SCI/DeepLense-AI-Scientist#751",
@@ -2461,6 +2459,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#709",
   "jenkinsci/resources-ai-chatbot-plugin#711",
   "jenkinsci/resources-ai-chatbot-plugin#713",
+  "jenkinsci/resources-ai-chatbot-plugin#718",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3867,6 +3866,7 @@
   "sugarlabs/musicblocks#12071",
   "sugarlabs/musicblocks#12072",
   "sugarlabs/musicblocks#12073",
+  "sugarlabs/musicblocks#12078",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
   "sugarlabs/musicblocks-v4#1096",
@@ -5839,11 +5839,12 @@
   "OWASP/Nettacker#2109": "",
   "OWASP/cve-lite-cli#2642": "enhancement,needs triage",
   "OWASP/Nest#6477": "bug",
-  "OWASP/cornucopia#4058": ""
+  "OWASP/cornucopia#4058": "",
+  "OWASP/cornucopia#4060": ""
  },
  "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#588",
-  "chaoss/CollectOSS#685"
+  "AOSSIE-Org/Rein#781",
+  "jenkinsci/resources-ai-chatbot-plugin#718"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5857,6 +5858,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T08:30:01.653676+00:00",
- "updated": "2026-12-30T08:30:01.653676+00:00"
+ "last_scan": "2026-12-30T08:45:31.826498+00:00",
+ "updated": "2026-12-30T08:45:31.826498+00:00"
 }
