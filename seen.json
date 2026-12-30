@@ -1,7 +1,5 @@
 {
  "seen": [
-  "ML4SCI/NeuroDyads#7",
-  "ML4SCI/NeuroDyads#9",
   "ML4SCI/PrediCT#17",
   "ML4SCI/PrediCT#18",
   "ML4SCI/PrediCT#21",
@@ -583,6 +581,7 @@
   "OneBusAway/maglev#2659",
   "OneBusAway/maglev#2664",
   "OneBusAway/maglev#2665",
+  "OneBusAway/maglev#2666",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -3020,6 +3019,7 @@
   "ohcnetwork/care#3991",
   "ohcnetwork/care#3993",
   "ohcnetwork/care#3999",
+  "ohcnetwork/care#4004",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -5916,9 +5916,7 @@
  },
  "free": [
   "AOSSIE-Org/Rein#784",
-  "CircuitVerse/mobile-app#690",
-  "OneBusAway/trip-updates#129",
-  "sugarlabs/musicblocks-v4#1239"
+  "CircuitVerse/mobile-app#690"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -5932,6 +5930,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T19:30:37.340026+00:00",
- "updated": "2026-12-30T19:30:37.340026+00:00"
+ "last_scan": "2026-12-30T19:45:29.128217+00:00",
+ "updated": "2026-12-30T19:45:29.128217+00:00"
 }
