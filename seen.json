@@ -5804,7 +5804,9 @@
   "OWASP/owasp-scs#47": "",
   "OWASP/DevGuide#233": "enhancement",
   "OWASP/quantum-security-project#49": "enhancement",
-  "OWASP/cve-lite-cli#2636": "bug,needs triage"
+  "OWASP/cve-lite-cli#2636": "bug,needs triage",
+  "OWASP/DockSec#581": "bug,core,triaged",
+  "OWASP/DecodeBox#316": "bug"
  },
  "free": [],
  "claimable_seen": [
@@ -5819,6 +5821,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-30T03:00:54.961681+00:00",
- "updated": "2026-12-30T03:00:54.961681+00:00"
+ "last_scan": "2026-12-30T03:15:28.329773+00:00",
+ "updated": "2026-12-30T03:15:28.329773+00:00"
 }
