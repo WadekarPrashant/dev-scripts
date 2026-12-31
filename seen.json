@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#104",
-  "OWASP/legacy2mcp#105",
   "OWASP/legacy2mcp#106",
   "OWASP/legacy2mcp#107",
   "OWASP/legacy2mcp#108",
@@ -1222,6 +1220,7 @@
   "OneBusAway/wayfinder#975",
   "OneBusAway/wayfinder#976",
   "OneBusAway/wayfinder#978",
+  "OneBusAway/wayfinder#979",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12243",
   "sugarlabs/musicblocks#12246",
   "sugarlabs/musicblocks#12251",
+  "sugarlabs/musicblocks#12254",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6051,10 +6051,12 @@
   "OWASP/cornucopia#4102": "",
   "OWASP/Nest#6516": "",
   "OWASP/legacy2mcp#687": "",
-  "OWASP/DockSec#703": "bug,core,triaged"
+  "OWASP/DockSec#703": "bug,core,triaged",
+  "OWASP/legacy2mcp#694": ""
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1978"
+  "AOSSIE-Org/Rein#792",
+  "OneBusAway/wayfinder#979"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6068,6 +6070,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T19:00:47.905540+00:00",
- "updated": "2026-12-31T19:00:47.905540+00:00"
+ "last_scan": "2026-12-31T19:15:27.563459+00:00",
+ "updated": "2026-12-31T19:15:27.563459+00:00"
 }
