@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1962",
-  "OWASP/cve-lite-cli#1963",
-  "OWASP/cve-lite-cli#1964",
-  "OWASP/cve-lite-cli#1968",
   "OWASP/cve-lite-cli#1969",
   "OWASP/legacy2mcp#100",
   "OWASP/legacy2mcp#101",
@@ -2775,6 +2771,7 @@
   "mautic/mautic#18911",
   "mautic/mautic#18921",
   "mautic/mautic#18931",
+  "mautic/mautic#18939",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -3024,6 +3021,7 @@
   "openfoodfacts/folksonomy_api#451",
   "openfoodfacts/folksonomy_api#455",
   "openfoodfacts/folksonomy_api#457",
+  "openfoodfacts/folksonomy_api#459",
   "openfoodfacts/hunger-games#1789",
   "openfoodfacts/hunger-games#1791",
   "openfoodfacts/hunger-games#1792",
@@ -3856,6 +3854,8 @@
   "sugarlabs/musicblocks#12238",
   "sugarlabs/musicblocks#12240",
   "sugarlabs/musicblocks#12241",
+  "sugarlabs/musicblocks#12242",
+  "sugarlabs/musicblocks#12243",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6070,6 +6070,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T18:00:47.824605+00:00",
- "updated": "2026-12-31T18:00:47.824605+00:00"
+ "last_scan": "2026-12-31T18:15:29.310401+00:00",
+ "updated": "2026-12-31T18:15:29.310401+00:00"
 }
