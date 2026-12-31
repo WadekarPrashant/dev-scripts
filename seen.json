@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3062",
-  "OWASP/CheatSheetSeries#3063",
   "OWASP/CheatSheetSeries#3065",
   "OWASP/CheatSheetSeries#3069",
   "OWASP/CheatSheetSeries#3080",
@@ -2252,6 +2250,7 @@
   "jenkinsci/opentelemetry-agent-metrics-plugin#180",
   "jenkinsci/p4-plugin#1614",
   "jenkinsci/packaging#754",
+  "jenkinsci/pipeline-build-step-plugin#270",
   "jenkinsci/pipeline-dora-metrics-plugin#100",
   "jenkinsci/pipeline-dora-metrics-plugin#101",
   "jenkinsci/pipeline-dora-metrics-plugin#102",
@@ -3858,6 +3857,7 @@
   "sugarlabs/musicblocks#12159",
   "sugarlabs/musicblocks#12160",
   "sugarlabs/musicblocks#12161",
+  "sugarlabs/musicblocks#12170",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -5999,10 +5999,13 @@
   "OWASP/cornucopia#4081": "",
   "OWASP/cornucopia#4080": "",
   "OWASP/DecodeBox#349": "enhancement",
-  "OWASP/DockSec#674": "bug,needs-maintainer-review"
+  "OWASP/DockSec#674": "bug,needs-maintainer-review",
+  "OWASP/cornucopia#4083": "",
+  "OWASP/Nest#6499": ""
  },
  "free": [
-  "CCExtractor/ccextractor#2644"
+  "CCExtractor/ccextractor#2644",
+  "jenkinsci/pipeline-build-step-plugin#270"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6016,6 +6019,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T05:00:51.913036+00:00",
- "updated": "2026-12-31T05:00:51.913036+00:00"
+ "last_scan": "2026-12-31T05:15:49.091719+00:00",
+ "updated": "2026-12-31T05:15:49.091719+00:00"
 }
