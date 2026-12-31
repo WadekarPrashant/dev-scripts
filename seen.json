@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#132",
   "OWASP/legacy2mcp#133",
   "OWASP/legacy2mcp#134",
   "OWASP/legacy2mcp#135",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12246",
   "sugarlabs/musicblocks#12251",
   "sugarlabs/musicblocks#12254",
+  "sugarlabs/musicblocks#12260",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6065,9 +6065,7 @@
   "OWASP/DockSec#718": "",
   "OWASP/cve-lite-cli#2703": "bug,needs triage,parser"
  },
- "free": [
-  "AOSSIE-Org/OpenVerifiableLLM#622"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6080,6 +6078,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T23:00:45.364475+00:00",
- "updated": "2026-12-31T23:00:45.364475+00:00"
+ "last_scan": "2026-12-31T23:15:28.260962+00:00",
+ "updated": "2026-12-31T23:15:28.260962+00:00"
 }
