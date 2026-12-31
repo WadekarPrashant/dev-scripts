@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1916",
-  "OWASP/cve-lite-cli#1917",
-  "OWASP/cve-lite-cli#1918",
-  "OWASP/cve-lite-cli#1921",
-  "OWASP/cve-lite-cli#1922",
   "OWASP/cve-lite-cli#1924",
   "OWASP/cve-lite-cli#1925",
   "OWASP/cve-lite-cli#1932",
@@ -2058,6 +2053,7 @@
   "jenkinsci/gitlab-plugin#2118",
   "jenkinsci/gitlab-plugin#2121",
   "jenkinsci/gitlab-plugin#2123",
+  "jenkinsci/gitlab-plugin#2124",
   "jenkinsci/gravatar-plugin#246",
   "jenkinsci/harbor-plugin#105",
   "jenkinsci/harbor-plugin#108",
@@ -3183,6 +3179,7 @@
   "openfoodfacts/openfoodfacts-python#646",
   "openfoodfacts/openfoodfacts-python#649",
   "openfoodfacts/openfoodfacts-python#651",
+  "openfoodfacts/openfoodfacts-python#652",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3474,6 +3471,7 @@
   "sugarlabs/Sugar-activity-on-Demand#56",
   "sugarlabs/Sugar-activity-on-Demand#58",
   "sugarlabs/collaboration-server#11",
+  "sugarlabs/collaboration-server#18",
   "sugarlabs/get-books-activity#38",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
@@ -3856,6 +3854,8 @@
   "sugarlabs/musicblocks#12220",
   "sugarlabs/musicblocks#12226",
   "sugarlabs/musicblocks#12228",
+  "sugarlabs/musicblocks#12230",
+  "sugarlabs/musicblocks#12231",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6044,9 +6044,13 @@
   "OWASP/DecodeBox#352": "",
   "OWASP/legacy2mcp#677": "",
   "OWASP/DockSec#699": "enhancement,reports,triaged",
-  "OWASP/DecodeBox#353": ""
+  "OWASP/DecodeBox#353": "",
+  "OWASP/Nest#6515": "bug",
+  "OWASP/cornucopia#4100": ""
  },
- "free": [],
+ "free": [
+  "sugarlabs/musicblocks#12230"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6059,6 +6063,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T16:45:24.476173+00:00",
- "updated": "2026-12-31T16:45:24.476173+00:00"
+ "last_scan": "2026-12-31T17:00:50.666515+00:00",
+ "updated": "2026-12-31T17:00:50.666515+00:00"
 }
