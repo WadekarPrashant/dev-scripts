@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/Nest#5994",
-  "OWASP/Nest#5995",
-  "OWASP/Nest#5996",
   "OWASP/Nest#5998",
   "OWASP/Nettacker#1945",
   "OWASP/Nettacker#1950",
@@ -2338,6 +2335,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#751",
   "jenkinsci/resources-ai-chatbot-plugin#752",
   "jenkinsci/resources-ai-chatbot-plugin#753",
+  "jenkinsci/resources-ai-chatbot-plugin#756",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3857,6 +3855,8 @@
   "sugarlabs/musicblocks#12195",
   "sugarlabs/musicblocks#12196",
   "sugarlabs/musicblocks#12197",
+  "sugarlabs/musicblocks#12200",
+  "sugarlabs/musicblocks#12201",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6017,13 +6017,12 @@
   "OWASP/DockSec#680": "bug,config,core,triaged",
   "OWASP/Nest#6510": "bug",
   "OWASP/DockSec#681": "bug,core,triaged",
-  "OWASP/DockSec#682": "bug,core,reports,triaged"
+  "OWASP/DockSec#682": "bug,core,reports,triaged",
+  "OWASP/cornucopia#4092": ""
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1323",
-  "OneBusAway/maglev#2686",
-  "jenkinsci/user-guide-ai-chatbot-plugin#267",
-  "sugarlabs/musicblocks-v4#1244"
+  "sugarlabs/musicblocks#12201"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6037,6 +6036,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T10:15:33.155429+00:00",
- "updated": "2026-12-31T10:15:33.155429+00:00"
+ "last_scan": "2026-12-31T10:30:36.184770+00:00",
+ "updated": "2026-12-31T10:30:36.184770+00:00"
 }
