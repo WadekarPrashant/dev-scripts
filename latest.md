@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2026-12-31 06:45 UTC  
+Last run: 2026-12-31 07:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-31T05:30:38Z: **86** new, **9** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-31T05:45:44Z: **98** new, **8** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [OneBusAway/go-gtfs#468](https://github.com/OneBusAway/go-gtfs/issues/468) Replace parser log messages with structured static warnings

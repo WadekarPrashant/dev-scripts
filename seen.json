@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3111",
-  "OWASP/CheatSheetSeries#3114",
   "OWASP/DecodeBox#39",
   "OWASP/DecodeBox#40",
   "OWASP/DecodeBox#53",
@@ -519,6 +517,7 @@
   "OneBusAway/maglev#2666",
   "OneBusAway/maglev#2668",
   "OneBusAway/maglev#2672",
+  "OneBusAway/maglev#2677",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2683,6 +2682,7 @@
   "learningequality/kolibri#16512",
   "learningequality/kolibri#16514",
   "learningequality/kolibri#16515",
+  "learningequality/kolibri#16516",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -6009,11 +6009,11 @@
   "OWASP/Nettacker#2111": "",
   "OWASP/Agentic-Threat-Auditor#63": "",
   "OWASP/cve-lite-cli#2675": "ci,enhancement,needs triage",
-  "OWASP/Nest#3394": "bug,enhancement"
+  "OWASP/Nest#3394": "bug,enhancement",
+  "OWASP/cve-lite-cli#2676": "bug,needs triage",
+  "OWASP/Nest#4479": "enhancement,question"
  },
- "free": [
-  "OneBusAway/go-gtfs#468"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6026,6 +6026,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T06:45:44.777659+00:00",
- "updated": "2026-12-31T06:45:44.777659+00:00"
+ "last_scan": "2026-12-31T07:00:50.775173+00:00",
+ "updated": "2026-12-31T07:00:50.775173+00:00"
 }
