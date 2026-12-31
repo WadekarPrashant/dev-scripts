@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OWASP/OWASP-Agentic-AI-Goat#23",
-  "OWASP/OWASP-Hunting#142",
-  "OWASP/OWASP-Hunting#143",
-  "OWASP/OWASP-Hunting#144",
   "OWASP/OWASP-Hunting#145",
   "OWASP/OWASP-Hunting#146",
   "OWASP/OpenCRE#1254",
@@ -1191,6 +1187,7 @@
   "OneBusAway/vehicle-positions#1635",
   "OneBusAway/vehicle-positions#1636",
   "OneBusAway/vehicle-positions#1640",
+  "OneBusAway/vehicle-positions#1643",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1277,6 +1274,7 @@
   "OneBusAway/wayfinder#968",
   "OneBusAway/wayfinder#969",
   "OneBusAway/wayfinder#974",
+  "OneBusAway/wayfinder#975",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -2421,6 +2419,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#265",
   "jenkinsci/user-guide-ai-chatbot-plugin#267",
   "jenkinsci/user-guide-ai-chatbot-plugin#269",
+  "jenkinsci/user-guide-ai-chatbot-plugin#271",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -2799,6 +2798,7 @@
   "mautic/mautic#18877",
   "mautic/mautic#18907",
   "mautic/mautic#18911",
+  "mautic/mautic#18921",
   "meshery/meshery#24534",
   "meshery/meshery#24572",
   "meshery/meshery#24645",
@@ -6022,7 +6022,9 @@
   "OWASP/Nest#6511": "bug",
   "OWASP/cornucopia#4093": ""
  },
- "free": [],
+ "free": [
+  "mautic/mautic#18921"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6035,6 +6037,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T11:30:42.463164+00:00",
- "updated": "2026-12-31T11:30:42.463164+00:00"
+ "last_scan": "2026-12-31T11:45:32.834049+00:00",
+ "updated": "2026-12-31T11:45:32.834049+00:00"
 }
