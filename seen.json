@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1864",
   "OWASP/cve-lite-cli#1865",
   "OWASP/cve-lite-cli#1869",
   "OWASP/cve-lite-cli#1871",
@@ -1174,6 +1173,7 @@
   "OneBusAway/vehicle-positions#1640",
   "OneBusAway/vehicle-positions#1643",
   "OneBusAway/vehicle-positions#1644",
+  "OneBusAway/vehicle-positions#1645",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -6028,7 +6028,9 @@
   "OWASP/Nest#6513": "",
   "OWASP/Nest#6512": "",
   "OWASP/www-project-machine-learning-security-top-10#156": "documentation/cheatsheets,enhancement,help wanted",
-  "OWASP/cve-lite-cli#2679": "bug,needs triage,performance"
+  "OWASP/cve-lite-cli#2679": "bug,needs triage,performance",
+  "OWASP/cve-lite-cli#2681": "bug,needs triage",
+  "OWASP/cve-lite-cli#2680": "bug,needs triage"
  },
  "free": [
   "AOSSIE-Org/Template-Repo#190"
@@ -6045,6 +6047,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T13:00:48.418475+00:00",
- "updated": "2026-12-31T13:00:48.418475+00:00"
+ "last_scan": "2026-12-31T13:15:29.279683+00:00",
+ "updated": "2026-12-31T13:15:29.279683+00:00"
 }
