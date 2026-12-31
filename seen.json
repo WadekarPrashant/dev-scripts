@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/Agentic-Evidence#27",
-  "OWASP/Agentic-Evidence#32",
-  "OWASP/Agentic-Evidence#33",
   "OWASP/Agentic-Evidence#34",
   "OWASP/Agentic-Evidence#35",
   "OWASP/Agentic-Evidence#36",
@@ -2696,6 +2693,8 @@
   "learningequality/kolibri#16504",
   "learningequality/kolibri#16505",
   "learningequality/kolibri#16506",
+  "learningequality/kolibri#16507",
+  "learningequality/kolibri#16508",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -3889,6 +3888,7 @@
   "sugarlabs/musicblocks-v4#1233",
   "sugarlabs/musicblocks-v4#1236",
   "sugarlabs/musicblocks-v4#1239",
+  "sugarlabs/musicblocks-v4#1240",
   "sugarlabs/po-utils#13",
   "sugarlabs/po-utils#14",
   "sugarlabs/po-utils#25",
@@ -6009,6 +6009,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T01:15:29.152967+00:00",
- "updated": "2026-12-31T01:15:29.152967+00:00"
+ "last_scan": "2026-12-31T01:30:42.407257+00:00",
+ "updated": "2026-12-31T01:30:42.407257+00:00"
 }
