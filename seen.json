@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#131",
   "OWASP/legacy2mcp#132",
   "OWASP/legacy2mcp#133",
   "OWASP/legacy2mcp#134",
@@ -3035,6 +3034,7 @@
   "openfoodfacts/open-prices#1796",
   "openfoodfacts/open-prices#1814",
   "openfoodfacts/open-prices#1836",
+  "openfoodfacts/open-prices#1839",
   "openfoodfacts/open-prices-frontend#2627",
   "openfoodfacts/open-prices-frontend#2629",
   "openfoodfacts/open-prices-frontend#2632",
@@ -6079,6 +6079,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T21:15:25.021033+00:00",
- "updated": "2026-12-31T21:15:25.021033+00:00"
+ "last_scan": "2026-12-31T21:30:39.356423+00:00",
+ "updated": "2026-12-31T21:30:39.356423+00:00"
 }
