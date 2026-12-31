@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/ASVS#3469",
-  "OWASP/ASVS#3470",
   "OWASP/ASVS#3471",
   "OWASP/Agentic-Evidence#24",
   "OWASP/Agentic-Evidence#25",
@@ -1026,6 +1024,7 @@
   "OneBusAway/trip-updates#127",
   "OneBusAway/trip-updates#129",
   "OneBusAway/trip-updates#130",
+  "OneBusAway/trip-updates#132",
   "OneBusAway/trip-updates#53",
   "OneBusAway/trip-updates#62",
   "OneBusAway/trip-updates#63",
@@ -1270,6 +1269,7 @@
   "OneBusAway/vehicle-positions#1626",
   "OneBusAway/vehicle-positions#1631",
   "OneBusAway/vehicle-positions#1633",
+  "OneBusAway/vehicle-positions#1635",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -6009,6 +6009,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T00:30:39.034229+00:00",
- "updated": "2026-12-31T00:30:39.034229+00:00"
+ "last_scan": "2026-12-31T00:45:29.074146+00:00",
+ "updated": "2026-12-31T00:45:29.074146+00:00"
 }
