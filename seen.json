@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1937",
-  "OWASP/cve-lite-cli#1940",
-  "OWASP/cve-lite-cli#1946",
-  "OWASP/cve-lite-cli#1947",
   "OWASP/cve-lite-cli#1957",
   "OWASP/cve-lite-cli#1962",
   "OWASP/cve-lite-cli#1963",
@@ -2034,6 +2030,7 @@
   "jenkinsci/emotional-jenkins-plugin#38",
   "jenkinsci/emotional-jenkins-plugin#39",
   "jenkinsci/emotional-jenkins-plugin#40",
+  "jenkinsci/explain-error-plugin#297",
   "jenkinsci/gcp-secrets-manager-credentials-provider-plugin#234",
   "jenkinsci/git-client-plugin#1823",
   "jenkinsci/git-forensics-plugin#1371",
@@ -2398,6 +2395,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#275",
   "jenkinsci/user-guide-ai-chatbot-plugin#277",
   "jenkinsci/user-guide-ai-chatbot-plugin#278",
+  "jenkinsci/user-guide-ai-chatbot-plugin#279",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -3177,6 +3175,7 @@
   "openfoodfacts/openfoodfacts-python#649",
   "openfoodfacts/openfoodfacts-python#651",
   "openfoodfacts/openfoodfacts-python#652",
+  "openfoodfacts/openfoodfacts-python#654",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12233",
   "sugarlabs/musicblocks#12236",
   "sugarlabs/musicblocks#12238",
+  "sugarlabs/musicblocks#12240",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6047,14 +6047,16 @@
   "OWASP/DecodeBox#353": "",
   "OWASP/Nest#6515": "bug",
   "OWASP/cornucopia#4100": "",
-  "OWASP/DockSec#701": "bug,core,triaged"
+  "OWASP/DockSec#701": "bug,core,triaged",
+  "OWASP/cornucopia#4102": "",
+  "OWASP/Nest#6516": ""
  },
  "free": [
   "AOSSIE-Org/Gitcord-GithubDiscordBot#510",
-  "AOSSIE-Org/Rein#791",
   "ML4SCI/DeepLense-AI-Scientist#1333",
-  "OneBusAway/maglev#2695",
-  "OneBusAway/wayfinder#978"
+  "jenkinsci/explain-error-plugin#297",
+  "jenkinsci/user-guide-ai-chatbot-plugin#279",
+  "sugarlabs/musicblocks#12240"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6068,6 +6070,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T17:30:42.142127+00:00",
- "updated": "2026-12-31T17:30:42.142127+00:00"
+ "last_scan": "2026-12-31T17:45:27.955964+00:00",
+ "updated": "2026-12-31T17:45:27.955964+00:00"
 }
