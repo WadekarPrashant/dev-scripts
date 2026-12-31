@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3065",
   "OWASP/CheatSheetSeries#3069",
   "OWASP/CheatSheetSeries#3080",
   "OWASP/CheatSheetSeries#3081",
@@ -3858,6 +3857,7 @@
   "sugarlabs/musicblocks#12160",
   "sugarlabs/musicblocks#12161",
   "sugarlabs/musicblocks#12170",
+  "sugarlabs/musicblocks#12174",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6003,10 +6003,7 @@
   "OWASP/cornucopia#4083": "",
   "OWASP/Nest#6499": ""
  },
- "free": [
-  "CCExtractor/ccextractor#2644",
-  "jenkinsci/pipeline-build-step-plugin#270"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6019,6 +6016,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T05:15:49.091719+00:00",
- "updated": "2026-12-31T05:15:49.091719+00:00"
+ "last_scan": "2026-12-31T05:30:38.840870+00:00",
+ "updated": "2026-12-31T05:30:38.840870+00:00"
 }
