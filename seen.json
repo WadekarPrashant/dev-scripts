@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3061",
   "OWASP/CheatSheetSeries#3062",
   "OWASP/CheatSheetSeries#3063",
   "OWASP/CheatSheetSeries#3065",
@@ -3042,6 +3041,7 @@
   "ohcnetwork/care_fe#17753",
   "ohcnetwork/care_fe#17806",
   "ohcnetwork/care_fe#17810",
+  "ohcnetwork/care_fe#17812",
   "ohcnetwork/docs#189",
   "ohcnetwork/docs#190",
   "ohcnetwork/docs#191",
@@ -6002,8 +6002,7 @@
   "OWASP/DockSec#674": "bug,needs-maintainer-review"
  },
  "free": [
-  "CCExtractor/ccextractor#2644",
-  "jenkinsci/resources-ai-chatbot-plugin#748"
+  "CCExtractor/ccextractor#2644"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6017,6 +6016,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T04:45:28.146950+00:00",
- "updated": "2026-12-31T04:45:28.146950+00:00"
+ "last_scan": "2026-12-31T05:00:51.913036+00:00",
+ "updated": "2026-12-31T05:00:51.913036+00:00"
 }
