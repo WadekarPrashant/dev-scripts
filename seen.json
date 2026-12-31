@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/Agentic-Evidence#34",
   "OWASP/Agentic-Evidence#35",
   "OWASP/Agentic-Evidence#36",
   "OWASP/Agentic-Evidence#37",
@@ -2695,6 +2694,7 @@
   "learningequality/kolibri#16506",
   "learningequality/kolibri#16507",
   "learningequality/kolibri#16508",
+  "learningequality/kolibri#16509",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -5994,7 +5994,10 @@
   "OWASP/ASVS#3495": "",
   "OWASP/DockSec#666": "bug,core,triaged",
   "OWASP/Agentic-Evidence#143": "",
-  "OWASP/openshield#389": "enhancement,stale"
+  "OWASP/openshield#389": "enhancement,stale",
+  "OWASP/cornucopia#4082": "",
+  "OWASP/cornucopia#4081": "",
+  "OWASP/cornucopia#4080": ""
  },
  "free": [],
  "claimable_seen": [
@@ -6009,6 +6012,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T01:30:42.407257+00:00",
- "updated": "2026-12-31T01:30:42.407257+00:00"
+ "last_scan": "2026-12-31T01:45:27.919114+00:00",
+ "updated": "2026-12-31T01:45:27.919114+00:00"
 }
