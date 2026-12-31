@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/Agentic-Evidence#37",
-  "OWASP/Agentic-Evidence#38",
   "OWASP/Agentic-Evidence#45",
   "OWASP/Agentic-Evidence#46",
   "OWASP/Agentic-Evidence#47",
@@ -1260,6 +1258,7 @@
   "OneBusAway/vehicle-positions#1631",
   "OneBusAway/vehicle-positions#1633",
   "OneBusAway/vehicle-positions#1635",
+  "OneBusAway/vehicle-positions#1636",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -2726,6 +2725,7 @@
   "learningequality/ricecooker#914",
   "learningequality/ricecooker#916",
   "learningequality/ricecooker#917",
+  "learningequality/ricecooker#918",
   "learningequality/studio#6482",
   "learningequality/studio#6485",
   "learningequality/studio#6502",
@@ -5999,9 +5999,7 @@
   "OWASP/cornucopia#4081": "",
   "OWASP/cornucopia#4080": ""
  },
- "free": [
-  "openfoodfacts/openfoodfacts-server#16038"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6014,6 +6012,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T02:00:48.575724+00:00",
- "updated": "2026-12-31T02:00:48.575724+00:00"
+ "last_scan": "2026-12-31T02:15:27.354296+00:00",
+ "updated": "2026-12-31T02:15:27.354296+00:00"
 }
