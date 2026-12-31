@@ -6054,7 +6054,6 @@
   "OWASP/DockSec#703": "bug,core,triaged"
  },
  "free": [
-  "AOSSIE-Org/Gitcord-GithubDiscordBot#510",
   "AOSSIE-Org/PictoPy#1978"
  ],
  "claimable_seen": [
@@ -6069,6 +6068,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T18:30:40.215514+00:00",
- "updated": "2026-12-31T18:30:40.215514+00:00"
+ "last_scan": "2026-12-31T18:45:38.338221+00:00",
+ "updated": "2026-12-31T18:45:38.338221+00:00"
 }
