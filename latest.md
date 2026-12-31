@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-31 08:30 UTC  
+Last run: 2026-12-31 09:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-31T07:15:34Z: **87** new, **8** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-31T07:30:49Z: **101** new, **10** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/summary_report-plugin#130](https://github.com/jenkinsci/summary_report-plugin/issues/130) The plugin's description is not set correctly
+- [RocketChat/Rocket.Chat#45056](https://github.com/RocketChat/Rocket.Chat/issues/45056) Marketplace’s Last 5 minutes filter excludes logs from the current minute
+- [jenkinsci/resources-ai-chatbot-plugin#751](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/751) Search often misses the right plugin, because its name isn't part of the searched text
