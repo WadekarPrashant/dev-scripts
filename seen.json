@@ -6064,9 +6064,7 @@
   "OWASP/cve-lite-cli#2700": "bug,needs triage",
   "OWASP/DockSec#718": ""
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1346"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6079,6 +6077,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T21:45:23.566631+00:00",
- "updated": "2026-12-31T21:45:23.566631+00:00"
+ "last_scan": "2026-12-31T22:00:43.022588+00:00",
+ "updated": "2026-12-31T22:00:43.022588+00:00"
 }
