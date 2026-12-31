@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#125",
-  "OWASP/legacy2mcp#126",
-  "OWASP/legacy2mcp#127",
   "OWASP/legacy2mcp#128",
   "OWASP/legacy2mcp#129",
   "OWASP/legacy2mcp#130",
@@ -392,6 +389,7 @@
   "OneBusAway/maglev#2697",
   "OneBusAway/maglev#2698",
   "OneBusAway/maglev#2699",
+  "OneBusAway/maglev#2701",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1203,6 +1201,7 @@
   "OneBusAway/wayfinder#976",
   "OneBusAway/wayfinder#978",
   "OneBusAway/wayfinder#979",
+  "OneBusAway/wayfinder#980",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -3369,6 +3368,7 @@
   "openfoodfacts/taxonomy-editor#818",
   "openfoodfacts/taxonomy-editor#820",
   "openfoodfacts/taxonomy-editor#822",
+  "openfoodfacts/taxonomy-editor#825",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -6052,23 +6052,13 @@
   "OWASP/Nest#6516": "",
   "OWASP/legacy2mcp#687": "",
   "OWASP/DockSec#703": "bug,core,triaged",
-  "OWASP/legacy2mcp#694": ""
+  "OWASP/legacy2mcp#694": "",
+  "OWASP/www-project-hactu8#68": "",
+  "OWASP/www-project-hactu8#67": "",
+  "OWASP/OpenCRE#499": "GSOC,enhancement"
  },
  "free": [
-  "AOSSIE-Org/Rein#792",
-  "jenkinsci/jenkins-lint#225",
-  "jenkinsci/jenkins-lint#226",
-  "jenkinsci/jenkins-lint#231",
-  "jenkinsci/jenkins-lint#232",
-  "jenkinsci/jenkins-lint#233",
-  "jenkinsci/jenkins-lint#234",
-  "jenkinsci/jenkins-lint#235",
-  "jenkinsci/jenkins-lint#236",
-  "jenkinsci/jenkins-lint#237",
-  "jenkinsci/jenkins-lint#238",
-  "jenkinsci/jenkins-lint#239",
-  "jenkinsci/jenkins-lint#240",
-  "jenkinsci/jenkins-lint#241"
+  "openfoodfacts/taxonomy-editor#825"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6082,6 +6072,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T19:30:37.206733+00:00",
- "updated": "2026-12-31T19:30:37.206733+00:00"
+ "last_scan": "2026-12-31T19:45:23.404314+00:00",
+ "updated": "2026-12-31T19:45:23.404314+00:00"
 }
