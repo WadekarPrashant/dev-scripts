@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3103",
-  "OWASP/CheatSheetSeries#3105",
-  "OWASP/CheatSheetSeries#3109",
   "OWASP/CheatSheetSeries#3111",
   "OWASP/CheatSheetSeries#3114",
   "OWASP/DecodeBox#39",
@@ -412,6 +409,7 @@
   "OneBusAway/go-gtfs#459",
   "OneBusAway/go-gtfs#463",
   "OneBusAway/go-gtfs#466",
+  "OneBusAway/go-gtfs#468",
   "OneBusAway/maglev#2436",
   "OneBusAway/maglev#2438",
   "OneBusAway/maglev#2440",
@@ -3858,6 +3856,8 @@
   "sugarlabs/musicblocks#12174",
   "sugarlabs/musicblocks#12179",
   "sugarlabs/musicblocks#12180",
+  "sugarlabs/musicblocks#12182",
+  "sugarlabs/musicblocks#12183",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6012,7 +6012,7 @@
   "OWASP/Nest#3394": "bug,enhancement"
  },
  "free": [
-  "sugarlabs/musicblocks#12179"
+  "OneBusAway/go-gtfs#468"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6026,6 +6026,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T06:30:38.813568+00:00",
- "updated": "2026-12-31T06:30:38.813568+00:00"
+ "last_scan": "2026-12-31T06:45:44.777659+00:00",
+ "updated": "2026-12-31T06:45:44.777659+00:00"
 }
