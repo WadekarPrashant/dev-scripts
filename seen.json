@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3059",
   "OWASP/CheatSheetSeries#3061",
   "OWASP/CheatSheetSeries#3062",
   "OWASP/CheatSheetSeries#3063",
@@ -2364,6 +2363,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#741",
   "jenkinsci/resources-ai-chatbot-plugin#744",
   "jenkinsci/resources-ai-chatbot-plugin#746",
+  "jenkinsci/resources-ai-chatbot-plugin#748",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -6002,7 +6002,8 @@
   "OWASP/DockSec#674": "bug,needs-maintainer-review"
  },
  "free": [
-  "CCExtractor/ccextractor#2644"
+  "CCExtractor/ccextractor#2644",
+  "jenkinsci/resources-ai-chatbot-plugin#748"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6016,6 +6017,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T04:30:42.687554+00:00",
- "updated": "2026-12-31T04:30:42.687554+00:00"
+ "last_scan": "2026-12-31T04:45:28.146950+00:00",
+ "updated": "2026-12-31T04:45:28.146950+00:00"
 }
