@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2026-12-31 22:30 UTC  
+Last run: 2026-12-31 22:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-31T21:15:25Z: **53** new, **0** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2026-12-31T21:30:37Z: **52** new, **1** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [AOSSIE-Org/OpenVerifiableLLM#622](https://github.com/AOSSIE-Org/OpenVerifiableLLM/issues/622) [BUG]: export_gguf.py silently changes tokenization for unsupported BPE pre-tokenizer configurations
