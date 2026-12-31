@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/Agentic-Evidence#45",
   "OWASP/Agentic-Evidence#46",
   "OWASP/Agentic-Evidence#47",
   "OWASP/Agentic-Threat-Auditor#6",
@@ -2765,6 +2764,7 @@
   "learningequality/studio#6575",
   "learningequality/studio#6576",
   "learningequality/studio#6577",
+  "learningequality/studio#6578",
   "llvm/llvm-project#246658",
   "llvm/llvm-project#246669",
   "llvm/llvm-project#248365",
@@ -6012,6 +6012,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T02:15:27.354296+00:00",
- "updated": "2026-12-31T02:15:27.354296+00:00"
+ "last_scan": "2026-12-31T02:30:39.367648+00:00",
+ "updated": "2026-12-31T02:30:39.367648+00:00"
 }
