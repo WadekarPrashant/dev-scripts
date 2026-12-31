@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3093",
-  "OWASP/CheatSheetSeries#3095",
-  "OWASP/CheatSheetSeries#3097",
-  "OWASP/CheatSheetSeries#3098",
-  "OWASP/CheatSheetSeries#3100",
   "OWASP/CheatSheetSeries#3103",
   "OWASP/CheatSheetSeries#3105",
   "OWASP/CheatSheetSeries#3109",
@@ -1427,6 +1422,7 @@
   "RocketChat/EmbeddedChat#1619",
   "RocketChat/EmbeddedChat#1621",
   "RocketChat/EmbeddedChat#1628",
+  "RocketChat/EmbeddedChat#1630",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1884,6 +1880,7 @@
   "chaoss/CollectOSS#681",
   "chaoss/CollectOSS#683",
   "chaoss/CollectOSS#685",
+  "chaoss/CollectOSS#688",
   "chaoss/community#839",
   "chaoss/disclosure#125",
   "chaoss/disclosure#126",
@@ -2181,6 +2178,7 @@
   "jenkinsci/jenkins#28358",
   "jenkinsci/jenkins#28363",
   "jenkinsci/jenkins#28366",
+  "jenkinsci/jenkins#28397",
   "jenkinsci/jenkins-lint#160",
   "jenkinsci/jenkins-lint#161",
   "jenkinsci/jenkins-lint#162",
@@ -3858,6 +3856,8 @@
   "sugarlabs/musicblocks#12161",
   "sugarlabs/musicblocks#12170",
   "sugarlabs/musicblocks#12174",
+  "sugarlabs/musicblocks#12179",
+  "sugarlabs/musicblocks#12180",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6006,9 +6006,14 @@
   "OWASP/cornucopia#4084": "",
   "OWASP/legacy2mcp#654": "",
   "OWASP/cve-lite-cli#2674": "enhancement,needs triage",
-  "OWASP/Nettacker#2111": ""
+  "OWASP/Nettacker#2111": "",
+  "OWASP/Agentic-Threat-Auditor#63": "",
+  "OWASP/cve-lite-cli#2675": "ci,enhancement,needs triage",
+  "OWASP/Nest#3394": "bug,enhancement"
  },
- "free": [],
+ "free": [
+  "sugarlabs/musicblocks#12179"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6021,6 +6026,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T06:15:27.706551+00:00",
- "updated": "2026-12-31T06:15:27.706551+00:00"
+ "last_scan": "2026-12-31T06:30:38.813568+00:00",
+ "updated": "2026-12-31T06:30:38.813568+00:00"
 }
