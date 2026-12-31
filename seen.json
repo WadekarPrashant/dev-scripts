@@ -6035,7 +6035,10 @@
   "OWASP/cve-lite-cli#2685": "bug,needs triage",
   "OWASP/cve-lite-cli#2684": "bug,needs triage",
   "OWASP/cve-lite-cli#2683": "bug,needs triage",
-  "OWASP/cve-lite-cli#2682": "bug,needs triage"
+  "OWASP/cve-lite-cli#2682": "bug,needs triage",
+  "OWASP/cve-lite-cli#2688": "bug,needs triage",
+  "OWASP/cve-lite-cli#2687": "bug,needs triage",
+  "OWASP/cornucopia#4094": "cornucopia.owasp.org"
  },
  "free": [],
  "claimable_seen": [
@@ -6050,6 +6053,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T14:00:49.711121+00:00",
- "updated": "2026-12-31T14:00:49.711121+00:00"
+ "last_scan": "2026-12-31T14:15:23.138855+00:00",
+ "updated": "2026-12-31T14:15:23.138855+00:00"
 }
