@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/CheatSheetSeries#3054",
   "OWASP/CheatSheetSeries#3055",
   "OWASP/CheatSheetSeries#3059",
   "OWASP/CheatSheetSeries#3061",
@@ -2718,6 +2717,7 @@
   "learningequality/managed-united-utils#3",
   "learningequality/morango#432",
   "learningequality/morango#433",
+  "learningequality/morango#435",
   "learningequality/ricecooker#898",
   "learningequality/ricecooker#903",
   "learningequality/ricecooker#912",
@@ -5998,7 +5998,8 @@
   "OWASP/cornucopia#4082": "",
   "OWASP/cornucopia#4081": "",
   "OWASP/cornucopia#4080": "",
-  "OWASP/DecodeBox#349": "enhancement"
+  "OWASP/DecodeBox#349": "enhancement",
+  "OWASP/DockSec#674": "bug,needs-maintainer-review"
  },
  "free": [],
  "claimable_seen": [
@@ -6013,6 +6014,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T03:15:46.850038+00:00",
- "updated": "2026-12-31T03:15:46.850038+00:00"
+ "last_scan": "2026-12-31T03:30:40.959470+00:00",
+ "updated": "2026-12-31T03:30:40.959470+00:00"
 }
