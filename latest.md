@@ -1,10 +1,11 @@
 # GSoC watcher
 
-Last run: 2026-12-31 11:45 UTC  
+Last run: 2026-12-31 12:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2026-12-31T10:30:42Z: **137** new, **5** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2026-12-31T10:45:32Z: **115** new, **6** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [mautic/mautic#18921](https://github.com/mautic/mautic/issues/18921) **[beginner]** Scheduled contact export lists some contacts twice and misses others when the list is larger than one batch
+- [apache/cloudstack#15208](https://github.com/apache/cloudstack/issues/15208) **[beginner]** Add details and accumulate parameters to listLoadBalancerRuleInstances
+- [RocketChat/EmbeddedChat#1643](https://github.com/RocketChat/EmbeddedChat/issues/1643) UI Kit input placeholders and option labels display HTML entities

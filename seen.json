@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OWASP/OWASP-Hunting#145",
-  "OWASP/OWASP-Hunting#146",
-  "OWASP/OpenCRE#1254",
-  "OWASP/OpenCRE#1255",
   "OWASP/OpenCRE#1261",
   "OWASP/OpenCRE#1263",
   "OWASP/OpenCRE#1266",
@@ -1188,6 +1184,7 @@
   "OneBusAway/vehicle-positions#1636",
   "OneBusAway/vehicle-positions#1640",
   "OneBusAway/vehicle-positions#1643",
+  "OneBusAway/vehicle-positions#1644",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1380,6 +1377,7 @@
   "RocketChat/EmbeddedChat#1636",
   "RocketChat/EmbeddedChat#1638",
   "RocketChat/EmbeddedChat#1641",
+  "RocketChat/EmbeddedChat#1643",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -1611,6 +1609,8 @@
   "apache/camel-k#7070",
   "apache/camel-k#7073",
   "apache/camel-k#7087",
+  "apache/cloudstack#15207",
+  "apache/cloudstack#15208",
   "apache/datafusion-comet#7789",
   "apache/datafusion-comet#7790",
   "apache/datafusion-comet#7791",
@@ -6020,10 +6020,12 @@
   "OWASP/DockSec#682": "bug,core,reports,triaged",
   "OWASP/cornucopia#4092": "",
   "OWASP/Nest#6511": "bug",
-  "OWASP/cornucopia#4093": ""
+  "OWASP/cornucopia#4093": "",
+  "OWASP/DockSec#685": "bug,cli,core,triaged"
  },
  "free": [
-  "mautic/mautic#18921"
+  "RocketChat/EmbeddedChat#1643",
+  "apache/cloudstack#15208"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6037,6 +6039,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T11:45:32.834049+00:00",
- "updated": "2026-12-31T11:45:32.834049+00:00"
+ "last_scan": "2026-12-31T12:00:50.096814+00:00",
+ "updated": "2026-12-31T12:00:50.096814+00:00"
 }
