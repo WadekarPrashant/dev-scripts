@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1925",
-  "OWASP/cve-lite-cli#1932",
-  "OWASP/cve-lite-cli#1933",
-  "OWASP/cve-lite-cli#1935",
   "OWASP/cve-lite-cli#1937",
   "OWASP/cve-lite-cli#1940",
   "OWASP/cve-lite-cli#1946",
@@ -427,6 +423,7 @@
   "OneBusAway/maglev#2690",
   "OneBusAway/maglev#2693",
   "OneBusAway/maglev#2694",
+  "OneBusAway/maglev#2695",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1236,6 +1233,7 @@
   "OneBusAway/wayfinder#974",
   "OneBusAway/wayfinder#975",
   "OneBusAway/wayfinder#976",
+  "OneBusAway/wayfinder#978",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -3856,6 +3854,8 @@
   "sugarlabs/musicblocks#12230",
   "sugarlabs/musicblocks#12231",
   "sugarlabs/musicblocks#12233",
+  "sugarlabs/musicblocks#12236",
+  "sugarlabs/musicblocks#12238",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6046,10 +6046,15 @@
   "OWASP/DockSec#699": "enhancement,reports,triaged",
   "OWASP/DecodeBox#353": "",
   "OWASP/Nest#6515": "bug",
-  "OWASP/cornucopia#4100": ""
+  "OWASP/cornucopia#4100": "",
+  "OWASP/DockSec#701": "bug,core,triaged"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1333"
+  "AOSSIE-Org/Gitcord-GithubDiscordBot#510",
+  "AOSSIE-Org/Rein#791",
+  "ML4SCI/DeepLense-AI-Scientist#1333",
+  "OneBusAway/maglev#2695",
+  "OneBusAway/wayfinder#978"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6063,6 +6068,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T17:15:31.545002+00:00",
- "updated": "2026-12-31T17:15:31.545002+00:00"
+ "last_scan": "2026-12-31T17:30:42.142127+00:00",
+ "updated": "2026-12-31T17:30:42.142127+00:00"
 }
