@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1892",
   "OWASP/cve-lite-cli#1893",
   "OWASP/cve-lite-cli#1894",
   "OWASP/cve-lite-cli#1895",
@@ -2316,6 +2315,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#758",
   "jenkinsci/resources-ai-chatbot-plugin#759",
   "jenkinsci/resources-ai-chatbot-plugin#761",
+  "jenkinsci/resources-ai-chatbot-plugin#763",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -6038,7 +6038,8 @@
   "OWASP/cve-lite-cli#2682": "bug,needs triage",
   "OWASP/cve-lite-cli#2688": "bug,needs triage",
   "OWASP/cve-lite-cli#2687": "bug,needs triage",
-  "OWASP/cornucopia#4094": "cornucopia.owasp.org"
+  "OWASP/cornucopia#4094": "cornucopia.owasp.org",
+  "OWASP/cornucopia#4095": ""
  },
  "free": [],
  "claimable_seen": [
@@ -6053,6 +6054,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T14:30:34.405584+00:00",
- "updated": "2026-12-31T14:30:34.405584+00:00"
+ "last_scan": "2026-12-31T14:45:25.795208+00:00",
+ "updated": "2026-12-31T14:45:25.795208+00:00"
 }
