@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/Nest#5959",
-  "OWASP/Nest#5961",
   "OWASP/Nest#5964",
   "OWASP/Nest#5967",
   "OWASP/Nest#5969",
@@ -2346,6 +2344,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#749",
   "jenkinsci/resources-ai-chatbot-plugin#751",
   "jenkinsci/resources-ai-chatbot-plugin#752",
+  "jenkinsci/resources-ai-chatbot-plugin#753",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3200,6 +3199,7 @@
   "openfoodfacts/openfoodfacts-python#644",
   "openfoodfacts/openfoodfacts-python#646",
   "openfoodfacts/openfoodfacts-python#649",
+  "openfoodfacts/openfoodfacts-python#651",
   "openfoodfacts/openfoodfacts-query#438",
   "openfoodfacts/openfoodfacts-server#15595",
   "openfoodfacts/openfoodfacts-server#15624",
@@ -6018,10 +6018,7 @@
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1321",
-  "RocketChat/Rocket.Chat#45057",
-  "jenkinsci/harbor-plugin#108",
-  "jenkinsci/harbor-plugin#109",
-  "jenkinsci/harbor-plugin#110"
+  "jenkinsci/resources-ai-chatbot-plugin#753"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6035,6 +6032,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T09:15:30.389107+00:00",
- "updated": "2026-12-31T09:15:30.389107+00:00"
+ "last_scan": "2026-12-31T09:30:41.010738+00:00",
+ "updated": "2026-12-31T09:30:41.010738+00:00"
 }
