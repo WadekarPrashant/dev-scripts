@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/cve-lite-cli#1908",
-  "OWASP/cve-lite-cli#1909",
   "OWASP/cve-lite-cli#1910",
   "OWASP/cve-lite-cli#1916",
   "OWASP/cve-lite-cli#1917",
@@ -2849,6 +2847,7 @@
   "meshery/meshery#27682",
   "meshery/meshery#27697",
   "meshery/meshery#27766",
+  "meshery/meshery#27904",
   "meshery/meshery-operator#1052",
   "meshery/meshery.io#3317",
   "meshery/meshery.io#3321",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12218",
   "sugarlabs/musicblocks#12220",
   "sugarlabs/musicblocks#12226",
+  "sugarlabs/musicblocks#12228",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6041,9 +6041,13 @@
   "OWASP/cornucopia#4094": "cornucopia.owasp.org",
   "OWASP/cornucopia#4095": "",
   "OWASP/AISVS#1314": "",
-  "OWASP/DecodeBox#352": ""
+  "OWASP/DecodeBox#352": "",
+  "OWASP/legacy2mcp#677": ""
  },
- "free": [],
+ "free": [
+  "meshery/meshery#27904",
+  "sugarlabs/musicblocks#12228"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6056,6 +6060,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T16:00:47.455987+00:00",
- "updated": "2026-12-31T16:00:47.455987+00:00"
+ "last_scan": "2026-12-31T16:15:27.646898+00:00",
+ "updated": "2026-12-31T16:15:27.646898+00:00"
 }
