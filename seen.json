@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/Nettacker#1960",
-  "OWASP/Nettacker#1965",
   "OWASP/OWASP-Agentic-AI-Goat#21",
   "OWASP/OWASP-Agentic-AI-Goat#22",
   "OWASP/OWASP-Agentic-AI-Goat#23",
@@ -2334,6 +2332,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#753",
   "jenkinsci/resources-ai-chatbot-plugin#756",
   "jenkinsci/resources-ai-chatbot-plugin#758",
+  "jenkinsci/resources-ai-chatbot-plugin#759",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -2671,6 +2670,7 @@
   "learningequality/kolibri#16514",
   "learningequality/kolibri#16515",
   "learningequality/kolibri#16516",
+  "learningequality/kolibri#16518",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -6023,8 +6023,7 @@
   "OWASP/cornucopia#4093": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1323",
-  "RocketChat/EmbeddedChat#1641"
+  "ML4SCI/DeepLense-AI-Scientist#1323"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6038,6 +6037,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T11:00:54.204034+00:00",
- "updated": "2026-12-31T11:00:54.204034+00:00"
+ "last_scan": "2026-12-31T11:15:30.743646+00:00",
+ "updated": "2026-12-31T11:15:30.743646+00:00"
 }
