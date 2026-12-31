@@ -6003,7 +6003,8 @@
   "OWASP/cornucopia#4083": "",
   "OWASP/Nest#6499": "",
   "OWASP/AISVS#1313": "",
-  "OWASP/cornucopia#4084": ""
+  "OWASP/cornucopia#4084": "",
+  "OWASP/legacy2mcp#654": ""
  },
  "free": [],
  "claimable_seen": [
@@ -6018,6 +6019,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T05:45:29.477132+00:00",
- "updated": "2026-12-31T05:45:29.477132+00:00"
+ "last_scan": "2026-12-31T06:00:52.600465+00:00",
+ "updated": "2026-12-31T06:00:52.600465+00:00"
 }
