@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#203",
   "OWASP/legacy2mcp#49",
   "OWASP/legacy2mcp#61",
   "OWASP/legacy2mcp#62",
@@ -1293,6 +1292,7 @@
   "RocketChat/EmbeddedChat#1643",
   "RocketChat/EmbeddedChat#1647",
   "RocketChat/EmbeddedChat#1648",
+  "RocketChat/EmbeddedChat#1651",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -6086,7 +6086,15 @@
   "OWASP/Top-10-for-Personal-Agents#22": "",
   "OWASP/Nest#6518": "bug",
   "OWASP/AISVS#1316": "",
-  "OWASP/cornucopia#4108": ""
+  "OWASP/cornucopia#4108": "",
+  "OWASP/DecodeBox#364": "",
+  "OWASP/DecodeBox#363": "",
+  "OWASP/DecodeBox#362": "",
+  "OWASP/DecodeBox#361": "",
+  "OWASP/DecodeBox#360": "",
+  "OWASP/DecodeBox#359": "",
+  "OWASP/DecodeBox#358": "",
+  "OWASP/DecodeBox#357": ""
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1361"
@@ -6103,6 +6111,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T06:15:25.679799+00:00",
- "updated": "2027-01-01T06:15:25.679799+00:00"
+ "last_scan": "2027-01-01T06:30:38.838465+00:00",
+ "updated": "2027-01-01T06:30:38.838465+00:00"
 }
