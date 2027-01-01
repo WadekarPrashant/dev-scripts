@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/www-project-ai-security-and-privacy-guide#319",
-  "OWASP/www-project-ai-security-and-privacy-guide#322",
-  "OWASP/www-project-api-security-testing-framework#204",
   "OWASP/www-project-api-security-testing-framework#206",
   "OWASP/www-project-api-security-testing-framework#208",
   "OWASP/www-project-api-security-testing-framework#211",
@@ -1750,12 +1747,14 @@
   "eunomia-bpf/leancc#336",
   "eunomia-bpf/leancc#337",
   "eunomia-bpf/leancc#346",
+  "eunomia-bpf/leancc#357",
   "eunomia-bpf/leancc#363",
   "eunomia-bpf/leancc#377",
   "eunomia-bpf/leancc#379",
   "eunomia-bpf/leancc#387",
   "eunomia-bpf/leancc#394",
   "eunomia-bpf/leancc#398",
+  "eunomia-bpf/leancc#421",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -2360,6 +2359,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#279",
   "jenkinsci/user-guide-ai-chatbot-plugin#280",
   "jenkinsci/user-guide-ai-chatbot-plugin#282",
+  "jenkinsci/user-guide-ai-chatbot-plugin#283",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
@@ -6108,9 +6108,18 @@
   "OWASP/ASVS#3229": "1) Discussion ongoing,3) awaiting proposal,V1 (prev V5)",
   "OWASP/CheatSheetSeries#3449": "",
   "OWASP/wstg#1966": "",
-  "OWASP/cve-lite-cli#2712": "bug,needs triage"
+  "OWASP/cve-lite-cli#2712": "bug,needs triage,parser",
+  "OWASP/CheatSheetSeries#3453": "",
+  "OWASP/CheatSheetSeries#3452": "",
+  "OWASP/CheatSheetSeries#3451": "",
+  "OWASP/CheatSheetSeries#3450": ""
  },
- "free": [],
+ "free": [
+  "AOSSIE-Org/OpenVerifiableLLM#625",
+  "AOSSIE-Org/Rein#795",
+  "eunomia-bpf/leancc#357",
+  "jenkinsci/user-guide-ai-chatbot-plugin#283"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6123,6 +6132,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T11:00:55.062563+00:00",
- "updated": "2027-01-01T11:00:55.062563+00:00"
+ "last_scan": "2027-01-01T11:15:24.727386+00:00",
+ "updated": "2027-01-01T11:15:24.727386+00:00"
 }
