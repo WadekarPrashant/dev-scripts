@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2508",
   "OneBusAway/maglev#2509",
   "OneBusAway/maglev#2511",
   "OneBusAway/maglev#2512",
@@ -2325,6 +2324,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#282",
   "jenkinsci/user-guide-ai-chatbot-plugin#283",
   "jenkinsci/workflow-basic-steps-plugin#571",
+  "jenkinsci/workflow-cps-plugin#1893",
   "jenkinsci/workflow-durable-task-step-plugin#637",
   "jenkinsci/workflow-job-plugin#822",
   "jenkinsci/workflow-job-plugin#830",
@@ -6159,12 +6159,12 @@
   "OWASP/Nest#2325": "enhancement,gsoc2027:pre",
   "OWASP/legacy2mcp#729": "",
   "OWASP/Nest#6528": "bug",
-  "OWASP/Nest#3934": "bug"
+  "OWASP/Nest#3934": "bug",
+  "OWASP/DockSec#763": "bug,cli,core,reports,triaged",
+  "OWASP/DecodeBox#389": ""
  },
  "free": [
-  "OneBusAway/vehicle-positions#1686",
-  "jenkinsci/coverage-plugin#960",
-  "jenkinsci/git-forensics-plugin#1385"
+  "jenkinsci/workflow-cps-plugin#1893"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6178,6 +6178,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T23:30:34.087670+00:00",
- "updated": "2027-01-01T23:30:34.087670+00:00"
+ "last_scan": "2027-01-01T23:45:26.173970+00:00",
+ "updated": "2027-01-01T23:45:26.173970+00:00"
 }
