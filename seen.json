@@ -6097,11 +6097,10 @@
   "OWASP/DecodeBox#357": "",
   "OWASP/DockSec#722": "bug,core,triaged",
   "OWASP/DockSec#723": "bug,core,triaged",
-  "OWASP/Top-10-for-Personal-Agents#23": ""
+  "OWASP/Top-10-for-Personal-Agents#23": "",
+  "OWASP/cve-lite-cli#2707": "bug,needs triage,parser"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1367"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6114,6 +6113,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T08:45:25.612879+00:00",
- "updated": "2027-01-01T08:45:25.612879+00:00"
+ "last_scan": "2027-01-01T09:00:59.707235+00:00",
+ "updated": "2027-01-01T09:00:59.707235+00:00"
 }
