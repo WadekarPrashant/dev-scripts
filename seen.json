@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#62",
-  "OWASP/legacy2mcp#63",
   "OWASP/legacy2mcp#64",
   "OWASP/legacy2mcp#65",
   "OWASP/legacy2mcp#66",
@@ -1291,6 +1289,8 @@
   "RocketChat/EmbeddedChat#1647",
   "RocketChat/EmbeddedChat#1648",
   "RocketChat/EmbeddedChat#1651",
+  "RocketChat/EmbeddedChat#1655",
+  "RocketChat/EmbeddedChat#1657",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -6097,9 +6097,7 @@
   "OWASP/DecodeBox#357": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1361",
-  "openfoodfacts/robotoff#2045",
-  "sugarlabs/musicblocks#12271"
+  "RocketChat/EmbeddedChat#1655"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6113,6 +6111,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T06:45:26.672195+00:00",
- "updated": "2027-01-01T06:45:26.672195+00:00"
+ "last_scan": "2027-01-01T07:00:43.949072+00:00",
+ "updated": "2027-01-01T07:00:43.949072+00:00"
 }
