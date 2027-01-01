@@ -1,7 +1,10 @@
 # GSoC watcher
 
-Last run: 2027-01-01 14:45 UTC  
+Last run: 2027-01-01 15:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T13:30:33Z: **137** new, **7** passed the noise/interest filter, **0** genuinely free.
+Scanned issues opened since 2027-01-01T13:45:34Z: **141** new, **9** passed the noise/interest filter, **1** genuinely free.
 
+## Free to claim
+
+- [ML4SCI/DeepLense#350](https://github.com/ML4SCI/DeepLense/issues/350) [Neural Operators] Potential evaluation metric inconsistency due to unequal batch weighting in relative-L2 calculations

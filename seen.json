@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#221",
-  "OneBusAway/go-gtfs#222",
-  "OneBusAway/go-gtfs#223",
   "OneBusAway/go-gtfs#224",
   "OneBusAway/go-gtfs#225",
   "OneBusAway/go-gtfs#233",
@@ -1745,6 +1742,9 @@
   "eunomia-bpf/leancc#655",
   "eunomia-bpf/leancc#680",
   "eunomia-bpf/leancc#682",
+  "eunomia-bpf/leancc#687",
+  "eunomia-bpf/leancc#700",
+  "eunomia-bpf/leancc#710",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6124,9 +6124,12 @@
   "OWASP/DockSec#743": "bug,cli,core,triaged",
   "OWASP/ASVS#3449": "V4 (prev V13),WG wanted",
   "OWASP/SecurityShepherd#1301": "Distribution,Enhancement,Platform",
-  "OWASP/Nest#6522": "bug"
+  "OWASP/Nest#6522": "bug",
+  "OWASP/Nest#6523": "bug"
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense#350"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6139,6 +6142,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T14:45:34.048022+00:00",
- "updated": "2027-01-01T14:45:34.048022+00:00"
+ "last_scan": "2027-01-01T15:00:46.968864+00:00",
+ "updated": "2027-01-01T15:00:46.968864+00:00"
 }
