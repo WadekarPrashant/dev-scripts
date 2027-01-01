@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#202",
-  "OneBusAway/go-gtfs#203",
-  "OneBusAway/go-gtfs#212",
-  "OneBusAway/go-gtfs#213",
-  "OneBusAway/go-gtfs#214",
   "OneBusAway/go-gtfs#215",
   "OneBusAway/go-gtfs#220",
   "OneBusAway/go-gtfs#221",
@@ -1743,9 +1738,13 @@
   "eunomia-bpf/leancc#570",
   "eunomia-bpf/leancc#575",
   "eunomia-bpf/leancc#577",
+  "eunomia-bpf/leancc#604",
   "eunomia-bpf/leancc#608",
   "eunomia-bpf/leancc#613",
   "eunomia-bpf/leancc#618",
+  "eunomia-bpf/leancc#639",
+  "eunomia-bpf/leancc#653",
+  "eunomia-bpf/leancc#655",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -1917,6 +1916,7 @@
   "jenkinsci/config-file-provider-plugin#615",
   "jenkinsci/configuration-as-code-plugin#3004",
   "jenkinsci/configuration-as-code-plugin#3008",
+  "jenkinsci/configuration-as-code-plugin#3012",
   "jenkinsci/coverage-model#393",
   "jenkinsci/coverage-model#400",
   "jenkinsci/coverage-model#401",
@@ -6127,7 +6127,7 @@
   "OWASP/Nest#6522": "bug"
  },
  "free": [
-  "apache/storm#9446"
+  "jenkinsci/configuration-as-code-plugin#3012"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6141,6 +6141,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T14:15:25.726820+00:00",
- "updated": "2027-01-01T14:15:25.726820+00:00"
+ "last_scan": "2027-01-01T14:30:33.486306+00:00",
+ "updated": "2027-01-01T14:30:33.486306+00:00"
 }
