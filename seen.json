@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#201",
   "OneBusAway/go-gtfs#202",
   "OneBusAway/go-gtfs#203",
   "OneBusAway/go-gtfs#212",
@@ -1629,6 +1628,7 @@
   "apache/shenyu#9005",
   "apache/shenyu#9006",
   "apache/shenyu-dashboard#891",
+  "apache/storm#9446",
   "apache/stormcrawler#2353",
   "apache/superset#47682",
   "apache/superset#47683",
@@ -6127,10 +6127,7 @@
   "OWASP/Nest#6522": "bug"
  },
  "free": [
-  "OneBusAway/vehicle-positions#1658",
-  "OneBusAway/vehicle-positions#1659",
-  "OneBusAway/vehicle-positions#1660",
-  "OneBusAway/vehicle-positions#1661"
+  "apache/storm#9446"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6144,6 +6141,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T14:01:02.411563+00:00",
- "updated": "2027-01-01T14:01:02.411563+00:00"
+ "last_scan": "2027-01-01T14:15:25.726820+00:00",
+ "updated": "2027-01-01T14:15:25.726820+00:00"
 }
