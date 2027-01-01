@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#235",
   "OneBusAway/go-gtfs#238",
   "OneBusAway/go-gtfs#240",
   "OneBusAway/go-gtfs#242",
@@ -249,6 +248,7 @@
   "OneBusAway/maglev#2719",
   "OneBusAway/maglev#2720",
   "OneBusAway/maglev#2722",
+  "OneBusAway/maglev#2727",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -6125,10 +6125,12 @@
   "OWASP/ASVS#3449": "V4 (prev V13),WG wanted",
   "OWASP/SecurityShepherd#1301": "Distribution,Enhancement,Platform",
   "OWASP/Nest#6522": "bug",
-  "OWASP/Nest#6523": "bug"
+  "OWASP/Nest#6523": "bug",
+  "OWASP/Nettacker#2113": ""
  },
  "free": [
-  "ML4SCI/DeepLense#350"
+  "ML4SCI/DeepLense#350",
+  "OneBusAway/maglev#2727"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6142,6 +6144,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T15:15:24.628503+00:00",
- "updated": "2027-01-01T15:15:24.628503+00:00"
+ "last_scan": "2027-01-01T15:30:36.353489+00:00",
+ "updated": "2027-01-01T15:30:36.353489+00:00"
 }
