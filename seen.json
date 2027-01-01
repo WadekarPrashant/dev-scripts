@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/www-project-hactu8#68",
   "OWASP/www-project-hactu8#69",
   "OWASP/www-project-hactu8#70",
   "OWASP/www-project-hactu8#71",
@@ -2612,6 +2611,7 @@
   "learningequality/kolibri#16518",
   "learningequality/kolibri#16519",
   "learningequality/kolibri#16521",
+  "learningequality/kolibri#16543",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -6076,7 +6076,7 @@
   "OWASP/CheatSheetSeries#3444": "",
   "OWASP/Nettacker#2112": "",
   "OWASP/DecodeBox#356": "enhancement",
-  "OWASP/cve-lite-cli#2706": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2706": "bug,in-house,parser",
   "OWASP/Nest#6517": "bug",
   "OWASP/CheatSheetSeries#3445": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/owasp-ctf-in-a-box#1021": "area:web,bug,hardening,size:S,test",
@@ -6120,12 +6120,7 @@
  },
  "free": [
   "AOSSIE-Org/OpenVerifiableLLM#625",
-  "AOSSIE-Org/Rein#795",
-  "eunomia-bpf/leancc#411",
-  "eunomia-bpf/leancc#424",
-  "eunomia-bpf/leancc#445",
-  "eunomia-bpf/leancc#446",
-  "eunomia-bpf/leancc#449"
+  "AOSSIE-Org/Rein#795"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6139,6 +6134,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T11:30:36.472314+00:00",
- "updated": "2027-01-01T11:30:36.472314+00:00"
+ "last_scan": "2027-01-01T11:45:24.396042+00:00",
+ "updated": "2027-01-01T11:45:24.396042+00:00"
 }
