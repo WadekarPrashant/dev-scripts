@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#427",
-  "OneBusAway/go-gtfs#429",
-  "OneBusAway/go-gtfs#431",
   "OneBusAway/go-gtfs#433",
   "OneBusAway/go-gtfs#435",
   "OneBusAway/go-gtfs#437",
@@ -1712,6 +1709,8 @@
   "eunomia-bpf/leancc#909",
   "eunomia-bpf/leancc#912",
   "eunomia-bpf/leancc#925",
+  "eunomia-bpf/leancc#927",
+  "eunomia-bpf/leancc#936",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -3855,6 +3854,7 @@
   "sugarlabs/musicblocks#12324",
   "sugarlabs/musicblocks#12327",
   "sugarlabs/musicblocks#12328",
+  "sugarlabs/musicblocks#12330",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6146,7 +6146,9 @@
   "OWASP/cve-lite-cli#2724": "bug,good first issue",
   "OWASP/Nest#6525": "bug",
   "OWASP/cornucopia#4123": "github_actions,help wanted",
-  "OWASP/cornucopia#4122": ""
+  "OWASP/cornucopia#4122": "",
+  "OWASP/DockSec#760": "bug,core,triaged",
+  "OWASP/Nettacker#1943": ""
  },
  "free": [],
  "claimable_seen": [
@@ -6161,6 +6163,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T19:45:25.505380+00:00",
- "updated": "2027-01-01T19:45:25.505380+00:00"
+ "last_scan": "2027-01-01T20:00:41.604364+00:00",
+ "updated": "2027-01-01T20:00:41.604364+00:00"
 }
