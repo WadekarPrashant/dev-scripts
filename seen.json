@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#329",
-  "OneBusAway/go-gtfs#331",
-  "OneBusAway/go-gtfs#334",
-  "OneBusAway/go-gtfs#336",
-  "OneBusAway/go-gtfs#338",
   "OneBusAway/go-gtfs#340",
   "OneBusAway/go-gtfs#342",
   "OneBusAway/go-gtfs#344",
@@ -443,6 +438,7 @@
   "OneBusAway/onebusaway-ios#3164",
   "OneBusAway/onebusaway-ios#3168",
   "OneBusAway/onebusaway-ios#3176",
+  "OneBusAway/onebusaway-ios#3177",
   "OneBusAway/otpkit#191",
   "OneBusAway/otpkit#193",
   "OneBusAway/otpkit#202",
@@ -2245,6 +2241,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#778",
   "jenkinsci/resources-ai-chatbot-plugin#779",
   "jenkinsci/resources-ai-chatbot-plugin#781",
+  "jenkinsci/resources-ai-chatbot-plugin#782",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3855,6 +3852,9 @@
   "sugarlabs/musicblocks#12301",
   "sugarlabs/musicblocks#12307",
   "sugarlabs/musicblocks#12309",
+  "sugarlabs/musicblocks#12312",
+  "sugarlabs/musicblocks#12313",
+  "sugarlabs/musicblocks#12314",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6138,9 +6138,14 @@
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#118": "",
   "OWASP/DecodeBox#378": "",
   "OWASP/DecodeBox#377": "bug",
-  "OWASP/DecodeBox#376": "bug"
+  "OWASP/DecodeBox#376": "bug",
+  "OWASP/DecodeBox#380": ""
  },
- "free": [],
+ "free": [
+  "jenkinsci/resources-ai-chatbot-plugin#782",
+  "sugarlabs/musicblocks#12313",
+  "sugarlabs/musicblocks#12314"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6153,6 +6158,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T17:45:24.949547+00:00",
- "updated": "2027-01-01T17:45:24.949547+00:00"
+ "last_scan": "2027-01-01T18:00:45.287868+00:00",
+ "updated": "2027-01-01T18:00:45.287868+00:00"
 }
