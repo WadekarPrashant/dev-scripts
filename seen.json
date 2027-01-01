@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#80",
   "OWASP/legacy2mcp#81",
   "OWASP/legacy2mcp#82",
   "OWASP/legacy2mcp#83",
@@ -3360,6 +3359,7 @@
   "openfoodfacts/taxonomy-editor#820",
   "openfoodfacts/taxonomy-editor#822",
   "openfoodfacts/taxonomy-editor#825",
+  "openfoodfacts/taxonomy-editor#827",
   "openstreetmap/iD#13369",
   "oppia/design-team#229",
   "oppia/oppia#28308",
@@ -6099,7 +6099,9 @@
   "OWASP/DockSec#723": "bug,core,triaged",
   "OWASP/Top-10-for-Personal-Agents#23": ""
  },
- "free": [],
+ "free": [
+  "ML4SCI/DeepLense-AI-Scientist#1367"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6112,6 +6114,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T08:30:40.630843+00:00",
- "updated": "2027-01-01T08:30:40.630843+00:00"
+ "last_scan": "2027-01-01T08:45:25.612879+00:00",
+ "updated": "2027-01-01T08:45:25.612879+00:00"
 }
