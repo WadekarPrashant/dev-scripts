@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#135",
   "OWASP/legacy2mcp#136",
   "OWASP/legacy2mcp#137",
   "OWASP/legacy2mcp#138",
@@ -2101,6 +2100,7 @@
   "jenkinsci/jenkins-lint#239",
   "jenkinsci/jenkins-lint#240",
   "jenkinsci/jenkins-lint#241",
+  "jenkinsci/jenkins-lint#255",
   "jenkinsci/jira-plugin#1258",
   "jenkinsci/jira-plugin#1259",
   "jenkinsci/jmh-report-plugin#18",
@@ -6072,7 +6072,9 @@
   "OWASP/SecurityShepherd#1284": "Distribution,Enhancement",
   "OWASP/SecurityShepherd#1283": "Distribution,Platform"
  },
- "free": [],
+ "free": [
+  "jenkinsci/jenkins-lint#255"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6085,6 +6087,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2026-12-31T23:45:27.803027+00:00",
- "updated": "2026-12-31T23:45:27.803027+00:00"
+ "last_scan": "2027-01-01T00:00:46.529665+00:00",
+ "updated": "2027-01-01T00:00:46.529665+00:00"
 }
