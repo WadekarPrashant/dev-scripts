@@ -1,12 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#365",
-  "OneBusAway/go-gtfs#367",
-  "OneBusAway/go-gtfs#369",
-  "OneBusAway/go-gtfs#371",
-  "OneBusAway/go-gtfs#373",
-  "OneBusAway/go-gtfs#375",
-  "OneBusAway/go-gtfs#377",
   "OneBusAway/go-gtfs#379",
   "OneBusAway/go-gtfs#381",
   "OneBusAway/go-gtfs#383",
@@ -191,6 +184,8 @@
   "OneBusAway/maglev#2729",
   "OneBusAway/maglev#2731",
   "OneBusAway/maglev#2733",
+  "OneBusAway/maglev#2734",
+  "OneBusAway/maglev#2735",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -487,6 +482,7 @@
   "OneBusAway/otpkit#313",
   "OneBusAway/otpkit#315",
   "OneBusAway/otpkit#319",
+  "OneBusAway/otpkit#329",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -1721,6 +1717,10 @@
   "eunomia-bpf/leancc#872",
   "eunomia-bpf/leancc#876",
   "eunomia-bpf/leancc#879",
+  "eunomia-bpf/leancc#880",
+  "eunomia-bpf/leancc#887",
+  "eunomia-bpf/leancc#890",
+  "eunomia-bpf/leancc#901",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6140,12 +6140,11 @@
   "OWASP/DecodeBox#377": "bug",
   "OWASP/DecodeBox#376": "bug",
   "OWASP/DecodeBox#380": "",
-  "OWASP/cve-lite-cli#2723": "bug,needs triage"
+  "OWASP/cve-lite-cli#2723": "bug,needs triage",
+  "OWASP/DecodeBox#382": ""
  },
  "free": [
-  "meshery/meshery.io#3675",
-  "ohcnetwork/docs#198",
-  "sugarlabs/musicblocks#12318"
+  "eunomia-bpf/leancc#901"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6159,6 +6158,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T18:30:39.233357+00:00",
- "updated": "2027-01-01T18:30:39.233357+00:00"
+ "last_scan": "2027-01-01T18:45:25.609061+00:00",
+ "updated": "2027-01-01T18:45:25.609061+00:00"
 }
