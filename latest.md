@@ -1,11 +1,13 @@
 # GSoC watcher
 
-Last run: 2027-01-01 13:45 UTC  
+Last run: 2027-01-01 14:01 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T12:30:37Z: **114** new, **8** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2027-01-01T12:45:26Z: **122** new, **20** passed the noise/interest filter, **4** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/DeepLense-AI-Scientist#1378](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1378) Torch training can silently drop an entire class when the final batch has one sample
-- [OneBusAway/vehicle-positions#1652](https://github.com/OneBusAway/vehicle-positions/issues/1652) Admin audit log: show filter errors with the page's field labels
+- [OneBusAway/vehicle-positions#1658](https://github.com/OneBusAway/vehicle-positions/issues/1658) Alerts page reload drops a test post's result and its audit row
+- [OneBusAway/vehicle-positions#1659](https://github.com/OneBusAway/vehicle-positions/issues/1659) Retry soon after a restart can leave an alert open in the chat or post it twice
+- [OneBusAway/vehicle-positions#1660](https://github.com/OneBusAway/vehicle-positions/issues/1660) An alert post cut off by a server stop can wait 30 minutes
+- [OneBusAway/vehicle-positions#1661](https://github.com/OneBusAway/vehicle-positions/issues/1661) A schedule copy that fails to save is not tried again
