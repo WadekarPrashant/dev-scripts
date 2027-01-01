@@ -6075,11 +6075,11 @@
   "OWASP/cve-lite-cli#2705": "bug,ci,needs triage",
   "OWASP/CheatSheetSeries#3444": "",
   "OWASP/Nettacker#2112": "",
-  "OWASP/DecodeBox#356": "enhancement"
+  "OWASP/DecodeBox#356": "enhancement",
+  "OWASP/cve-lite-cli#2706": "bug,needs triage,parser"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1358",
-  "jenkinsci/jira-ext-plugin#107"
+  "ML4SCI/DeepLense-AI-Scientist#1358"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6093,6 +6093,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T04:30:39.877229+00:00",
- "updated": "2027-01-01T04:30:39.877229+00:00"
+ "last_scan": "2027-01-01T04:45:26.305484+00:00",
+ "updated": "2027-01-01T04:45:26.305484+00:00"
 }
