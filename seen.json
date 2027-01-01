@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#64",
-  "OWASP/legacy2mcp#65",
-  "OWASP/legacy2mcp#66",
   "OWASP/legacy2mcp#67",
   "OWASP/legacy2mcp#68",
   "OWASP/legacy2mcp#69",
@@ -367,6 +364,7 @@
   "OneBusAway/maglev#2701",
   "OneBusAway/maglev#2702",
   "OneBusAway/maglev#2708",
+  "OneBusAway/maglev#2710",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2945,6 +2943,7 @@
   "ohcnetwork/care#3993",
   "ohcnetwork/care#3999",
   "ohcnetwork/care#4004",
+  "ohcnetwork/care#4007",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12267",
   "sugarlabs/musicblocks#12268",
   "sugarlabs/musicblocks#12271",
+  "sugarlabs/musicblocks#12273",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6096,9 +6096,7 @@
   "OWASP/DecodeBox#358": "",
   "OWASP/DecodeBox#357": ""
  },
- "free": [
-  "RocketChat/EmbeddedChat#1655"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6111,6 +6109,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T07:00:43.949072+00:00",
- "updated": "2027-01-01T07:00:43.949072+00:00"
+ "last_scan": "2027-01-01T07:15:23.318560+00:00",
+ "updated": "2027-01-01T07:15:23.318560+00:00"
 }
