@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#93",
-  "OWASP/legacy2mcp#94",
   "OWASP/legacy2mcp#95",
   "OWASP/legacy2mcp#96",
   "OWASP/legacy2mcp#97",
@@ -343,6 +341,7 @@
   "OneBusAway/maglev#2715",
   "OneBusAway/maglev#2716",
   "OneBusAway/maglev#2717",
+  "OneBusAway/maglev#2719",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2171,6 +2170,7 @@
   "jenkinsci/pipeline-graph-view-plugin#1632",
   "jenkinsci/pipeline-utility-steps-plugin#514",
   "jenkinsci/pollscm-plugin#98",
+  "jenkinsci/priority-sorter-plugin#693",
   "jenkinsci/proxmox-cloud-plugin#63",
   "jenkinsci/proxmox-cloud-plugin#64",
   "jenkinsci/proxmox-cloud-plugin#65",
@@ -6103,16 +6103,7 @@
   "OWASP/CheatSheetSeries#3447": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1368",
-  "OneBusAway/vehicle-positions#1648",
-  "eunomia-bpf/leancc#284",
-  "eunomia-bpf/leancc#285",
-  "eunomia-bpf/leancc#286",
-  "eunomia-bpf/leancc#287",
-  "eunomia-bpf/leancc#288",
-  "eunomia-bpf/leancc#290",
-  "eunomia-bpf/leancc#291",
-  "eunomia-bpf/leancc#292"
+  "ML4SCI/DeepLense-AI-Scientist#1368"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6126,6 +6117,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T09:15:24.977736+00:00",
- "updated": "2027-01-01T09:15:24.977736+00:00"
+ "last_scan": "2027-01-01T09:30:57.594124+00:00",
+ "updated": "2027-01-01T09:30:57.594124+00:00"
 }
