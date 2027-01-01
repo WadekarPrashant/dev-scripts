@@ -6137,7 +6137,7 @@
   "OWASP/SecurityShepherd#1307": "Distribution,Enhancement",
   "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#118": "",
   "OWASP/DecodeBox#378": "",
-  "OWASP/DecodeBox#377": "bug",
+  "OWASP/DecodeBox#377": "bug,good first issue",
   "OWASP/DecodeBox#376": "bug",
   "OWASP/DecodeBox#380": "",
   "OWASP/cve-lite-cli#2723": "bug,needs triage",
@@ -6154,12 +6154,13 @@
   "OWASP/www-project-agent-memory-guard#252": "bug",
   "OWASP/cve-lite-cli#2729": "bug,needs triage",
   "OWASP/cornucopia#4124": "",
-  "OWASP/DecodeBox#385": ""
+  "OWASP/DecodeBox#385": "",
+  "OWASP/Nest#3556": "bug,enhancement,gsoc2027:pre,question",
+  "OWASP/Nest#2325": "enhancement,gsoc2027:pre"
  },
  "free": [
   "AOSSIE-Org/SkillBot#161",
-  "ML4SCI/DeepLense-AI-Scientist#1402",
-  "learningequality/kolibri-design-system#1477"
+  "ML4SCI/DeepLense-AI-Scientist#1402"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6173,6 +6174,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T21:30:33.291165+00:00",
- "updated": "2027-01-01T21:30:33.291165+00:00"
+ "last_scan": "2027-01-01T21:45:45.531476+00:00",
+ "updated": "2027-01-01T21:45:45.531476+00:00"
 }
