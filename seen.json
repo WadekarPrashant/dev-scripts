@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#69",
-  "OWASP/legacy2mcp#70",
-  "OWASP/legacy2mcp#71",
   "OWASP/legacy2mcp#72",
   "OWASP/legacy2mcp#73",
   "OWASP/legacy2mcp#74",
@@ -363,6 +360,7 @@
   "OneBusAway/maglev#2702",
   "OneBusAway/maglev#2708",
   "OneBusAway/maglev#2710",
+  "OneBusAway/maglev#2714",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1915,6 +1913,8 @@
   "jenkinsci/azure-keyvault-plugin#400",
   "jenkinsci/azure-vm-agents-plugin#867",
   "jenkinsci/batch-control-plugin#248",
+  "jenkinsci/batch-control-plugin#251",
+  "jenkinsci/batch-control-plugin#252",
   "jenkinsci/bom#8075",
   "jenkinsci/bom#8170",
   "jenkinsci/build-timeout-plugin#313",
@@ -6096,7 +6096,11 @@
   "OWASP/DecodeBox#358": "",
   "OWASP/DecodeBox#357": ""
  },
- "free": [],
+ "free": [
+  "OneBusAway/maglev#2714",
+  "jenkinsci/batch-control-plugin#251",
+  "jenkinsci/batch-control-plugin#252"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6109,6 +6113,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T07:30:34.470987+00:00",
- "updated": "2027-01-01T07:30:34.470987+00:00"
+ "last_scan": "2027-01-01T07:45:25.161307+00:00",
+ "updated": "2027-01-01T07:45:25.161307+00:00"
 }
