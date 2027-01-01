@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#340",
-  "OneBusAway/go-gtfs#342",
-  "OneBusAway/go-gtfs#344",
-  "OneBusAway/go-gtfs#346",
-  "OneBusAway/go-gtfs#348",
   "OneBusAway/go-gtfs#350",
   "OneBusAway/go-gtfs#352",
   "OneBusAway/go-gtfs#354",
@@ -201,6 +196,8 @@
   "OneBusAway/maglev#2722",
   "OneBusAway/maglev#2727",
   "OneBusAway/maglev#2729",
+  "OneBusAway/maglev#2731",
+  "OneBusAway/maglev#2733",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1727,6 +1724,8 @@
   "eunomia-bpf/leancc#850",
   "eunomia-bpf/leancc#851",
   "eunomia-bpf/leancc#852",
+  "eunomia-bpf/leancc#872",
+  "eunomia-bpf/leancc#879",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -3855,6 +3854,7 @@
   "sugarlabs/musicblocks#12312",
   "sugarlabs/musicblocks#12313",
   "sugarlabs/musicblocks#12314",
+  "sugarlabs/musicblocks#12316",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6139,12 +6139,12 @@
   "OWASP/DecodeBox#378": "",
   "OWASP/DecodeBox#377": "bug",
   "OWASP/DecodeBox#376": "bug",
-  "OWASP/DecodeBox#380": ""
+  "OWASP/DecodeBox#380": "",
+  "OWASP/cve-lite-cli#2723": "bug,needs triage"
  },
  "free": [
-  "jenkinsci/resources-ai-chatbot-plugin#782",
-  "sugarlabs/musicblocks#12313",
-  "sugarlabs/musicblocks#12314"
+  "eunomia-bpf/leancc#872",
+  "eunomia-bpf/leancc#879"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6158,6 +6158,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T18:00:45.287868+00:00",
- "updated": "2027-01-01T18:00:45.287868+00:00"
+ "last_scan": "2027-01-01T18:15:24.659451+00:00",
+ "updated": "2027-01-01T18:15:24.659451+00:00"
 }
