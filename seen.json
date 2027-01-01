@@ -1,13 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#379",
-  "OneBusAway/go-gtfs#381",
-  "OneBusAway/go-gtfs#383",
-  "OneBusAway/go-gtfs#385",
-  "OneBusAway/go-gtfs#387",
-  "OneBusAway/go-gtfs#389",
-  "OneBusAway/go-gtfs#391",
-  "OneBusAway/go-gtfs#393",
   "OneBusAway/go-gtfs#395",
   "OneBusAway/go-gtfs#397",
   "OneBusAway/go-gtfs#399",
@@ -644,6 +636,7 @@
   "OneBusAway/sidecar#478",
   "OneBusAway/sidecar#480",
   "OneBusAway/sidecar#482",
+  "OneBusAway/sidecar#486",
   "OneBusAway/trip-updates#101",
   "OneBusAway/trip-updates#103",
   "OneBusAway/trip-updates#105",
@@ -924,6 +917,7 @@
   "OneBusAway/vehicle-positions#1660",
   "OneBusAway/vehicle-positions#1661",
   "OneBusAway/vehicle-positions#1677",
+  "OneBusAway/vehicle-positions#1681",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1720,7 +1714,11 @@
   "eunomia-bpf/leancc#880",
   "eunomia-bpf/leancc#887",
   "eunomia-bpf/leancc#890",
+  "eunomia-bpf/leancc#891",
+  "eunomia-bpf/leancc#898",
+  "eunomia-bpf/leancc#899",
   "eunomia-bpf/leancc#901",
+  "eunomia-bpf/leancc#907",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -2916,6 +2914,7 @@
   "ohcnetwork/care#4009",
   "ohcnetwork/care#4011",
   "ohcnetwork/care#4013",
+  "ohcnetwork/care#4016",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3855,6 +3854,7 @@
   "sugarlabs/musicblocks#12316",
   "sugarlabs/musicblocks#12318",
   "sugarlabs/musicblocks#12319",
+  "sugarlabs/musicblocks#12323",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6144,7 +6144,10 @@
   "OWASP/DecodeBox#382": ""
  },
  "free": [
-  "eunomia-bpf/leancc#901"
+  "OneBusAway/sidecar#486",
+  "OneBusAway/vehicle-positions#1681",
+  "eunomia-bpf/leancc#907",
+  "ohcnetwork/care#4016"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6158,6 +6161,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T18:45:25.609061+00:00",
- "updated": "2027-01-01T18:45:25.609061+00:00"
+ "last_scan": "2027-01-01T19:00:44.706703+00:00",
+ "updated": "2027-01-01T19:00:44.706703+00:00"
 }
