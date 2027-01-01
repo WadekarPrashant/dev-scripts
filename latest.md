@@ -1,11 +1,11 @@
 # GSoC watcher
 
-Last run: 2027-01-01 16:45 UTC  
+Last run: 2027-01-01 17:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T15:30:39Z: **151** new, **13** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2027-01-01T15:45:29Z: **144** new, **6** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [ML4SCI/DeepLense-AI-Scientist#1389](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/1389) bug(tools): validate_parameters reports a valid SNR for an undersampled Gaussian source with zero signal at every pixel center
-- [jenkinsci/resources-ai-chatbot-plugin#778](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/778) [Bug] Query parser treats “required and optional” as optional only
+- [eunomia-bpf/leancc#851](https://github.com/eunomia-bpf/leancc/issues/851) **[big]** Recover callee-saved registers at outer returns of loaded ELF64 stack graphs
+- [eunomia-bpf/leancc#852](https://github.com/eunomia-bpf/leancc/issues/852) **[big]** Consolidate 13 Posted*/Retry* modules in solver/Solver/EndToEnd into <=3 files (net deletion)

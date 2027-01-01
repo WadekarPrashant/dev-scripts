@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#303",
-  "OneBusAway/go-gtfs#304",
-  "OneBusAway/go-gtfs#306",
   "OneBusAway/go-gtfs#308",
   "OneBusAway/go-gtfs#310",
   "OneBusAway/go-gtfs#312",
@@ -1737,6 +1734,9 @@
   "eunomia-bpf/leancc#819",
   "eunomia-bpf/leancc#821",
   "eunomia-bpf/leancc#826",
+  "eunomia-bpf/leancc#829",
+  "eunomia-bpf/leancc#851",
+  "eunomia-bpf/leancc#852",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6129,11 +6129,12 @@
   "OWASP/Nettacker#2113": "",
   "OWASP/cornucopia#4119": "bug,copi.owasp.org,elixir",
   "OWASP/Nest#6524": "",
-  "OWASP/cornucopia#4118": ""
+  "OWASP/cornucopia#4118": "",
+  "OWASP/legacy2mcp#715": ""
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1389",
-  "jenkinsci/resources-ai-chatbot-plugin#778"
+  "eunomia-bpf/leancc#851",
+  "eunomia-bpf/leancc#852"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6147,6 +6148,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T16:45:29.382092+00:00",
- "updated": "2027-01-01T16:45:29.382092+00:00"
+ "last_scan": "2027-01-01T17:00:44.948413+00:00",
+ "updated": "2027-01-01T17:00:44.948413+00:00"
 }
