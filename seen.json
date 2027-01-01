@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#95",
-  "OWASP/legacy2mcp#96",
   "OWASP/legacy2mcp#97",
   "OWASP/legacy2mcp#98",
   "OWASP/legacy2mcp#99",
@@ -342,6 +340,7 @@
   "OneBusAway/maglev#2716",
   "OneBusAway/maglev#2717",
   "OneBusAway/maglev#2719",
+  "OneBusAway/maglev#2720",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12271",
   "sugarlabs/musicblocks#12273",
   "sugarlabs/musicblocks#12278",
+  "sugarlabs/musicblocks#12280",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6100,10 +6100,13 @@
   "OWASP/Top-10-for-Personal-Agents#23": "",
   "OWASP/cve-lite-cli#2707": "bug,needs triage,parser",
   "OWASP/CheatSheetSeries#3448": "",
-  "OWASP/CheatSheetSeries#3447": ""
+  "OWASP/CheatSheetSeries#3447": "",
+  "OWASP/cve-lite-cli#2709": "bug,needs triage,parser",
+  "OWASP/Nest#6520": "bug"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1368"
+  "ML4SCI/EXXA#50",
+  "OneBusAway/maglev#2720"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6117,6 +6120,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T09:30:57.594124+00:00",
- "updated": "2027-01-01T09:30:57.594124+00:00"
+ "last_scan": "2027-01-01T09:45:24.180601+00:00",
+ "updated": "2027-01-01T09:45:24.180601+00:00"
 }
