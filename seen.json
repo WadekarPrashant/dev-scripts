@@ -6073,9 +6073,7 @@
   "OWASP/SecurityShepherd#1283": "Distribution,Platform",
   "OWASP/AISVS#1315": ""
  },
- "free": [
-  "OneBusAway/onebusaway-ios#3164"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6088,6 +6086,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T02:30:48.709814+00:00",
- "updated": "2027-01-01T02:30:48.709814+00:00"
+ "last_scan": "2027-01-01T02:45:39.075144+00:00",
+ "updated": "2027-01-01T02:45:39.075144+00:00"
 }
