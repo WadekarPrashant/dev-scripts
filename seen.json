@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OWASP/legacy2mcp#136",
   "OWASP/legacy2mcp#137",
   "OWASP/legacy2mcp#138",
   "OWASP/legacy2mcp#139",
@@ -3450,6 +3449,7 @@
   "stdlib-js/stdlib#17828",
   "stdlib-js/stdlib#17883",
   "stdlib-js/stdlib#18091",
+  "stdlib-js/stdlib#18125",
   "stjude-rust-labs/sprocket#1474",
   "sugarlabs/Sugar-activity-on-Demand#32",
   "sugarlabs/Sugar-activity-on-Demand#35",
@@ -6085,6 +6085,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T00:08:12.385440+00:00",
- "updated": "2027-01-01T00:08:12.385440+00:00"
+ "last_scan": "2027-01-01T00:15:27.497491+00:00",
+ "updated": "2027-01-01T00:15:27.497491+00:00"
 }
