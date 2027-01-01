@@ -1,11 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#447",
-  "OneBusAway/go-gtfs#449",
-  "OneBusAway/go-gtfs#451",
-  "OneBusAway/go-gtfs#453",
-  "OneBusAway/go-gtfs#455",
-  "OneBusAway/go-gtfs#457",
   "OneBusAway/go-gtfs#459",
   "OneBusAway/go-gtfs#463",
   "OneBusAway/go-gtfs#466",
@@ -1711,6 +1705,12 @@
   "eunomia-bpf/leancc#951",
   "eunomia-bpf/leancc#953",
   "eunomia-bpf/leancc#955",
+  "eunomia-bpf/leancc#957",
+  "eunomia-bpf/leancc#964",
+  "eunomia-bpf/leancc#972",
+  "eunomia-bpf/leancc#974",
+  "eunomia-bpf/leancc#976",
+  "eunomia-bpf/leancc#977",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6149,9 +6149,13 @@
   "OWASP/cornucopia#4122": "",
   "OWASP/DockSec#760": "bug,core,triaged",
   "OWASP/Nettacker#1943": "",
-  "OWASP/OpenCRE#1076": "enhancement,not ready for development,untriaged"
+  "OWASP/OpenCRE#1076": "enhancement,not ready for development,untriaged",
+  "OWASP/cve-lite-cli#2728": "bug,needs triage,parser"
  },
- "free": [],
+ "free": [
+  "eunomia-bpf/leancc#972",
+  "eunomia-bpf/leancc#977"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6164,6 +6168,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T20:15:26.946717+00:00",
- "updated": "2027-01-01T20:15:26.946717+00:00"
+ "last_scan": "2027-01-01T20:30:37.923064+00:00",
+ "updated": "2027-01-01T20:30:37.923064+00:00"
 }
