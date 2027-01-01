@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#423",
-  "OneBusAway/go-gtfs#425",
   "OneBusAway/go-gtfs#427",
   "OneBusAway/go-gtfs#429",
   "OneBusAway/go-gtfs#431",
@@ -1713,6 +1711,7 @@
   "eunomia-bpf/leancc#907",
   "eunomia-bpf/leancc#909",
   "eunomia-bpf/leancc#912",
+  "eunomia-bpf/leancc#925",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -3435,6 +3434,7 @@
   "sugarlabs/Sugar-activity-on-Demand#58",
   "sugarlabs/collaboration-server#11",
   "sugarlabs/collaboration-server#18",
+  "sugarlabs/collaboration-server#33",
   "sugarlabs/get-books-activity#38",
   "sugarlabs/musicblocks#11088",
   "sugarlabs/musicblocks#11090",
@@ -6143,11 +6143,12 @@
   "OWASP/cve-lite-cli#2723": "bug,needs triage",
   "OWASP/DecodeBox#382": "",
   "OWASP/cve-lite-cli#2725": "bug,good first issue",
-  "OWASP/cve-lite-cli#2724": "bug,good first issue"
+  "OWASP/cve-lite-cli#2724": "bug,good first issue",
+  "OWASP/Nest#6525": "bug",
+  "OWASP/cornucopia#4123": "github_actions,help wanted",
+  "OWASP/cornucopia#4122": ""
  },
- "free": [
-  "OneBusAway/sidecar#487"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6160,6 +6161,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T19:30:33.604112+00:00",
- "updated": "2027-01-01T19:30:33.604112+00:00"
+ "last_scan": "2027-01-01T19:45:25.505380+00:00",
+ "updated": "2027-01-01T19:45:25.505380+00:00"
 }
