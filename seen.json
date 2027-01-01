@@ -6082,11 +6082,11 @@
   "OWASP/owasp-ctf-in-a-box#1021": "area:web,bug,hardening,size:S,test",
   "OWASP/legacy2mcp#705": "",
   "OWASP/legacy2mcp#704": "",
-  "OWASP/legacy2mcp#703": ""
+  "OWASP/legacy2mcp#703": "",
+  "OWASP/Top-10-for-Personal-Agents#22": "",
+  "OWASP/Nest#6518": "bug"
  },
- "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1358"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6099,6 +6099,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T05:00:57.978582+00:00",
- "updated": "2027-01-01T05:00:57.978582+00:00"
+ "last_scan": "2027-01-01T05:15:24.599969+00:00",
+ "updated": "2027-01-01T05:15:24.599969+00:00"
 }
