@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#244",
-  "OneBusAway/go-gtfs#247",
-  "OneBusAway/go-gtfs#249",
-  "OneBusAway/go-gtfs#251",
-  "OneBusAway/go-gtfs#253",
   "OneBusAway/go-gtfs#255",
   "OneBusAway/go-gtfs#257",
   "OneBusAway/go-gtfs#259",
@@ -1741,6 +1736,10 @@
   "eunomia-bpf/leancc#700",
   "eunomia-bpf/leancc#710",
   "eunomia-bpf/leancc#717",
+  "eunomia-bpf/leancc#738",
+  "eunomia-bpf/leancc#743",
+  "eunomia-bpf/leancc#746",
+  "eunomia-bpf/leancc#747",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -3856,6 +3855,7 @@
   "sugarlabs/musicblocks#12288",
   "sugarlabs/musicblocks#12290",
   "sugarlabs/musicblocks#12293",
+  "sugarlabs/musicblocks#12297",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6104,7 +6104,7 @@
   "OWASP/cve-lite-cli#2709": "bug,needs triage,parser",
   "OWASP/Nest#6520": "bug",
   "OWASP/Agentic-Threat-Auditor#75": "",
-  "OWASP/cornucopia#4114": "bug,dependencies,python",
+  "OWASP/cornucopia#4114": "bug,dependencies,good first issue,python",
   "OWASP/ASVS#3229": "1) Discussion ongoing,3) awaiting proposal,V1 (prev V5)",
   "OWASP/CheatSheetSeries#3449": "",
   "OWASP/wstg#1966": "",
@@ -6129,7 +6129,9 @@
   "OWASP/Nettacker#2113": ""
  },
  "free": [
-  "ML4SCI/DeepLense#350"
+  "ML4SCI/DeepLense#350",
+  "ML4SCI/DeepLense-AI-Scientist#1389",
+  "sugarlabs/musicblocks#12297"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6143,6 +6145,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T15:45:24.076515+00:00",
- "updated": "2027-01-01T15:45:24.076515+00:00"
+ "last_scan": "2027-01-01T15:59:55.922755+00:00",
+ "updated": "2027-01-01T15:59:55.922755+00:00"
 }
