@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#322",
-  "OneBusAway/go-gtfs#325",
-  "OneBusAway/go-gtfs#327",
   "OneBusAway/go-gtfs#329",
   "OneBusAway/go-gtfs#331",
   "OneBusAway/go-gtfs#334",
@@ -3251,6 +3248,7 @@
   "openfoodfacts/openfoodfacts-web#1242",
   "openfoodfacts/openfoodfacts-web#1244",
   "openfoodfacts/openfoodfacts-web#1246",
+  "openfoodfacts/openfoodfacts-web#1248",
   "openfoodfacts/openfoodfacts-webcomponents#872",
   "openfoodfacts/openfoodfacts-webcomponents#874",
   "openfoodfacts/products-catalog#11",
@@ -3856,6 +3854,7 @@
   "sugarlabs/musicblocks#12297",
   "sugarlabs/musicblocks#12301",
   "sugarlabs/musicblocks#12307",
+  "sugarlabs/musicblocks#12309",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -3891,6 +3890,7 @@
   "sugarlabs/po-utils#13",
   "sugarlabs/po-utils#14",
   "sugarlabs/po-utils#25",
+  "sugarlabs/po-utils#36",
   "sugarlabs/readetexts#26",
   "sugarlabs/readetexts#27",
   "sugarlabs/speak-ai#156",
@@ -6131,15 +6131,16 @@
   "OWASP/Nest#6524": "",
   "OWASP/cornucopia#4118": "",
   "OWASP/legacy2mcp#715": "",
-  "OWASP/cve-lite-cli#2720": "bug,needs triage,parser",
-  "OWASP/cve-lite-cli#2719": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2720": "bug,parser",
+  "OWASP/cve-lite-cli#2719": "bug,parser",
   "OWASP/cve-lite-cli#2717": "bug,needs triage,parser",
   "OWASP/SecurityShepherd#1307": "Distribution,Enhancement",
-  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#118": ""
+  "OWASP/www-project-artificial-intelligence-vulnerability-scoring-system#118": "",
+  "OWASP/DecodeBox#378": "",
+  "OWASP/DecodeBox#377": "bug",
+  "OWASP/DecodeBox#376": "bug"
  },
- "free": [
-  "eunomia-bpf/leancc#847"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6152,6 +6153,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T17:30:42.748830+00:00",
- "updated": "2027-01-01T17:30:42.748830+00:00"
+ "last_scan": "2027-01-01T17:45:24.949547+00:00",
+ "updated": "2027-01-01T17:45:24.949547+00:00"
 }
