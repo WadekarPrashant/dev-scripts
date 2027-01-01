@@ -1,11 +1,10 @@
 # GSoC watcher
 
-Last run: 2027-01-01 12:15 UTC  
+Last run: 2027-01-01 12:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T11:00:46Z: **108** new, **12** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2027-01-01T11:15:26Z: **109** new, **7** passed the noise/interest filter, **1** genuinely free.
 
 ## Free to claim
 
-- [rust-lang/rustc-dev-guide#3124](https://github.com/rust-lang/rustc-dev-guide/issues/3124) **[beginner]** Date Reference Triage for 2027-01
-- [AOSSIE-Org/Rein#795](https://github.com/AOSSIE-Org/Rein/issues/795) [Feature]: Show per-file upload progress and status in the file explorer
+- [eunomia-bpf/leancc#539](https://github.com/eunomia-bpf/leancc/issues/539) **[big]** Verify register recovery through stack allocation after linked entry saves
