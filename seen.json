@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2457",
-  "OneBusAway/maglev#2463",
   "OneBusAway/maglev#2465",
   "OneBusAway/maglev#2472",
   "OneBusAway/maglev#2473",
@@ -1708,6 +1706,7 @@
   "eunomia-bpf/leancc#976",
   "eunomia-bpf/leancc#977",
   "eunomia-bpf/leancc#982",
+  "eunomia-bpf/leancc#984",
   "eunomia-bpf/leancc#987",
   "eunomia-bpf/leancc#990",
   "eunomia-bpf/leancc#999",
@@ -2593,6 +2592,7 @@
   "learningequality/kolibri-design-system#1464",
   "learningequality/kolibri-design-system#1470",
   "learningequality/kolibri-design-system#1471",
+  "learningequality/kolibri-design-system#1477",
   "learningequality/le-skills#199",
   "learningequality/le-skills#208",
   "learningequality/le-skills#211",
@@ -6159,14 +6159,7 @@
  "free": [
   "AOSSIE-Org/SkillBot#161",
   "ML4SCI/DeepLense-AI-Scientist#1402",
-  "eunomia-bpf/leancc#1015",
-  "eunomia-bpf/leancc#1016",
-  "eunomia-bpf/leancc#1017",
-  "eunomia-bpf/leancc#1019",
-  "eunomia-bpf/leancc#1020",
-  "eunomia-bpf/leancc#1021",
-  "eunomia-bpf/leancc#1022",
-  "eunomia-bpf/leancc#1023"
+  "learningequality/kolibri-design-system#1477"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6180,6 +6173,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T21:15:23.495969+00:00",
- "updated": "2027-01-01T21:15:23.495969+00:00"
+ "last_scan": "2027-01-01T21:30:33.291165+00:00",
+ "updated": "2027-01-01T21:30:33.291165+00:00"
 }
