@@ -1,16 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2442",
-  "OneBusAway/maglev#2444",
-  "OneBusAway/maglev#2446",
-  "OneBusAway/maglev#2447",
-  "OneBusAway/maglev#2449",
-  "OneBusAway/maglev#2450",
-  "OneBusAway/maglev#2451",
-  "OneBusAway/maglev#2452",
-  "OneBusAway/maglev#2454",
-  "OneBusAway/maglev#2455",
-  "OneBusAway/maglev#2456",
   "OneBusAway/maglev#2457",
   "OneBusAway/maglev#2463",
   "OneBusAway/maglev#2465",
@@ -1581,8 +1570,18 @@
   "elastic/isomer#687",
   "elastic/isomer#692",
   "elastic/isomer#693",
+  "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
+  "eunomia-bpf/leancc#1006",
   "eunomia-bpf/leancc#1009",
+  "eunomia-bpf/leancc#1015",
+  "eunomia-bpf/leancc#1016",
+  "eunomia-bpf/leancc#1017",
+  "eunomia-bpf/leancc#1019",
+  "eunomia-bpf/leancc#1020",
+  "eunomia-bpf/leancc#1021",
+  "eunomia-bpf/leancc#1022",
+  "eunomia-bpf/leancc#1023",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -1711,6 +1710,7 @@
   "eunomia-bpf/leancc#982",
   "eunomia-bpf/leancc#987",
   "eunomia-bpf/leancc#990",
+  "eunomia-bpf/leancc#999",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6153,11 +6153,20 @@
   "OWASP/cve-lite-cli#2728": "bug,needs triage,parser",
   "OWASP/www-project-agent-memory-guard#252": "bug",
   "OWASP/cve-lite-cli#2729": "bug,needs triage",
-  "OWASP/cornucopia#4124": ""
+  "OWASP/cornucopia#4124": "",
+  "OWASP/DecodeBox#385": ""
  },
  "free": [
   "AOSSIE-Org/SkillBot#161",
-  "ML4SCI/DeepLense-AI-Scientist#1402"
+  "ML4SCI/DeepLense-AI-Scientist#1402",
+  "eunomia-bpf/leancc#1015",
+  "eunomia-bpf/leancc#1016",
+  "eunomia-bpf/leancc#1017",
+  "eunomia-bpf/leancc#1019",
+  "eunomia-bpf/leancc#1020",
+  "eunomia-bpf/leancc#1021",
+  "eunomia-bpf/leancc#1022",
+  "eunomia-bpf/leancc#1023"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6171,6 +6180,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T21:00:47.406135+00:00",
- "updated": "2027-01-01T21:00:47.406135+00:00"
+ "last_scan": "2027-01-01T21:15:23.495969+00:00",
+ "updated": "2027-01-01T21:15:23.495969+00:00"
 }
