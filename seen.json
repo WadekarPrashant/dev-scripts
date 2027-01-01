@@ -1,15 +1,5 @@
 {
  "seen": [
-  "OneBusAway/go-gtfs#395",
-  "OneBusAway/go-gtfs#397",
-  "OneBusAway/go-gtfs#399",
-  "OneBusAway/go-gtfs#401",
-  "OneBusAway/go-gtfs#403",
-  "OneBusAway/go-gtfs#405",
-  "OneBusAway/go-gtfs#407",
-  "OneBusAway/go-gtfs#409",
-  "OneBusAway/go-gtfs#411",
-  "OneBusAway/go-gtfs#413",
   "OneBusAway/go-gtfs#415",
   "OneBusAway/go-gtfs#417",
   "OneBusAway/go-gtfs#419",
@@ -178,6 +168,7 @@
   "OneBusAway/maglev#2733",
   "OneBusAway/maglev#2734",
   "OneBusAway/maglev#2735",
+  "OneBusAway/maglev#2736",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -918,6 +909,9 @@
   "OneBusAway/vehicle-positions#1661",
   "OneBusAway/vehicle-positions#1677",
   "OneBusAway/vehicle-positions#1681",
+  "OneBusAway/vehicle-positions#1682",
+  "OneBusAway/vehicle-positions#1683",
+  "OneBusAway/vehicle-positions#1684",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1719,6 +1713,8 @@
   "eunomia-bpf/leancc#899",
   "eunomia-bpf/leancc#901",
   "eunomia-bpf/leancc#907",
+  "eunomia-bpf/leancc#909",
+  "eunomia-bpf/leancc#912",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -2915,6 +2911,8 @@
   "ohcnetwork/care#4011",
   "ohcnetwork/care#4013",
   "ohcnetwork/care#4016",
+  "ohcnetwork/care#4018",
+  "ohcnetwork/care#4019",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3855,6 +3853,8 @@
   "sugarlabs/musicblocks#12318",
   "sugarlabs/musicblocks#12319",
   "sugarlabs/musicblocks#12323",
+  "sugarlabs/musicblocks#12324",
+  "sugarlabs/musicblocks#12327",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6141,14 +6141,11 @@
   "OWASP/DecodeBox#376": "bug",
   "OWASP/DecodeBox#380": "",
   "OWASP/cve-lite-cli#2723": "bug,needs triage",
-  "OWASP/DecodeBox#382": ""
+  "OWASP/DecodeBox#382": "",
+  "OWASP/cve-lite-cli#2725": "bug,good first issue",
+  "OWASP/cve-lite-cli#2724": "bug,good first issue"
  },
- "free": [
-  "OneBusAway/sidecar#486",
-  "OneBusAway/vehicle-positions#1681",
-  "eunomia-bpf/leancc#907",
-  "ohcnetwork/care#4016"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6161,6 +6158,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T19:00:44.706703+00:00",
- "updated": "2027-01-01T19:00:44.706703+00:00"
+ "last_scan": "2027-01-01T19:15:40.364607+00:00",
+ "updated": "2027-01-01T19:15:40.364607+00:00"
 }
