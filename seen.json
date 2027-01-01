@@ -1,11 +1,5 @@
 {
  "seen": [
-  "OWASP/owasp-ctf-in-a-box#881",
-  "OWASP/quantum-security-project#66",
-  "OWASP/quantum-security-project#69",
-  "OWASP/secure-agent-playbook#35",
-  "OWASP/www-project-agentic-skills-top-10#103",
-  "OWASP/www-project-agentic-skills-top-10#104",
   "OWASP/www-project-ai-security-and-privacy-guide#319",
   "OWASP/www-project-ai-security-and-privacy-guide#322",
   "OWASP/www-project-api-security-testing-framework#204",
@@ -1756,7 +1750,12 @@
   "eunomia-bpf/leancc#336",
   "eunomia-bpf/leancc#337",
   "eunomia-bpf/leancc#346",
+  "eunomia-bpf/leancc#363",
+  "eunomia-bpf/leancc#377",
+  "eunomia-bpf/leancc#379",
+  "eunomia-bpf/leancc#387",
   "eunomia-bpf/leancc#394",
+  "eunomia-bpf/leancc#398",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -3272,6 +3271,7 @@
   "openfoodfacts/robotoff#2031",
   "openfoodfacts/robotoff#2035",
   "openfoodfacts/robotoff#2045",
+  "openfoodfacts/robotoff#2049",
   "openfoodfacts/score-my-recipe#130",
   "openfoodfacts/score-my-recipe#140",
   "openfoodfacts/score-my-recipe#141",
@@ -6107,11 +6107,10 @@
   "OWASP/cornucopia#4114": "bug,dependencies,python",
   "OWASP/ASVS#3229": "1) Discussion ongoing,3) awaiting proposal,V1 (prev V5)",
   "OWASP/CheatSheetSeries#3449": "",
-  "OWASP/wstg#1966": ""
+  "OWASP/wstg#1966": "",
+  "OWASP/cve-lite-cli#2712": "bug,needs triage"
  },
- "free": [
-  "ML4SCI/EXXA#50"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6124,6 +6123,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T10:45:23.974365+00:00",
- "updated": "2027-01-01T10:45:23.974365+00:00"
+ "last_scan": "2027-01-01T11:00:55.062563+00:00",
+ "updated": "2027-01-01T11:00:55.062563+00:00"
 }

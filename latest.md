@@ -1,10 +1,7 @@
 # GSoC watcher
 
-Last run: 2027-01-01 10:45 UTC  
+Last run: 2027-01-01 11:00 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T09:30:36Z: **124** new, **6** passed the noise/interest filter, **1** genuinely free.
+Scanned issues opened since 2027-01-01T09:45:23Z: **116** new, **10** passed the noise/interest filter, **0** genuinely free.
 
-## Free to claim
-
-- [ML4SCI/EXXA#50](https://github.com/ML4SCI/EXXA/issues/50) Bug in --spec-interp: spec_down makes lines blurry
