@@ -1,13 +1,12 @@
 # GSoC watcher
 
-Last run: 2027-01-01 23:15 UTC  
+Last run: 2027-01-01 23:30 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-01T22:00:46Z: **64** new, **4** passed the noise/interest filter, **4** genuinely free.
+Scanned issues opened since 2027-01-01T22:15:24Z: **73** new, **3** passed the noise/interest filter, **3** genuinely free.
 
 ## Free to claim
 
-- [jenkinsci/pipeline-graph-view-plugin#1654](https://github.com/jenkinsci/pipeline-graph-view-plugin/issues/1654) Outer stage with inner parallel doesn't show error
-- [OneBusAway/otpkit#330](https://github.com/OneBusAway/otpkit/issues/330) PlainText scanner: accept periods in tag names and form feed as a tag boundary
-- [OneBusAway/trip-updates#142](https://github.com/OneBusAway/trip-updates/issues/142) Finish consolidating map vehicle JS: remaining map.js copies and WEB-INF/jspf location
-- [jenkinsci/pipeline-graph-view-plugin#1655](https://github.com/jenkinsci/pipeline-graph-view-plugin/issues/1655) Failure in post action is not visible in any visualization
+- [jenkinsci/coverage-plugin#960](https://github.com/jenkinsci/coverage-plugin/issues/960) Coverage deltas are assigned to the wrong module if modules contain files with the same path
+- [OneBusAway/vehicle-positions#1686](https://github.com/OneBusAway/vehicle-positions/issues/1686) iOS: finish the last-stop status card (VoiceOver sentence, and card after Keep going)
+- [jenkinsci/git-forensics-plugin#1385](https://github.com/jenkinsci/git-forensics-plugin/issues/1385) GitRepositoryMiner modifies the repository statistics of the previous build

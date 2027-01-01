@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2504",
-  "OneBusAway/maglev#2505",
-  "OneBusAway/maglev#2507",
   "OneBusAway/maglev#2508",
   "OneBusAway/maglev#2509",
   "OneBusAway/maglev#2511",
@@ -857,6 +854,7 @@
   "OneBusAway/vehicle-positions#1682",
   "OneBusAway/vehicle-positions#1683",
   "OneBusAway/vehicle-positions#1684",
+  "OneBusAway/vehicle-positions#1686",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1893,6 +1891,7 @@
   "jenkinsci/coverage-model#438",
   "jenkinsci/coverage-model#444",
   "jenkinsci/coverage-plugin#939",
+  "jenkinsci/coverage-plugin#960",
   "jenkinsci/datadog-plugin#560",
   "jenkinsci/docker#2675",
   "jenkinsci/docker#2676",
@@ -1927,6 +1926,7 @@
   "jenkinsci/gcp-secrets-manager-credentials-provider-plugin#234",
   "jenkinsci/git-client-plugin#1823",
   "jenkinsci/git-forensics-plugin#1371",
+  "jenkinsci/git-forensics-plugin#1385",
   "jenkinsci/gitea-checks-plugin#382",
   "jenkinsci/gitee-plugin#231",
   "jenkinsci/github-branch-source-plugin#1591",
@@ -6162,10 +6162,9 @@
   "OWASP/Nest#3934": "bug"
  },
  "free": [
-  "OneBusAway/otpkit#330",
-  "OneBusAway/trip-updates#142",
-  "jenkinsci/pipeline-graph-view-plugin#1654",
-  "jenkinsci/pipeline-graph-view-plugin#1655"
+  "OneBusAway/vehicle-positions#1686",
+  "jenkinsci/coverage-plugin#960",
+  "jenkinsci/git-forensics-plugin#1385"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6179,6 +6178,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-01T23:15:24.267647+00:00",
- "updated": "2027-01-01T23:15:24.267647+00:00"
+ "last_scan": "2027-01-01T23:30:34.087670+00:00",
+ "updated": "2027-01-01T23:30:34.087670+00:00"
 }
