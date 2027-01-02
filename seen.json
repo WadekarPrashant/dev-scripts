@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2731",
-  "OneBusAway/maglev#2733",
   "OneBusAway/maglev#2734",
   "OneBusAway/maglev#2735",
   "OneBusAway/maglev#2736",
@@ -1546,6 +1544,7 @@
   "eunomia-bpf/leancc#1588",
   "eunomia-bpf/leancc#1589",
   "eunomia-bpf/leancc#1591",
+  "eunomia-bpf/leancc#1630",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -2301,6 +2300,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#280",
   "jenkinsci/user-guide-ai-chatbot-plugin#282",
   "jenkinsci/user-guide-ai-chatbot-plugin#283",
+  "jenkinsci/user-guide-ai-chatbot-plugin#288",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-cps-plugin#1893",
   "jenkinsci/workflow-durable-task-step-plugin#637",
@@ -6182,11 +6182,13 @@
   "OWASP/cve-lite-cli#2735": "bug,needs triage",
   "OWASP/cve-lite-cli#2734": "bug,needs triage",
   "OWASP/cve-lite-cli#2733": "bug,needs triage,parser",
-  "OWASP/ASVS#3496": ""
+  "OWASP/ASVS#3496": "",
+  "OWASP/cornucopia#4131": "",
+  "OWASP/cve-lite-cli#2736": "bug,needs triage"
  },
  "free": [
-  "AOSSIE-Org/Rein#817",
-  "AOSSIE-Org/SocialShareButton#330"
+  "AOSSIE-Org/.skills#6",
+  "eunomia-bpf/leancc#1630"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6200,6 +6202,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T09:30:34.605932+00:00",
- "updated": "2027-01-02T09:30:34.605932+00:00"
+ "last_scan": "2027-01-02T09:45:23.721188+00:00",
+ "updated": "2027-01-02T09:45:23.721188+00:00"
 }

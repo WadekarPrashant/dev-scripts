@@ -1,11 +1,11 @@
 # GSoC watcher
 
-Last run: 2027-01-02 09:30 UTC  
+Last run: 2027-01-02 09:45 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-02T08:15:29Z: **169** new, **10** passed the noise/interest filter, **2** genuinely free.
+Scanned issues opened since 2027-01-02T08:30:34Z: **162** new, **10** passed the noise/interest filter, **2** genuinely free.
 
 ## Free to claim
 
-- [AOSSIE-Org/Rein#817](https://github.com/AOSSIE-Org/Rein/issues/817) [Feature]: Add configurable key auto-repeat for trackpad dock keys
-- [AOSSIE-Org/SocialShareButton#330](https://github.com/AOSSIE-Org/SocialShareButton/issues/330) [BUG]: Non-primary share buttons lack contrast in light theme
+- [eunomia-bpf/leancc#1630](https://github.com/eunomia-bpf/leancc/issues/1630) **[big]** Validate LLVM memory intrinsic operand signatures before byte replay
+- [AOSSIE-Org/.skills#6](https://github.com/AOSSIE-Org/.skills/issues/6) [BUG]: security-review misses new files and has an incorrect .transfer() rule
