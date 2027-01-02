@@ -6220,14 +6220,19 @@
   "OWASP/legacy2mcp#751": "",
   "OWASP/cve-lite-cli#2762": "bug,needs triage",
   "OWASP/DecodeBox#403": "bug",
-  "OWASP/cve-lite-cli#2763": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2763": "bug,needs triage,parser",
+  "OWASP/Nettacker#2115": "",
+  "OWASP/legacy2mcp#759": "",
+  "OWASP/DockSec#816": "bug,core,triaged",
+  "OWASP/DockSec#815": "bug,core,triaged",
+  "OWASP/legacy2mcp#757": ""
  },
  "free": [
   "AOSSIE-Org/Gitcord-GithubDiscordBot#549",
   "AOSSIE-Org/Gitcord-GithubDiscordBot#551",
-  "AOSSIE-Org/Rein#820",
-  "eunomia-bpf/leancc#2202",
-  "eunomia-bpf/leancc#2214"
+  "AOSSIE-Org/OpenVerifiableLLM#646",
+  "ML4SCI/DeepLense-AI-Scientist#1453",
+  "ML4SCI/NeuroDyads#13"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6241,6 +6246,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T18:15:27.481110+00:00",
- "updated": "2027-01-02T18:15:27.481110+00:00"
+ "last_scan": "2027-01-02T18:30:35.058192+00:00",
+ "updated": "2027-01-02T18:30:35.058192+00:00"
 }
