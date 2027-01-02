@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2582",
-  "OneBusAway/maglev#2583",
   "OneBusAway/maglev#2586",
   "OneBusAway/maglev#2587",
   "OneBusAway/maglev#2588",
@@ -1034,6 +1032,7 @@
   "RocketChat/EmbeddedChat#1659",
   "RocketChat/EmbeddedChat#1661",
   "RocketChat/EmbeddedChat#1663",
+  "RocketChat/EmbeddedChat#1668",
   "RocketChat/Rocket.Chat#43995",
   "RocketChat/Rocket.Chat#44005",
   "RocketChat/Rocket.Chat#44029",
@@ -2210,6 +2209,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#782",
   "jenkinsci/resources-ai-chatbot-plugin#786",
   "jenkinsci/resources-ai-chatbot-plugin#787",
+  "jenkinsci/resources-ai-chatbot-plugin#789",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -6169,9 +6169,12 @@
   "OWASP/DockSec#777": "bug,ci,ci-failure,triaged",
   "OWASP/masvs#820": "",
   "OWASP/Nest#6530": "enhancement",
-  "OWASP/AISVS#1318": ""
+  "OWASP/AISVS#1318": "",
+  "OWASP/CheatSheetSeries#3459": ""
  },
- "free": [],
+ "free": [
+  "RocketChat/EmbeddedChat#1668"
+ ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6184,6 +6187,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T06:00:44.690499+00:00",
- "updated": "2027-01-02T06:00:44.690499+00:00"
+ "last_scan": "2027-01-02T06:15:22.818003+00:00",
+ "updated": "2027-01-02T06:15:22.818003+00:00"
 }
