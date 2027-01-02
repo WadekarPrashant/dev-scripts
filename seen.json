@@ -1,12 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2902",
-  "OneBusAway/onebusaway-ios#2904",
-  "OneBusAway/onebusaway-ios#2906",
-  "OneBusAway/onebusaway-ios#2907",
-  "OneBusAway/onebusaway-ios#2910",
-  "OneBusAway/onebusaway-ios#2912",
-  "OneBusAway/onebusaway-ios#2914",
   "OneBusAway/onebusaway-ios#2916",
   "OneBusAway/onebusaway-ios#2918",
   "OneBusAway/onebusaway-ios#2920",
@@ -1383,6 +1376,11 @@
   "eunomia-bpf/bash-lean#462",
   "eunomia-bpf/bash-lean#467",
   "eunomia-bpf/bash-lean#468",
+  "eunomia-bpf/ebpfos#295",
+  "eunomia-bpf/ebpfos#296",
+  "eunomia-bpf/ebpfos#297",
+  "eunomia-bpf/ebpfos#298",
+  "eunomia-bpf/ebpfos#299",
   "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
   "eunomia-bpf/leancc#1006",
@@ -1618,6 +1616,8 @@
   "eunomia-bpf/leancc#987",
   "eunomia-bpf/leancc#990",
   "eunomia-bpf/leancc#999",
+  "eunomia-bpf/rupti#96",
+  "eunomia-bpf/rupti#97",
   "fossasia/WPFAevent#400",
   "fossasia/scrum_helper#999",
   "gc-os-ai/pyaptamer#869",
@@ -6267,12 +6267,16 @@
   "OWASP/www-project-hactu8#168": "enhancement",
   "OWASP/www-project-hactu8#167": "enhancement",
   "OWASP/www-project-hactu8#166": "enhancement",
-  "OWASP/www-project-hactu8#165": "enhancement"
+  "OWASP/www-project-hactu8#165": "enhancement",
+  "OWASP/Nest#6541": "bug"
  },
  "free": [
-  "ML4SCI/NeuroDyads#13",
-  "jenkinsci/resources-ai-chatbot-plugin#809",
-  "sugarlabs/musicblocks-v4#1257"
+  "AOSSIE-Org/PictoPy#1984",
+  "eunomia-bpf/ebpfos#295",
+  "eunomia-bpf/ebpfos#296",
+  "eunomia-bpf/ebpfos#297",
+  "eunomia-bpf/ebpfos#298",
+  "eunomia-bpf/ebpfos#299"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6286,6 +6290,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T19:30:37.429285+00:00",
- "updated": "2027-01-02T19:30:37.429285+00:00"
+ "last_scan": "2027-01-02T19:45:23.490330+00:00",
+ "updated": "2027-01-02T19:45:23.490330+00:00"
 }
