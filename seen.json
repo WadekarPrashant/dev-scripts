@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2624",
   "OneBusAway/onebusaway-ios#2629",
   "OneBusAway/onebusaway-ios#2637",
   "OneBusAway/onebusaway-ios#2638",
@@ -3850,6 +3849,7 @@
   "sugarlabs/musicblocks#12359",
   "sugarlabs/musicblocks#12362",
   "sugarlabs/musicblocks#12364",
+  "sugarlabs/musicblocks#12365",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6195,11 +6195,13 @@
   "OWASP/CheatSheetSeries#3471": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/CheatSheetSeries#3472": "ACK_WAITING,HELP_WANTED,UPDATE_CS",
   "OWASP/Nest#5918": "",
-  "OWASP/threat-dragon#1264": "Stale,Usability UX & Accessibility,enhancement,reports"
+  "OWASP/threat-dragon#1264": "Stale,Usability UX & Accessibility,enhancement,reports",
+  "OWASP/DockSec#783": "bug,core,triaged",
+  "OWASP/legacy2mcp#745": ""
  },
  "free": [
   "OneBusAway/maglev#2761",
-  "sugarlabs/musicblocks#12364"
+  "sugarlabs/musicblocks#12365"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6213,6 +6215,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T12:45:28.474015+00:00",
- "updated": "2027-01-02T12:45:28.474015+00:00"
+ "last_scan": "2027-01-02T13:00:44.139776+00:00",
+ "updated": "2027-01-02T13:00:44.139776+00:00"
 }
