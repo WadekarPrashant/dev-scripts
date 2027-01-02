@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2733",
   "OneBusAway/onebusaway-ios#2735",
   "OneBusAway/onebusaway-ios#2737",
   "OneBusAway/onebusaway-ios#2739",
@@ -2553,6 +2552,7 @@
   "learningequality/kolibri-design-system#1470",
   "learningequality/kolibri-design-system#1471",
   "learningequality/kolibri-design-system#1477",
+  "learningequality/kolibri-design-system#1480",
   "learningequality/le-skills#199",
   "learningequality/le-skills#208",
   "learningequality/le-skills#211",
@@ -6204,17 +6204,11 @@
   "OWASP/DockSec#785": "bug,cli,core,triaged",
   "OWASP/DecodeBox#402": "enhancement",
   "OWASP/cve-lite-cli#2748": "ci,enhancement,needs triage",
-  "OWASP/cve-lite-cli#2747": "bug,needs triage",
+  "OWASP/cve-lite-cli#2747": "bug",
   "OWASP/Nest#6535": "bug"
  },
  "free": [
-  "eunomia-bpf/bash-lean#373",
-  "eunomia-bpf/bash-lean#376",
-  "zulip/docker-zulip#744",
-  "zulip/docker-zulip#745",
-  "zulip/docker-zulip#746",
-  "zulip/docker-zulip#747",
-  "zulip/docker-zulip#748"
+  "OneBusAway/maglev#2764"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6228,6 +6222,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T14:15:24.906241+00:00",
- "updated": "2027-01-02T14:15:24.906241+00:00"
+ "last_scan": "2027-01-02T14:30:37.664300+00:00",
+ "updated": "2027-01-02T14:30:37.664300+00:00"
 }
