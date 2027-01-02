@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2752",
-  "OneBusAway/onebusaway-ios#2754",
-  "OneBusAway/onebusaway-ios#2756",
-  "OneBusAway/onebusaway-ios#2758",
-  "OneBusAway/onebusaway-ios#2768",
   "OneBusAway/onebusaway-ios#2771",
   "OneBusAway/onebusaway-ios#2777",
   "OneBusAway/onebusaway-ios#2778",
@@ -796,6 +791,7 @@
   "OneBusAway/wayfinder#987",
   "OneBusAway/wayfinder#989",
   "OneBusAway/wayfinder#990",
+  "OneBusAway/wayfinder#991",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -1430,6 +1426,7 @@
   "eunomia-bpf/bash-lean#335",
   "eunomia-bpf/bash-lean#373",
   "eunomia-bpf/bash-lean#376",
+  "eunomia-bpf/bash-lean#393",
   "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
   "eunomia-bpf/leancc#1006",
@@ -3840,6 +3837,9 @@
   "sugarlabs/musicblocks#12372",
   "sugarlabs/musicblocks#12374",
   "sugarlabs/musicblocks#12375",
+  "sugarlabs/musicblocks#12376",
+  "sugarlabs/musicblocks#12377",
+  "sugarlabs/musicblocks#12378",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6210,11 +6210,10 @@
   "OWASP/DockSec#794": "bug,ci,ci-failure,triaged"
  },
  "free": [
+  "AOSSIE-Org/PictoPy#1983",
   "OneBusAway/maglev#2764",
-  "jenkinsci/jenkins#28439",
-  "jenkinsci/jenkins#28440",
-  "sugarlabs/musicblocks#12374",
-  "sugarlabs/musicblocks#12375"
+  "eunomia-bpf/bash-lean#393",
+  "sugarlabs/musicblocks#12378"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6228,6 +6227,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T14:45:23.903179+00:00",
- "updated": "2027-01-02T14:45:23.903179+00:00"
+ "last_scan": "2027-01-02T15:00:42.905500+00:00",
+ "updated": "2027-01-02T15:00:42.905500+00:00"
 }
