@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2549",
-  "OneBusAway/onebusaway-ios#2551",
-  "OneBusAway/onebusaway-ios#2568",
   "OneBusAway/onebusaway-ios#2572",
   "OneBusAway/onebusaway-ios#2573",
   "OneBusAway/onebusaway-ios#2574",
@@ -1534,6 +1531,7 @@
   "eunomia-bpf/leancc#1669",
   "eunomia-bpf/leancc#1678",
   "eunomia-bpf/leancc#1723",
+  "eunomia-bpf/leancc#1771",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -2020,6 +2018,8 @@
   "jenkinsci/kubernetes-plugin#2924",
   "jenkinsci/label-linked-jobs-plugin#146",
   "jenkinsci/label-linked-jobs-plugin#147",
+  "jenkinsci/label-linked-jobs-plugin#151",
+  "jenkinsci/label-linked-jobs-plugin#152",
   "jenkinsci/label-linked-jobs-plugin#48",
   "jenkinsci/label-linked-jobs-plugin#70",
   "jenkinsci/label-linked-jobs-plugin#72",
@@ -6190,15 +6190,13 @@
   "OWASP/legacy2mcp#743": "",
   "OWASP/DockSec#781": "bug,core,triaged",
   "OWASP/cve-lite-cli#2741": "bug,needs triage,parser",
-  "OWASP/DockSec#782": "bug,cli,core,triaged"
+  "OWASP/DockSec#782": "bug,cli,core,triaged",
+  "OWASP/CheatSheetSeries#3470": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1438",
   "ML4SCI/EXXA#51",
   "ML4SCI/GENIE#45",
-  "eunomia-bpf/bash-lean#302",
-  "jenkinsci/jenkins#28427",
-  "jenkinsci/jenkins#28428"
+  "jenkinsci/label-linked-jobs-plugin#151"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6212,6 +6210,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T11:30:34.344429+00:00",
- "updated": "2027-01-02T11:30:34.344429+00:00"
+ "last_scan": "2027-01-02T11:45:25.220386+00:00",
+ "updated": "2027-01-02T11:45:25.220386+00:00"
 }
