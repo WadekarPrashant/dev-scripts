@@ -1,13 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2640",
-  "OneBusAway/maglev#2641",
-  "OneBusAway/maglev#2643",
-  "OneBusAway/maglev#2645",
-  "OneBusAway/maglev#2648",
-  "OneBusAway/maglev#2650",
-  "OneBusAway/maglev#2651",
-  "OneBusAway/maglev#2658",
   "OneBusAway/maglev#2659",
   "OneBusAway/maglev#2664",
   "OneBusAway/maglev#2665",
@@ -53,6 +45,7 @@
   "OneBusAway/maglev#2745",
   "OneBusAway/maglev#2754",
   "OneBusAway/maglev#2755",
+  "OneBusAway/maglev#2756",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1551,6 +1544,13 @@
   "eunomia-bpf/leancc#1406",
   "eunomia-bpf/leancc#1411",
   "eunomia-bpf/leancc#1414",
+  "eunomia-bpf/leancc#1415",
+  "eunomia-bpf/leancc#1416",
+  "eunomia-bpf/leancc#1417",
+  "eunomia-bpf/leancc#1424",
+  "eunomia-bpf/leancc#1429",
+  "eunomia-bpf/leancc#1432",
+  "eunomia-bpf/leancc#1433",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6174,15 +6174,18 @@
   "OWASP/cornucopia#4129": "",
   "OWASP/cornucopia#4128": "",
   "OWASP/cornucopia#4127": "",
-  "OWASP/cve-lite-cli#2732": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2732": "bug,needs triage,parser",
+  "OWASP/CheatSheetSeries#3460": ""
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1424",
-  "OneBusAway/maglev#2754",
-  "OneBusAway/maglev#2755",
-  "apache/beam#42689",
-  "eunomia-bpf/leancc#1411",
-  "eunomia-bpf/leancc#1414"
+  "OneBusAway/maglev#2756",
+  "eunomia-bpf/leancc#1415",
+  "eunomia-bpf/leancc#1417",
+  "eunomia-bpf/leancc#1424",
+  "eunomia-bpf/leancc#1429",
+  "eunomia-bpf/leancc#1432",
+  "eunomia-bpf/leancc#1433"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6196,6 +6199,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T07:00:44.463400+00:00",
- "updated": "2027-01-02T07:00:44.463400+00:00"
+ "last_scan": "2027-01-02T07:15:23.538568+00:00",
+ "updated": "2027-01-02T07:15:23.538568+00:00"
 }
