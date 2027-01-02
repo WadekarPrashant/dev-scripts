@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2574",
-  "OneBusAway/maglev#2577",
-  "OneBusAway/maglev#2578",
   "OneBusAway/maglev#2580",
   "OneBusAway/maglev#2582",
   "OneBusAway/maglev#2583",
@@ -2904,6 +2901,7 @@
   "ohcnetwork/care#4018",
   "ohcnetwork/care#4019",
   "ohcnetwork/care#4024",
+  "ohcnetwork/care#4027",
   "ohcnetwork/care_ai_issues#1",
   "ohcnetwork/care_ai_issues#3",
   "ohcnetwork/care_ai_issues#4",
@@ -3854,6 +3852,8 @@
   "sugarlabs/musicblocks#12330",
   "sugarlabs/musicblocks#12336",
   "sugarlabs/musicblocks#12339",
+  "sugarlabs/musicblocks#12341",
+  "sugarlabs/musicblocks#12342",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6171,10 +6171,7 @@
   "OWASP/Nest#6530": "enhancement"
  },
  "free": [
-  "AOSSIE-Org/Rein#814",
-  "ML4SCI/DeepLense-AI-Scientist#1415",
-  "jenkinsci/resources-ai-chatbot-plugin#787",
-  "zulip/zulint#51"
+  "sugarlabs/musicblocks#12342"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6188,6 +6185,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T05:30:48.969415+00:00",
- "updated": "2027-01-02T05:30:48.969415+00:00"
+ "last_scan": "2027-01-02T05:45:25.302942+00:00",
+ "updated": "2027-01-02T05:45:25.302942+00:00"
 }
