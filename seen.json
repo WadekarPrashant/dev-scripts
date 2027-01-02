@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2844",
-  "OneBusAway/onebusaway-ios#2846",
   "OneBusAway/onebusaway-ios#2848",
   "OneBusAway/onebusaway-ios#2850",
   "OneBusAway/onebusaway-ios#2852",
@@ -1495,6 +1493,8 @@
   "eunomia-bpf/leancc#2104",
   "eunomia-bpf/leancc#2105",
   "eunomia-bpf/leancc#2113",
+  "eunomia-bpf/leancc#2132",
+  "eunomia-bpf/leancc#2140",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6214,11 +6214,15 @@
   "OWASP/DockSec#811": "bug,config,core,triaged",
   "OWASP/cve-lite-cli#2759": "bug,good first issue",
   "OWASP/cve-lite-cli#2758": "bug,good first issue",
-  "OWASP/cve-lite-cli#2760": "bug,documentation,needs triage"
+  "OWASP/cve-lite-cli#2760": "bug,documentation,needs triage",
+  "OWASP/www-project-agent-memory-guard#254": "bug",
+  "OWASP/Nest#6538": "bug"
  },
  "free": [
+  "AOSSIE-Org/Rein#820",
   "CircuitVerse/CircuitVerse#8665",
-  "sugarlabs/musicblocks#12396"
+  "eunomia-bpf/leancc#2132",
+  "eunomia-bpf/leancc#2140"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6232,6 +6236,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T17:00:26.900062+00:00",
- "updated": "2027-01-02T17:00:26.900062+00:00"
+ "last_scan": "2027-01-02T17:15:23.789867+00:00",
+ "updated": "2027-01-02T17:15:23.789867+00:00"
 }
