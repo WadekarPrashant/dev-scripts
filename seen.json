@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2564",
-  "OneBusAway/maglev#2567",
-  "OneBusAway/maglev#2570",
-  "OneBusAway/maglev#2571",
   "OneBusAway/maglev#2574",
   "OneBusAway/maglev#2577",
   "OneBusAway/maglev#2578",
@@ -83,6 +79,8 @@
   "OneBusAway/maglev#2736",
   "OneBusAway/maglev#2738",
   "OneBusAway/maglev#2742",
+  "OneBusAway/maglev#2743",
+  "OneBusAway/maglev#2745",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -2215,6 +2213,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#781",
   "jenkinsci/resources-ai-chatbot-plugin#782",
   "jenkinsci/resources-ai-chatbot-plugin#786",
+  "jenkinsci/resources-ai-chatbot-plugin#787",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3919,6 +3918,7 @@
   "zulip/python-zulip-api#971",
   "zulip/python-zulip-api#972",
   "zulip/python-zulip-api#982",
+  "zulip/zulint#51",
   "zulip/zulip#40842",
   "zulip/zulip#40848",
   "zulip/zulip#40850",
@@ -6171,7 +6171,10 @@
   "OWASP/Nest#6530": "enhancement"
  },
  "free": [
-  "ML4SCI/DeepLense-AI-Scientist#1415"
+  "AOSSIE-Org/Rein#814",
+  "ML4SCI/DeepLense-AI-Scientist#1415",
+  "jenkinsci/resources-ai-chatbot-plugin#787",
+  "zulip/zulint#51"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6185,6 +6188,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T05:15:24.690166+00:00",
- "updated": "2027-01-02T05:15:24.690166+00:00"
+ "last_scan": "2027-01-02T05:30:48.969415+00:00",
+ "updated": "2027-01-02T05:30:48.969415+00:00"
 }
