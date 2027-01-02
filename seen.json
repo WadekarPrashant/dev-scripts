@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2629",
-  "OneBusAway/onebusaway-ios#2637",
-  "OneBusAway/onebusaway-ios#2638",
-  "OneBusAway/onebusaway-ios#2639",
   "OneBusAway/onebusaway-ios#2640",
   "OneBusAway/onebusaway-ios#2650",
   "OneBusAway/onebusaway-ios#2651",
@@ -721,6 +717,7 @@
   "OneBusAway/vehicle-positions#1689",
   "OneBusAway/vehicle-positions#1691",
   "OneBusAway/vehicle-positions#1692",
+  "OneBusAway/vehicle-positions#1695",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1451,6 +1448,7 @@
   "eunomia-bpf/bash-lean#302",
   "eunomia-bpf/bash-lean#315",
   "eunomia-bpf/bash-lean#326",
+  "eunomia-bpf/bash-lean#335",
   "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
   "eunomia-bpf/leancc#1006",
@@ -1528,6 +1526,7 @@
   "eunomia-bpf/leancc#1817",
   "eunomia-bpf/leancc#1832",
   "eunomia-bpf/leancc#1844",
+  "eunomia-bpf/leancc#1846",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -3850,6 +3849,7 @@
   "sugarlabs/musicblocks#12362",
   "sugarlabs/musicblocks#12364",
   "sugarlabs/musicblocks#12365",
+  "sugarlabs/musicblocks#12366",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6197,11 +6197,13 @@
   "OWASP/Nest#5918": "",
   "OWASP/threat-dragon#1264": "Stale,Usability UX & Accessibility,enhancement,reports",
   "OWASP/DockSec#783": "bug,core,triaged",
-  "OWASP/legacy2mcp#745": ""
+  "OWASP/legacy2mcp#745": "",
+  "OWASP/cve-lite-cli#2746": "bug,needs triage,parser",
+  "OWASP/DockSec#784": "bug,tests,triaged"
  },
  "free": [
   "OneBusAway/maglev#2761",
-  "sugarlabs/musicblocks#12365"
+  "OneBusAway/vehicle-positions#1695"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6215,6 +6217,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T13:00:44.139776+00:00",
- "updated": "2027-01-02T13:00:44.139776+00:00"
+ "last_scan": "2027-01-02T13:15:25.122180+00:00",
+ "updated": "2027-01-02T13:15:25.122180+00:00"
 }
