@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2742",
-  "OneBusAway/maglev#2743",
-  "OneBusAway/maglev#2745",
   "OneBusAway/maglev#2754",
   "OneBusAway/maglev#2755",
   "OneBusAway/maglev#2756",
@@ -1543,6 +1540,8 @@
   "eunomia-bpf/leancc#1630",
   "eunomia-bpf/leancc#1633",
   "eunomia-bpf/leancc#1648",
+  "eunomia-bpf/leancc#1660",
+  "eunomia-bpf/leancc#1669",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -3850,6 +3849,7 @@
   "sugarlabs/musicblocks#12346",
   "sugarlabs/musicblocks#12350",
   "sugarlabs/musicblocks#12352",
+  "sugarlabs/musicblocks#12357",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6184,15 +6184,16 @@
   "OWASP/cve-lite-cli#2733": "bug,needs triage,parser",
   "OWASP/ASVS#3496": "",
   "OWASP/cornucopia#4131": "",
-  "OWASP/cve-lite-cli#2736": "bug,needs triage"
+  "OWASP/cve-lite-cli#2736": "bug,needs triage",
+  "OWASP/cve-lite-cli#2738": "bug,needs triage,parser"
  },
  "free": [
-  "AOSSIE-Org/.skills#6",
+  "CCExtractor/sample-platform#1376",
+  "CCExtractor/sample-platform#1377",
+  "CircuitVerse/CircuitVerse#8661",
   "ML4SCI/CMS#35",
-  "eunomia-bpf/leancc#1633",
-  "eunomia-bpf/leancc#1648",
-  "jenkinsci/resources-ai-chatbot-plugin#794",
-  "jenkinsci/user-guide-ai-chatbot-plugin#289"
+  "eunomia-bpf/leancc#1660",
+  "eunomia-bpf/leancc#1669"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6206,6 +6207,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T10:00:46.331959+00:00",
- "updated": "2027-01-02T10:00:46.331959+00:00"
+ "last_scan": "2027-01-02T10:15:23.557788+00:00",
+ "updated": "2027-01-02T10:15:23.557788+00:00"
 }

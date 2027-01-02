@@ -1,15 +1,15 @@
 # GSoC watcher
 
-Last run: 2027-01-02 10:00 UTC  
+Last run: 2027-01-02 10:15 UTC  
 Watching **299** GSoC org GitHubs.
 
-Scanned issues opened since 2027-01-02T08:45:23Z: **153** new, **12** passed the noise/interest filter, **6** genuinely free.
+Scanned issues opened since 2027-01-02T09:00:46Z: **156** new, **14** passed the noise/interest filter, **6** genuinely free.
 
 ## Free to claim
 
-- [eunomia-bpf/leancc#1633](https://github.com/eunomia-bpf/leancc/issues/1633) **[big]** Check source-to-emitted CFG correspondence for shape step bounds
-- [eunomia-bpf/leancc#1648](https://github.com/eunomia-bpf/leancc/issues/1648) **[big]** Bind translated supervisor code windows to the same ELF load headers in closed replay
-- [AOSSIE-Org/.skills#6](https://github.com/AOSSIE-Org/.skills/issues/6) [BUG]: security-review misses new files and has an incorrect .transfer() rule
+- [eunomia-bpf/leancc#1660](https://github.com/eunomia-bpf/leancc/issues/1660) **[big]** Validate scalar intrinsic call signatures before admitting local LLVM replay
+- [eunomia-bpf/leancc#1669](https://github.com/eunomia-bpf/leancc/issues/1669) **[big]** Bind the closed replay's launcher and selected applet to symbols in the embedded client ELF
 - [ML4SCI/CMS#35](https://github.com/ML4SCI/CMS/issues/35) Hybrid ParT: pair features are the same for every particle pair
-- [jenkinsci/user-guide-ai-chatbot-plugin#289](https://github.com/jenkinsci/user-guide-ai-chatbot-plugin/issues/289) Docs crawler drops the Pipeline Examples page
-- [jenkinsci/resources-ai-chatbot-plugin#794](https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/794) [Bug] Word export puts a multi-line message on one line
+- [CircuitVerse/CircuitVerse#8661](https://github.com/CircuitVerse/CircuitVerse/issues/8661) 🐞 Bug: Registration is not blocked on POST /users when block_registration is enabled (account still created + 500 error)
+- [CCExtractor/sample-platform#1376](https://github.com/CCExtractor/sample-platform/issues/1376) [BUG] Uploading a sample with a non-Latin filename loses its name and extension
+- [CCExtractor/sample-platform#1377](https://github.com/CCExtractor/sample-platform/issues/1377) [BUG] DOCKER.md: create-admin command fails because $SQLALCHEMY_DATABASE_URI is expanded on the host
