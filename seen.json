@@ -6163,9 +6163,7 @@
   "OWASP/DockSec#763": "bug,cli,core,reports,triaged",
   "OWASP/DecodeBox#389": ""
  },
- "free": [
-  "CCExtractor/taskwarrior-flutter#678"
- ],
+ "free": [],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
@@ -6178,6 +6176,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T01:30:53.838387+00:00",
- "updated": "2027-01-02T01:30:53.838387+00:00"
+ "last_scan": "2027-01-02T01:45:23.261743+00:00",
+ "updated": "2027-01-02T01:45:23.261743+00:00"
 }
