@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2630",
-  "OneBusAway/maglev#2636",
-  "OneBusAway/maglev#2637",
-  "OneBusAway/maglev#2638",
-  "OneBusAway/maglev#2639",
   "OneBusAway/maglev#2640",
   "OneBusAway/maglev#2641",
   "OneBusAway/maglev#2643",
@@ -56,6 +51,8 @@
   "OneBusAway/maglev#2742",
   "OneBusAway/maglev#2743",
   "OneBusAway/maglev#2745",
+  "OneBusAway/maglev#2754",
+  "OneBusAway/maglev#2755",
   "OneBusAway/maglev-validator#51",
   "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
@@ -1241,6 +1238,7 @@
   "Submitty/Submitty#13819",
   "apache/airflow-site#1768",
   "apache/beam#41764",
+  "apache/beam#42689",
   "apache/caldera#3490",
   "apache/caldera#3491",
   "apache/caldera#3498",
@@ -1551,6 +1549,8 @@
   "eunomia-bpf/leancc#1394",
   "eunomia-bpf/leancc#1396",
   "eunomia-bpf/leancc#1406",
+  "eunomia-bpf/leancc#1411",
+  "eunomia-bpf/leancc#1414",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6173,20 +6173,16 @@
   "OWASP/CheatSheetSeries#3459": "",
   "OWASP/cornucopia#4129": "",
   "OWASP/cornucopia#4128": "",
-  "OWASP/cornucopia#4127": ""
+  "OWASP/cornucopia#4127": "",
+  "OWASP/cve-lite-cli#2732": "bug,needs triage,parser"
  },
  "free": [
   "ML4SCI/DeepLense-AI-Scientist#1424",
-  "OneBusAway/watchdog#727",
-  "eunomia-bpf/leancc#1363",
-  "eunomia-bpf/leancc#1371",
-  "eunomia-bpf/leancc#1375",
-  "eunomia-bpf/leancc#1377",
-  "eunomia-bpf/leancc#1380",
-  "eunomia-bpf/leancc#1381",
-  "eunomia-bpf/leancc#1382",
-  "eunomia-bpf/leancc#1383",
-  "eunomia-bpf/leancc#1406"
+  "OneBusAway/maglev#2754",
+  "OneBusAway/maglev#2755",
+  "apache/beam#42689",
+  "eunomia-bpf/leancc#1411",
+  "eunomia-bpf/leancc#1414"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6200,6 +6196,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T06:45:29.845645+00:00",
- "updated": "2027-01-02T06:45:29.845645+00:00"
+ "last_scan": "2027-01-02T07:00:44.463400+00:00",
+ "updated": "2027-01-02T07:00:44.463400+00:00"
 }
