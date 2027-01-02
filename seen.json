@@ -1,12 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2699",
-  "OneBusAway/maglev#2701",
-  "OneBusAway/maglev#2702",
-  "OneBusAway/maglev#2708",
-  "OneBusAway/maglev#2710",
-  "OneBusAway/maglev#2714",
-  "OneBusAway/maglev#2715",
   "OneBusAway/maglev#2716",
   "OneBusAway/maglev#2717",
   "OneBusAway/maglev#2719",
@@ -776,6 +769,8 @@
   "OneBusAway/vehicle-positions#1684",
   "OneBusAway/vehicle-positions#1686",
   "OneBusAway/vehicle-positions#1689",
+  "OneBusAway/vehicle-positions#1691",
+  "OneBusAway/vehicle-positions#1692",
   "OneBusAway/watchdog#670",
   "OneBusAway/watchdog#671",
   "OneBusAway/watchdog#681",
@@ -1549,6 +1544,11 @@
   "eunomia-bpf/leancc#1494",
   "eunomia-bpf/leancc#1508",
   "eunomia-bpf/leancc#1562",
+  "eunomia-bpf/leancc#1577",
+  "eunomia-bpf/leancc#1579",
+  "eunomia-bpf/leancc#1580",
+  "eunomia-bpf/leancc#1588",
+  "eunomia-bpf/leancc#1589",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6178,10 +6178,19 @@
   "OWASP/CheatSheetSeries#3460": "",
   "OWASP/Nest#6532": "",
   "OWASP/DecodeBox#391": "bug",
-  "OWASP/legacy2mcp#739": ""
+  "OWASP/legacy2mcp#739": "",
+  "OWASP/cve-lite-cli#2735": "bug,needs triage",
+  "OWASP/cve-lite-cli#2734": "bug,needs triage",
+  "OWASP/cve-lite-cli#2733": "bug,needs triage,parser"
  },
  "free": [
-  "eunomia-bpf/leancc#1562"
+  "OneBusAway/vehicle-positions#1691",
+  "OneBusAway/vehicle-positions#1692",
+  "eunomia-bpf/leancc#1577",
+  "eunomia-bpf/leancc#1579",
+  "eunomia-bpf/leancc#1580",
+  "eunomia-bpf/leancc#1588",
+  "eunomia-bpf/leancc#1589"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6195,6 +6204,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T08:30:36.109518+00:00",
- "updated": "2027-01-02T08:30:36.109518+00:00"
+ "last_scan": "2027-01-02T08:45:26.385624+00:00",
+ "updated": "2027-01-02T08:45:26.385624+00:00"
 }
