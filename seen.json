@@ -1,12 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2586",
-  "OneBusAway/maglev#2587",
-  "OneBusAway/maglev#2588",
-  "OneBusAway/maglev#2589",
-  "OneBusAway/maglev#2593",
-  "OneBusAway/maglev#2597",
-  "OneBusAway/maglev#2598",
   "OneBusAway/maglev#2599",
   "OneBusAway/maglev#2600",
   "OneBusAway/maglev#2601",
@@ -1556,6 +1549,9 @@
   "eunomia-bpf/leancc#1272",
   "eunomia-bpf/leancc#1273",
   "eunomia-bpf/leancc#1308",
+  "eunomia-bpf/leancc#1392",
+  "eunomia-bpf/leancc#1394",
+  "eunomia-bpf/leancc#1396",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -3854,6 +3850,7 @@
   "sugarlabs/musicblocks#12341",
   "sugarlabs/musicblocks#12342",
   "sugarlabs/musicblocks#12344",
+  "sugarlabs/musicblocks#12346",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -3908,6 +3905,7 @@
   "unicode-org/icu4x#8936",
   "unicode-org/icu4x#9041",
   "unicode-org/icu4x#9042",
+  "zulip/python-zulip-api#1004",
   "zulip/python-zulip-api#963",
   "zulip/python-zulip-api#964",
   "zulip/python-zulip-api#965",
@@ -3974,6 +3972,8 @@
   "zulip/zulip#41172",
   "zulip/zulip#41175",
   "zulip/zulip#41181",
+  "zulip/zulip#41193",
+  "zulip/zulip-desktop#1577",
   "zulip/zulip-flutter#2533",
   "zulip/zulip-flutter#2534",
   "zulip/zulip-flutter#2553",
@@ -6173,7 +6173,13 @@
   "OWASP/CheatSheetSeries#3459": ""
  },
  "free": [
-  "RocketChat/EmbeddedChat#1668"
+  "eunomia-bpf/leancc#1392",
+  "eunomia-bpf/leancc#1394",
+  "eunomia-bpf/leancc#1396",
+  "sugarlabs/musicblocks#12346",
+  "zulip/python-zulip-api#1004",
+  "zulip/zulip#41193",
+  "zulip/zulip-desktop#1577"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6187,6 +6193,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T06:15:22.818003+00:00",
- "updated": "2027-01-02T06:15:22.818003+00:00"
+ "last_scan": "2027-01-02T06:30:51.236909+00:00",
+ "updated": "2027-01-02T06:30:51.236909+00:00"
 }
