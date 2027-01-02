@@ -1,13 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2796",
-  "OneBusAway/onebusaway-ios#2797",
-  "OneBusAway/onebusaway-ios#2798",
-  "OneBusAway/onebusaway-ios#2804",
-  "OneBusAway/onebusaway-ios#2806",
-  "OneBusAway/onebusaway-ios#2808",
-  "OneBusAway/onebusaway-ios#2810",
-  "OneBusAway/onebusaway-ios#2812",
   "OneBusAway/onebusaway-ios#2814",
   "OneBusAway/onebusaway-ios#2816",
   "OneBusAway/onebusaway-ios#2817",
@@ -229,6 +221,10 @@
   "OneBusAway/otpkit#329",
   "OneBusAway/otpkit#330",
   "OneBusAway/otpkit#332",
+  "OneBusAway/otpkit#333",
+  "OneBusAway/otpkit#335",
+  "OneBusAway/otpkit#336",
+  "OneBusAway/otpkit#337",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -1504,6 +1500,10 @@
   "eunomia-bpf/leancc#2037",
   "eunomia-bpf/leancc#2063",
   "eunomia-bpf/leancc#2068",
+  "eunomia-bpf/leancc#2075",
+  "eunomia-bpf/leancc#2080",
+  "eunomia-bpf/leancc#2081",
+  "eunomia-bpf/leancc#2084",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6210,16 +6210,20 @@
   "OWASP/DockSec#794": "bug,ci,ci-failure,triaged",
   "OWASP/cve-lite-cli#2754": "bug,needs triage,performance",
   "OWASP/Nest#6536": "bug",
-  "OWASP/cve-lite-cli#2756": "bug,in-house"
+  "OWASP/cve-lite-cli#2756": "bug,in-house",
+  "OWASP/DockSec#811": "bug,config,core,triaged"
  },
  "free": [
-  "AOSSIE-Org/PictoPy#1983",
   "CircuitVerse/CircuitVerse#8664",
+  "CircuitVerse/CircuitVerse#8665",
   "CircuitVerse/cv-frontend-vue#1831",
-  "OneBusAway/otpkit#332",
-  "eunomia-bpf/bash-lean#413",
-  "eunomia-bpf/leancc#2063",
-  "eunomia-bpf/leancc#2068"
+  "OneBusAway/otpkit#335",
+  "OneBusAway/otpkit#336",
+  "OneBusAway/otpkit#337",
+  "eunomia-bpf/leancc#2075",
+  "eunomia-bpf/leancc#2080",
+  "eunomia-bpf/leancc#2081",
+  "eunomia-bpf/leancc#2084"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6233,6 +6237,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T16:00:42.194239+00:00",
- "updated": "2027-01-02T16:00:42.194239+00:00"
+ "last_scan": "2027-01-02T16:15:23.462203+00:00",
+ "updated": "2027-01-02T16:15:23.462203+00:00"
 }
