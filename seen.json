@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2838",
-  "OneBusAway/onebusaway-ios#2840",
-  "OneBusAway/onebusaway-ios#2842",
   "OneBusAway/onebusaway-ios#2844",
   "OneBusAway/onebusaway-ios#2846",
   "OneBusAway/onebusaway-ios#2848",
@@ -3839,6 +3836,9 @@
   "sugarlabs/musicblocks#12388",
   "sugarlabs/musicblocks#12389",
   "sugarlabs/musicblocks#12391",
+  "sugarlabs/musicblocks#12394",
+  "sugarlabs/musicblocks#12396",
+  "sugarlabs/musicblocks#12397",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6218,11 +6218,7 @@
  },
  "free": [
   "CircuitVerse/CircuitVerse#8665",
-  "RocketChat/Rocket.Chat#45116",
-  "chaoss/wg-ai-alignment#146",
-  "eunomia-bpf/bash-lean#423",
-  "eunomia-bpf/leancc#2105",
-  "eunomia-bpf/leancc#2113"
+  "sugarlabs/musicblocks#12396"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6236,6 +6232,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T16:45:25.820326+00:00",
- "updated": "2027-01-02T16:45:25.820326+00:00"
+ "last_scan": "2027-01-02T17:00:26.900062+00:00",
+ "updated": "2027-01-02T17:00:26.900062+00:00"
 }
