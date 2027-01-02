@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2697",
-  "OneBusAway/maglev#2698",
   "OneBusAway/maglev#2699",
   "OneBusAway/maglev#2701",
   "OneBusAway/maglev#2702",
@@ -795,6 +793,7 @@
   "OneBusAway/watchdog#717",
   "OneBusAway/watchdog#720",
   "OneBusAway/watchdog#727",
+  "OneBusAway/watchdog#728",
   "OneBusAway/wayfinder#770",
   "OneBusAway/wayfinder#793",
   "OneBusAway/wayfinder#836",
@@ -1549,6 +1548,7 @@
   "eunomia-bpf/leancc#1480",
   "eunomia-bpf/leancc#1494",
   "eunomia-bpf/leancc#1508",
+  "eunomia-bpf/leancc#1562",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -6181,7 +6181,7 @@
   "OWASP/legacy2mcp#739": ""
  },
  "free": [
-  "eunomia-bpf/bash-lean#192"
+  "eunomia-bpf/leancc#1562"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6195,6 +6195,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T08:15:27.684376+00:00",
- "updated": "2027-01-02T08:15:27.684376+00:00"
+ "last_scan": "2027-01-02T08:30:36.109518+00:00",
+ "updated": "2027-01-02T08:30:36.109518+00:00"
 }
