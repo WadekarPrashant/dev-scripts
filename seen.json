@@ -1,7 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2716",
-  "OneBusAway/maglev#2717",
   "OneBusAway/maglev#2719",
   "OneBusAway/maglev#2720",
   "OneBusAway/maglev#2722",
@@ -1549,6 +1547,7 @@
   "eunomia-bpf/leancc#1580",
   "eunomia-bpf/leancc#1588",
   "eunomia-bpf/leancc#1589",
+  "eunomia-bpf/leancc#1591",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -3850,6 +3849,7 @@
   "sugarlabs/musicblocks#12344",
   "sugarlabs/musicblocks#12346",
   "sugarlabs/musicblocks#12350",
+  "sugarlabs/musicblocks#12352",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6181,16 +6181,12 @@
   "OWASP/legacy2mcp#739": "",
   "OWASP/cve-lite-cli#2735": "bug,needs triage",
   "OWASP/cve-lite-cli#2734": "bug,needs triage",
-  "OWASP/cve-lite-cli#2733": "bug,needs triage,parser"
+  "OWASP/cve-lite-cli#2733": "bug,needs triage,parser",
+  "OWASP/ASVS#3496": ""
  },
  "free": [
-  "OneBusAway/vehicle-positions#1691",
-  "OneBusAway/vehicle-positions#1692",
-  "eunomia-bpf/leancc#1577",
-  "eunomia-bpf/leancc#1579",
-  "eunomia-bpf/leancc#1580",
-  "eunomia-bpf/leancc#1588",
-  "eunomia-bpf/leancc#1589"
+  "eunomia-bpf/leancc#1591",
+  "sugarlabs/musicblocks#12352"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6204,6 +6200,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T08:45:26.385624+00:00",
- "updated": "2027-01-02T08:45:26.385624+00:00"
+ "last_scan": "2027-01-02T09:00:47.022776+00:00",
+ "updated": "2027-01-02T09:00:47.022776+00:00"
 }
