@@ -6213,12 +6213,9 @@
  },
  "free": [
   "AOSSIE-Org/PictoPy#1983",
+  "AOSSIE-Org/Rein#818",
   "CircuitVerse/CircuitVerse#8664",
-  "OneBusAway/maglev#2764",
-  "RocketChat/Rocket.Chat#45115",
-  "eunomia-bpf/bash-lean#400",
-  "eunomia-bpf/bash-lean#401",
-  "eunomia-bpf/leancc#2037"
+  "CircuitVerse/cv-frontend-vue#1831"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6232,6 +6229,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T15:30:55.295718+00:00",
- "updated": "2027-01-02T15:30:55.295718+00:00"
+ "last_scan": "2027-01-02T15:45:30.021224+00:00",
+ "updated": "2027-01-02T15:45:30.021224+00:00"
 }
