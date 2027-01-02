@@ -1,9 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2894",
-  "OneBusAway/onebusaway-ios#2896",
-  "OneBusAway/onebusaway-ios#2898",
-  "OneBusAway/onebusaway-ios#2900",
   "OneBusAway/onebusaway-ios#2902",
   "OneBusAway/onebusaway-ios#2904",
   "OneBusAway/onebusaway-ios#2906",
@@ -1385,6 +1381,8 @@
   "eunomia-bpf/bash-lean#437",
   "eunomia-bpf/bash-lean#461",
   "eunomia-bpf/bash-lean#462",
+  "eunomia-bpf/bash-lean#467",
+  "eunomia-bpf/bash-lean#468",
   "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
   "eunomia-bpf/leancc#1006",
@@ -2157,6 +2155,7 @@
   "jenkinsci/resources-ai-chatbot-plugin#794",
   "jenkinsci/resources-ai-chatbot-plugin#795",
   "jenkinsci/resources-ai-chatbot-plugin#798",
+  "jenkinsci/resources-ai-chatbot-plugin#809",
   "jenkinsci/rest-list-parameter-plugin#286",
   "jenkinsci/scm-filter-branch-pr-plugin#161",
   "jenkinsci/scoring-load-balancer-plugin#279",
@@ -3871,6 +3870,7 @@
   "sugarlabs/musicblocks-v4#1244",
   "sugarlabs/musicblocks-v4#1251",
   "sugarlabs/musicblocks-v4#1256",
+  "sugarlabs/musicblocks-v4#1257",
   "sugarlabs/po-utils#13",
   "sugarlabs/po-utils#14",
   "sugarlabs/po-utils#25",
@@ -6262,12 +6262,17 @@
   "OWASP/www-project-hactu8#70": "",
   "OWASP/www-project-hactu8#69": "",
   "OWASP/www-project-hactu8#66": "",
-  "OWASP/www-project-hactu8#65": ""
+  "OWASP/www-project-hactu8#65": "",
+  "OWASP/www-project-hactu8#169": "enhancement",
+  "OWASP/www-project-hactu8#168": "enhancement",
+  "OWASP/www-project-hactu8#167": "enhancement",
+  "OWASP/www-project-hactu8#166": "enhancement",
+  "OWASP/www-project-hactu8#165": "enhancement"
  },
  "free": [
   "ML4SCI/NeuroDyads#13",
-  "OneBusAway/trip-updates#147",
-  "eunomia-bpf/bash-lean#462"
+  "jenkinsci/resources-ai-chatbot-plugin#809",
+  "sugarlabs/musicblocks-v4#1257"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6281,6 +6286,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T19:15:26.208461+00:00",
- "updated": "2027-01-02T19:15:26.208461+00:00"
+ "last_scan": "2027-01-02T19:30:37.429285+00:00",
+ "updated": "2027-01-02T19:30:37.429285+00:00"
 }
