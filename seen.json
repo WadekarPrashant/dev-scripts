@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2573",
-  "OneBusAway/onebusaway-ios#2574",
-  "OneBusAway/onebusaway-ios#2589",
   "OneBusAway/onebusaway-ios#2596",
   "OneBusAway/onebusaway-ios#2597",
   "OneBusAway/onebusaway-ios#2598",
@@ -1532,6 +1529,8 @@
   "eunomia-bpf/leancc#1678",
   "eunomia-bpf/leancc#1723",
   "eunomia-bpf/leancc#1771",
+  "eunomia-bpf/leancc#1813",
+  "eunomia-bpf/leancc#1817",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -2297,6 +2296,7 @@
   "jenkinsci/user-guide-ai-chatbot-plugin#283",
   "jenkinsci/user-guide-ai-chatbot-plugin#288",
   "jenkinsci/user-guide-ai-chatbot-plugin#289",
+  "jenkinsci/user-guide-ai-chatbot-plugin#291",
   "jenkinsci/workflow-basic-steps-plugin#571",
   "jenkinsci/workflow-cps-plugin#1893",
   "jenkinsci/workflow-durable-task-step-plugin#637",
@@ -6174,12 +6174,12 @@
   "OWASP/cornucopia#4129": "",
   "OWASP/cornucopia#4128": "",
   "OWASP/cornucopia#4127": "",
-  "OWASP/cve-lite-cli#2732": "bug,needs triage,parser",
+  "OWASP/cve-lite-cli#2732": "bug,parser",
   "OWASP/CheatSheetSeries#3460": "",
   "OWASP/Nest#6532": "",
   "OWASP/DecodeBox#391": "bug",
   "OWASP/legacy2mcp#739": "",
-  "OWASP/cve-lite-cli#2735": "bug,needs triage",
+  "OWASP/cve-lite-cli#2735": "bug,help wanted",
   "OWASP/cve-lite-cli#2734": "bug,needs triage",
   "OWASP/cve-lite-cli#2733": "bug,needs triage,parser",
   "OWASP/ASVS#3496": "",
@@ -6195,13 +6195,16 @@
   "OWASP/CheatSheetSeries#3471": "ACK_WAITING,HELP_WANTED,UPDATE_CS"
  },
  "free": [
-  "ML4SCI/GENIE#45"
+  "ML4SCI/GENIE#45",
+  "eunomia-bpf/leancc#1813",
+  "eunomia-bpf/leancc#1817"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
   "OWASP/cve-lite-cli#1462",
   "OWASP/cve-lite-cli#1463",
-  "OWASP/cve-lite-cli#1590"
+  "OWASP/cve-lite-cli#1590",
+  "OWASP/cve-lite-cli#2735"
  ],
  "claimable_seeded": [
   "CircuitVerse/CircuitVerse",
@@ -6209,6 +6212,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T12:00:47.982532+00:00",
- "updated": "2027-01-02T12:00:47.982532+00:00"
+ "last_scan": "2027-01-02T12:15:26.630558+00:00",
+ "updated": "2027-01-02T12:15:26.630558+00:00"
 }
