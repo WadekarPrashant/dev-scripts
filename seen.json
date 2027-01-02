@@ -1,8 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev#2512",
-  "OneBusAway/maglev#2516",
-  "OneBusAway/maglev#2517",
   "OneBusAway/maglev#2518",
   "OneBusAway/maglev#2519",
   "OneBusAway/maglev#2520",
@@ -1572,6 +1569,8 @@
   "eunomia-bpf/leancc#1052",
   "eunomia-bpf/leancc#1058",
   "eunomia-bpf/leancc#1091",
+  "eunomia-bpf/leancc#1109",
+  "eunomia-bpf/leancc#1110",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -2577,6 +2576,7 @@
   "learningequality/kolibri#16521",
   "learningequality/kolibri#16543",
   "learningequality/kolibri#16545",
+  "learningequality/kolibri#16546",
   "learningequality/kolibri-design-system#1441",
   "learningequality/kolibri-design-system#1442",
   "learningequality/kolibri-design-system#1443",
@@ -6176,6 +6176,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T00:45:23.385456+00:00",
- "updated": "2027-01-02T00:45:23.385456+00:00"
+ "last_scan": "2027-01-02T01:00:43.641899+00:00",
+ "updated": "2027-01-02T01:00:43.641899+00:00"
 }
