@@ -1,6 +1,5 @@
 {
  "seen": [
-  "OneBusAway/maglev-validator#52",
   "OneBusAway/onebusaway-android#2491",
   "OneBusAway/onebusaway-android#2502",
   "OneBusAway/onebusaway-android#2516",
@@ -847,6 +846,7 @@
   "OneBusAway/wayfinder#982",
   "OneBusAway/wayfinder#983",
   "OneBusAway/wayfinder#987",
+  "OneBusAway/wayfinder#989",
   "OneBusAway/waystation#124",
   "OneBusAway/waystation#126",
   "OpenMS/OpenMS-benchmarking#106",
@@ -6186,18 +6186,14 @@
   "OWASP/cornucopia#4131": "",
   "OWASP/cve-lite-cli#2736": "bug,needs triage",
   "OWASP/cve-lite-cli#2738": "bug,needs triage,parser",
-  "OWASP/www-project-agent-observability-standard#78": ""
+  "OWASP/www-project-agent-observability-standard#78": "",
+  "OWASP/legacy2mcp#743": ""
  },
  "free": [
-  "CCExtractor/ccsync#525",
-  "CCExtractor/ccsync#526",
   "CircuitVerse/CircuitVerse#8661",
   "ML4SCI/CMS#35",
   "ML4SCI/DeepLense-AI-Scientist#1438",
-  "eunomia-bpf/bash-lean#281",
-  "eunomia-bpf/bash-lean#282",
-  "eunomia-bpf/bash-lean#283",
-  "eunomia-bpf/leancc#1678"
+  "ML4SCI/EXXA#51"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6211,6 +6207,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T10:30:33.751321+00:00",
- "updated": "2027-01-02T10:30:33.751321+00:00"
+ "last_scan": "2027-01-02T10:45:23.790899+00:00",
+ "updated": "2027-01-02T10:45:23.790899+00:00"
 }
