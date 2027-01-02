@@ -1,10 +1,5 @@
 {
  "seen": [
-  "OneBusAway/onebusaway-ios#2790",
-  "OneBusAway/onebusaway-ios#2792",
-  "OneBusAway/onebusaway-ios#2793",
-  "OneBusAway/onebusaway-ios#2794",
-  "OneBusAway/onebusaway-ios#2795",
   "OneBusAway/onebusaway-ios#2796",
   "OneBusAway/onebusaway-ios#2797",
   "OneBusAway/onebusaway-ios#2798",
@@ -233,6 +228,7 @@
   "OneBusAway/otpkit#319",
   "OneBusAway/otpkit#329",
   "OneBusAway/otpkit#330",
+  "OneBusAway/otpkit#332",
   "OneBusAway/pocket#130",
   "OneBusAway/pocket#131",
   "OneBusAway/pocket#132",
@@ -1425,6 +1421,7 @@
   "eunomia-bpf/bash-lean#397",
   "eunomia-bpf/bash-lean#400",
   "eunomia-bpf/bash-lean#401",
+  "eunomia-bpf/bash-lean#413",
   "eunomia-bpf/leancc#1001",
   "eunomia-bpf/leancc#1004",
   "eunomia-bpf/leancc#1006",
@@ -1505,6 +1502,8 @@
   "eunomia-bpf/leancc#1846",
   "eunomia-bpf/leancc#1913",
   "eunomia-bpf/leancc#2037",
+  "eunomia-bpf/leancc#2063",
+  "eunomia-bpf/leancc#2068",
   "eunomia-bpf/leancc#243",
   "eunomia-bpf/leancc#284",
   "eunomia-bpf/leancc#285",
@@ -3839,6 +3838,7 @@
   "sugarlabs/musicblocks#12376",
   "sugarlabs/musicblocks#12377",
   "sugarlabs/musicblocks#12378",
+  "sugarlabs/musicblocks#12383",
   "sugarlabs/musicblocks-git-backend#49",
   "sugarlabs/musicblocks-v4#1093",
   "sugarlabs/musicblocks-v4#1095",
@@ -6209,13 +6209,17 @@
   "OWASP/cve-lite-cli#2751": "bug,needs triage,parser",
   "OWASP/DockSec#794": "bug,ci,ci-failure,triaged",
   "OWASP/cve-lite-cli#2754": "bug,needs triage,performance",
-  "OWASP/Nest#6536": "bug"
+  "OWASP/Nest#6536": "bug",
+  "OWASP/cve-lite-cli#2756": "bug,in-house"
  },
  "free": [
   "AOSSIE-Org/PictoPy#1983",
-  "AOSSIE-Org/Rein#818",
   "CircuitVerse/CircuitVerse#8664",
-  "CircuitVerse/cv-frontend-vue#1831"
+  "CircuitVerse/cv-frontend-vue#1831",
+  "OneBusAway/otpkit#332",
+  "eunomia-bpf/bash-lean#413",
+  "eunomia-bpf/leancc#2063",
+  "eunomia-bpf/leancc#2068"
  ],
  "claimable_seen": [
   "OWASP/cve-lite-cli#1461",
@@ -6229,6 +6233,6 @@
   "OWASP/cve-lite-cli",
   "OWASP/owasp-ctf-in-a-box"
  ],
- "last_scan": "2027-01-02T15:45:30.021224+00:00",
- "updated": "2027-01-02T15:45:30.021224+00:00"
+ "last_scan": "2027-01-02T16:00:42.194239+00:00",
+ "updated": "2027-01-02T16:00:42.194239+00:00"
 }
